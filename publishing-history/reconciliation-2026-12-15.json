@@ -1,0 +1,49 @@
+{
+  "resolved_on": "2026-12-15",
+  "page_id": "115692601520788",
+  "policy": "Never replay unverifiable legacy history. Preserve original exports and snapshots.",
+  "corrections": [
+    {
+      "content_id": "day2_slot1_agency_boosting_bn",
+      "original_provider_id": "1070008806088802_1070011359421880",
+      "original_published_at": "2026-11-10T17:16:46.000000+00:00",
+      "provider_id": "115692601520788_1064835993272750",
+      "published_at": "2026-11-05T12:06:53+00:00",
+      "page_id": "115692601520788",
+      "evidence": "Graph API verified Page ownership and full source copy as an exact normalized prefix, followed only by the legacy link footer; BrowserOS confirmed InfoaidTech post.",
+      "permalink": "https://www.facebook.com/1106905242399158/posts/1064835993272750"
+    }
+  ],
+  "exclusions": [
+    {
+      "content_id": "post_001",
+      "disposition": "retired_setup_fixture",
+      "reason": "Setup Verification entry uses example.com placeholder link. API and BrowserOS cannot load the recorded object; no matching post found in the bounded Page history search. Actual historical publication is unverified, not asserted deleted.",
+      "replay_allowed": false,
+      "original_legacy_record": {
+        "id": "post_001",
+        "category": "Setup Verification",
+        "message": "🚀 Excited to announce our new open-source automation toolkit! Check out the details in our latest blog post.",
+        "link": "https://example.com/blog/automation-toolkit",
+        "published": true,
+        "facebook_post_id": "115692601520788_1063869546702728",
+        "published_at": "2026-11-04T13:26:13.730597+00:00"
+      },
+      "archived_manifest_record": {
+        "id": "post_001",
+        "message": "🚀 Excited to announce our new open-source automation toolkit! Check out the details in our latest blog post.",
+        "approved": false,
+        "timezone": "Asia/Dhaka",
+        "targets": [
+          "infoaidtech-facebook"
+        ],
+        "scheduled_at": "2026-11-04T13:26:13.730597+00:00",
+        "metadata": {
+          "category": "Setup Verification"
+        },
+        "link": "https://example.com/blog/automation-toolkit"
+      }
+    }
+  ],
+  "legacy_posts_sha256": "d7db797c867115e192c84a3b76459690d463b390177081a3bed5918524ff0d75"
+}

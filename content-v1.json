@@ -2,20 +2,6 @@
   "schema_version": 1,
   "posts": [
     {
-      "id": "post_001",
-      "message": "🚀 Excited to announce our new open-source automation toolkit! Check out the details in our latest blog post.",
-      "approved": false,
-      "timezone": "Asia/Dhaka",
-      "targets": [
-        "infoaidtech-facebook"
-      ],
-      "scheduled_at": "2026-11-04T13:26:13.730597+00:00",
-      "metadata": {
-        "category": "Setup Verification"
-      },
-      "link": "https://example.com/blog/automation-toolkit"
-    },
-    {
       "id": "day1_slot1_agency_seo_bn",
       "message": "🔍 আপনার কাস্টমার যখন Google-এ আপনার Service খুঁজছে, তখন কি তারা আপনাকে পাচ্ছে, নাকি আপনার Competitor-কে?\n\nবর্তমানে ৮২% এর বেশি মানুষ যেকোনো Service বা Product কেনার আগে Google-এ সার্চ করে। আপনার Website যদি Google-এর ১ম পেজে না থাকে, তবে প্রতিদিন শত শত পটেনশিয়াল Client সরাসরি চলে যাচ্ছে আপনার Competitor-দের কাছে!\n\nInfo AidTech আপনার বিজনেসের জন্য নিয়ে এলো Data-Driven SEO সলিউশন:\n✅ কমপ্লিট Technical SEO & Website Speed Optimization\n✅ High-Intent Commercial Keyword Ranking\n✅ Google Maps ও Local SEO Dominance\n✅ কোয়ালিটি Backlink ও Authority Content Strategy\n\nঅযথা পিছিয়ে না থেকে আপনার Website-কে Google-এর Top Rank-এ নিয়ে আসুন। আজই Free SEO Audit-এর জন্য ইনবক্স করুন!\n\n#InfoAidTech #SEO #DigitalMarketing #GoogleRanking #LocalSEO #BusinessGrowthBD #BangladeshBusiness #AgencyMarketing",
       "approved": false,
@@ -743,6 +729,2806 @@
         "kind": "image",
         "mime": "image/png",
         "sha256": "0363580aab27244ec8328966315f5ca68b6b19585a9438082060e2de52feb785"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_001",
+      "approved": true,
+      "scheduled_at": "2026-12-16T11:00:00+06:00",
+      "expires_at": "2026-12-17T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "বিজ্ঞাপনের আগে লক্ষ্য ঠিক করুন\n\nএই ক্যাম্পেইন থেকে ফোন কল চান, ইনবক্সে আলোচনা চান, নাকি অর্ডার? শুরুতে একটি লক্ষ্য লিখে নিন।\n\nএরপর সেই কাজটি হয়েছে কি না, সেটি মাপার ব্যবস্থা রাখুন। শুধু লাইক দেখলে ব্যবসার আসল প্রশ্নটি অনুত্তরিত থেকে যায়।\n\nআপনার পরের ক্যাম্পেইনের মূল লক্ষ্য কী?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-001.png",
+        "sha256": "85ca21defbc4e3d15ed3bfaa77953402994463cda11d43fe265bd65537514291"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "1",
+        "title": "বিজ্ঞাপনের আগে লক্ষ্য ঠিক করুন",
+        "pillar": "growth",
+        "source_post_ids": "day1_slot1_agency_roi_funnel",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "বিজ্ঞাপনের আগে লক্ষ্য ঠিক করুন। ব্যবসার লক্ষ্য, সঠিক পরিমাপ, পরবর্তী পদক্ষেপ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_002",
+      "approved": true,
+      "scheduled_at": "2026-12-17T11:00:00+06:00",
+      "expires_at": "2026-12-18T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "একই ওষুধ, আলাদা ব্যাচ\n\nএকটি ওষুধের নাম এক হলেও সব প্যাকেটের ব্যাচ ও মেয়াদ এক নাও হতে পারে।\n\nনতুন স্টক তোলার সময় নামের সঙ্গে ব্যাচ ও মেয়াদের তথ্য মিলিয়ে নিন। পরে স্টক যাচাই বা সরবরাহকারীর সঙ্গে কথা বলতে এই আলাদা হিসাব কাজে আসে।\n\nআপনার স্টক খাতায় ব্যাচের জন্য আলাদা ঘর আছে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-002.png",
+        "sha256": "863ebac3c8686186d4ee3d97b8d9f4ee83946a4dce0924643f623aeff121bdd1"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "2",
+        "title": "একই ওষুধ, আলাদা ব্যাচ",
+        "pillar": "inventory",
+        "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "একই ওষুধ, আলাদা ব্যাচ। পণ্যের পরিচয়, ব্যাচের হিসাব, মেয়াদের তারিখ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_003",
+      "approved": true,
+      "scheduled_at": "2026-12-18T11:00:00+06:00",
+      "expires_at": "2026-12-19T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "পোস্টের বিষয় ইনবক্সেই আছে\n\nবারবার কোন প্রশ্নটি আপনার ইনবক্সে আসে? সেই প্রশ্ন থেকে একটি পোস্ট তৈরি করুন।\n\nউত্তরটি সহজ ভাষায় দিন এবং প্রয়োজন হলে একটি ছোট উদাহরণ যোগ করুন। পরিচিত প্রশ্নের পরিষ্কার উত্তর অনেক সময় নতুন স্লোগানের চেয়ে বেশি কাজে লাগে।\n\nএই সপ্তাহে সবচেয়ে বেশি পাওয়া প্রশ্নটি কী?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-003.png",
+        "sha256": "a2bb7f7ce67c0f2ca317e8fdd2753f15d36c1ea7e6e6360cb342329dbc73c5ca"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "3",
+        "title": "পোস্টের বিষয় ইনবক্সেই আছে",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "পোস্টের বিষয় ইনবক্সেই আছে। পাঠকের প্রশ্ন, একটি বিষয়, স্পষ্ট পরের ধাপ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_004",
+      "approved": true,
+      "scheduled_at": "2026-12-19T11:00:00+06:00",
+      "expires_at": "2026-12-20T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "বিলের আগে পণ্য মিলিয়ে নিন\n\nভিড়ের সময় কাছাকাছি নামের পণ্য নিয়ে ভুল বোঝাবুঝি হতে পারে।\n\nবিল নিশ্চিত করার আগে নির্বাচিত পণ্য ও পরিমাণ মিলিয়ে দেখুন। গ্রাহককে রসিদ বোঝানোর একটি ছোট অভ্যাস পরের আলোচনাকে পরিষ্কার রাখতে সাহায্য করে।\n\nআপনার কাউন্টারে শেষ যাচাইটি কে করেন?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-004.png",
+        "sha256": "e4097498fc75efab58e13bc63d5be053d5e495ddabdd1168605c8a99facbb6b8"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "4",
+        "title": "বিলের আগে পণ্য মিলিয়ে নিন",
+        "pillar": "operations",
+        "source_post_ids": "day3_slot2_aidly_pos_spotlight",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "বিলের আগে পণ্য মিলিয়ে নিন। সঠিক পণ্য, পরিমাণ যাচাই, রসিদ মিলিয়ে দিন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_005",
+      "approved": true,
+      "scheduled_at": "2026-12-20T11:00:00+06:00",
+      "expires_at": "2026-12-21T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "অ্যাড আর পৃষ্ঠার কথা কি এক?\n\nবিজ্ঞাপনে একটি সেবার কথা বলা হলো, কিন্তু ক্লিক করলে অনেক সেবার ভিড়ে সেটি খুঁজে পাওয়া গেল না।\n\nনিজের বিজ্ঞাপনের লিংক একবার মোবাইলে খুলে দেখুন। যে কথা দেখে মানুষ এসেছেন, সেই উত্তরটি শুরুতেই পাওয়া যাচ্ছে কি না যাচাই করুন।\n\nআপনার বিজ্ঞাপন থেকে আসা মানুষ প্রথমে কী দেখেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-005.png",
+        "sha256": "f63efd569182a5262c5515172d2ea5574d8dc5cff612b0cfd36dc1d9efdcda49"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "5",
+        "title": "অ্যাড আর পৃষ্ঠার কথা কি এক?",
+        "pillar": "growth",
+        "source_post_ids": "day3_slot1_agency_ppc_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "অ্যাড আর পৃষ্ঠার কথা কি এক?। বিজ্ঞাপনের প্রতিশ্রুতি, পৃষ্ঠার তথ্য, সহজ যোগাযোগ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_006",
+      "approved": true,
+      "scheduled_at": "2026-12-21T11:00:00+06:00",
+      "expires_at": "2026-12-22T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "মেয়াদের তালিকা নিয়মিত দেখুন\n\nশেলফে পণ্য আছে, কিন্তু কোন ব্যাচের মেয়াদ আগে শেষ হচ্ছে তা কি আলাদা করে দেখা হচ্ছে? নিকটবর্তী মেয়াদের স্টক পর্যালোচনার একটি নির্দিষ্ট সময় রাখুন।\n\nতালিকা দেখে কী ব্যবস্থা নেওয়া হবে, সেই দায়িত্বও কাউকে দিন।\n\nআপনার মেয়াদ পর্যালোচনা কোন দিনে হয়?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-006.png",
+        "sha256": "1ccbf1868fdfb40571fad1bd71180352a246d19585542a2d9a9f6d287b7f1b93"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "6",
+        "title": "মেয়াদের তালিকা নিয়মিত দেখুন",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "মেয়াদের তালিকা নিয়মিত দেখুন। মেয়াদ দেখুন, আলাদা তালিকা, দায়িত্ব ঠিক করুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_007",
+      "approved": true,
+      "scheduled_at": "2026-12-22T11:00:00+06:00",
+      "expires_at": "2026-12-23T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ছবিতে সব কথা লিখবেন না\n\nপোস্টের ছবিতে দীর্ঘ অনুচ্ছেদ দিলে ছোট পর্দায় পড়তে কষ্ট হয়।\n\nছবিতে মূল প্রশ্নটি রাখুন, বিস্তারিত ব্যাখ্যা ক্যাপশনে দিন। প্রকাশের আগে ফোনে ছবিটি ছোট করে দেখে নিন, শিরোনামটি পড়া যাচ্ছে কি না।\n\nআপনার পরের ছবিতে কোন বাক্যটি সবচেয়ে জরুরি?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-007.png",
+        "sha256": "3fe56b685a72728f2e72ae9182f257f260e9bbef336242d2f365e22ad84965e4"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "7",
+        "title": "ছবিতে সব কথা লিখবেন না",
+        "pillar": "brand",
+        "source_post_ids": "sched_20261202_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ছবিতে সব কথা লিখবেন না। পড়ার মতো শিরোনাম, পরিমিত লেখা, চেনা রঙ ও বিন্যাস",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_008",
+      "approved": true,
+      "scheduled_at": "2026-12-23T11:00:00+06:00",
+      "expires_at": "2026-12-24T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "শিফট শুরুর ক্যাশ লিখুন\n\nদিনশেষে টাকার অমিল খুঁজতে শুরুটা জানা দরকার।\n\nশিফটের শুরুতে কত ক্যাশ ছিল, কে দায়িত্ব নিলেন এবং কখন নিলেন তা লিখে রাখুন। খুচরা টাকার জন্য পরে টাকা যোগ হলে সেটিও একই হিসাবের অংশ করুন।\n\nআপনার শিফটের শুরুর ব্যালেন্স কে নিশ্চিত করেন?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-008.png",
+        "sha256": "f9d3260cf142e9cc3dde12c19bc1e2cce872129042c53056fe4eaab3d5646171"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "8",
+        "title": "শিফট শুরুর ক্যাশ লিখুন",
+        "pillar": "operations",
+        "source_post_ids": "day3_slot2_aidly_pms_cash_drawer_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "শিফট শুরুর ক্যাশ লিখুন। শুরুর ক্যাশ, পেমেন্টের ধরন, শেষের মিল",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_009",
+      "approved": true,
+      "scheduled_at": "2026-12-24T11:00:00+06:00",
+      "expires_at": "2026-12-25T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "গ্রাহক কী লিখে খুঁজছেন?\n\nআপনার প্রতিষ্ঠানের নামের বাইরেও গ্রাহক কী প্রশ্ন নিয়ে সার্চ করতে পারেন, তা লিখে দেখুন।\n\nসেবার নাম, প্রয়োজন ও এলাকার ভাষা আলাদা হতে পারে। সেই প্রশ্নের সঙ্গে ওয়েবসাইটের তথ্যের মিল আছে কি না পর্যালোচনা করুন।\n\nআপনার সেবা খুঁজতে গ্রাহক কোন কথাটি ব্যবহার করেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-009.png",
+        "sha256": "13ad5b61927ab8a0682c4b2bab355ec66e13361e3f74e2fe80a7053e6696a10c"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "9",
+        "title": "গ্রাহক কী লিখে খুঁজছেন?",
+        "pillar": "growth",
+        "source_post_ids": "day1_slot1_agency_seo_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "গ্রাহক কী লিখে খুঁজছেন?। সার্চের প্রশ্ন, প্রাসঙ্গিক উত্তর, নিজস্ব ব্যাখ্যা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_010",
+      "approved": true,
+      "scheduled_at": "2026-12-25T11:00:00+06:00",
+      "expires_at": "2026-12-26T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ফেরতের আলোচনায় তথ্য সঙ্গে রাখুন\n\nসরবরাহকারীর সঙ্গে স্টক ফেরত নিয়ে কথা বলার আগে সংশ্লিষ্ট পণ্য, ব্যাচ ও পরিমাণের তালিকা তৈরি করুন।\n\nক্রয়ের রেকর্ড থাকলে সেটিও মিলিয়ে নিন। পরিষ্কার তথ্য নিয়ে আলোচনা করলে কোন বিষয়টি বাকি আছে তা বোঝা সহজ হয়।\n\nআপনার ফেরতের তালিকায় কোন তথ্যটি বেশি খুঁজতে হয়?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-010.png",
+        "sha256": "b31f2e2ecd0ef9037ab6d4f7ab121c39d9ccdad4f5e0cf708f5a2cbfea5cbc8b"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "10",
+        "title": "ফেরতের আলোচনায় তথ্য সঙ্গে রাখুন",
+        "pillar": "inventory",
+        "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ফেরতের আলোচনায় তথ্য সঙ্গে রাখুন। সরবরাহকারীর তথ্য, স্টকের তালিকা, যোগাযোগের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_011",
+      "approved": true,
+      "scheduled_at": "2026-12-26T11:00:00+06:00",
+      "expires_at": "2026-12-27T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "দাম বলার আগে প্রশ্নটি বুঝুন\n\nকেউ শুধু দাম জানতে চাইলেও তার প্রয়োজন সম্পর্কে একটি প্রাসঙ্গিক প্রশ্ন করা যায়।\n\nকী খুঁজছেন তা বুঝে সঠিক তথ্য দিন। একই উত্তর সবাইকে পাঠানোর আগে সেটি ওই আলোচনার সঙ্গে মানাচ্ছে কি না দেখুন।\n\nআপনার ইনবক্সে কোন প্রশ্নটি কথোপকথন এগিয়ে নেয়?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-011.png",
+        "sha256": "b6b6fc084bf84918994842db529e5dd15294355a0481b575e35327b944734ed3"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "11",
+        "title": "দাম বলার আগে প্রশ্নটি বুঝুন",
+        "pillar": "brand",
+        "source_post_ids": "day4_slot1_agency_social_commerce",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "দাম বলার আগে প্রশ্নটি বুঝুন। প্রশ্নটি বুঝুন, তথ্য দিন, পরের ধাপ জানান",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_012",
+      "approved": true,
+      "scheduled_at": "2026-12-27T11:00:00+06:00",
+      "expires_at": "2026-12-28T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "বাকির হিসাব খুঁজে পাওয়া যায়?\n\nকোন রসিদের বিপরীতে কত বাকি, তা খুঁজে পেতে যদি অনেক পাতা উল্টাতে হয়, রেকর্ডের বিন্যাসটি দেখুন।\n\nনাম ও রসিদের পরিচয়ের সঙ্গে পরিশোধের তথ্য রাখুন। একই ব্যক্তির পুরনো ও নতুন হিসাব যেন ভুল করে এক না হয়ে যায়।\n\nআপনার বাকি হিসাবের কোন তথ্যটি দ্রুত পাওয়া দরকার?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-012.png",
+        "sha256": "978911ad010552d9d12d55973a84854ca44c41a643a8225a536580d760ef232d"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "12",
+        "title": "বাকির হিসাব খুঁজে পাওয়া যায়?",
+        "pillar": "operations",
+        "source_post_ids": "day6_slot2_aidly_deepdive_video",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "বাকির হিসাব খুঁজে পাওয়া যায়?। পরিষ্কার লেজার, সম্মানজনক স্মরণ, সমন্বয়ের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_013",
+      "approved": true,
+      "scheduled_at": "2026-12-28T11:00:00+06:00",
+      "expires_at": "2026-12-29T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ক্রিয়েটিভ বদলানোর কারণ লিখুন\n\nনতুন বিজ্ঞাপন বানানোর আগে পুরনোটি নিয়ে আপনার প্রশ্নটি লিখুন।\n\nশিরোনাম অস্পষ্ট, ছবি অপ্রাসঙ্গিক নাকি যোগাযোগের পথ বোঝা যাচ্ছে না? একটি নির্দিষ্ট প্রশ্ন থাকলে নতুন কাজের ফল তুলনা করা সহজ হয়।\n\nআপনার পরের ক্রিয়েটিভে কী পরীক্ষা করতে চান?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-013.png",
+        "sha256": "034ddfcae5af5e95c7efb2c504b25c233db5d1f9d0207179beccd6f74ff59876"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "13",
+        "title": "ক্রিয়েটিভ বদলানোর কারণ লিখুন",
+        "pillar": "growth",
+        "source_post_ids": "day2_slot1_agency_boosting_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ক্রিয়েটিভ বদলানোর কারণ লিখুন। একটি অনুমান, সীমিত পরিবর্তন, ফল নথিভুক্ত",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_014",
+      "approved": true,
+      "scheduled_at": "2026-12-29T11:00:00+06:00",
+      "expires_at": "2026-12-30T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "নতুন স্টক নেওয়ার ছোট বিরতি\n\nস্টক আসার সময় চালানের সঙ্গে পণ্যের পরিচয় ও পরিমাণ মিলিয়ে নিন।\n\nঅমিল থাকলে সাধারণ স্টকে মিশিয়ে দেওয়ার আগে লিখে রাখুন। প্যাকেট হাতে থাকা অবস্থাতেই প্রয়োজনীয় তথ্য যাচাই করলে পরে খোঁজার কাজটি সহজ হয়।\n\nস্টক গ্রহণের সময় আপনার শেষ যাচাইটি কী?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-014.png",
+        "sha256": "7d5d9276c9ed5915be71ebd24ce5cb1f1f8d99260228c769f59a246a3f277813"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "14",
+        "title": "নতুন স্টক নেওয়ার ছোট বিরতি",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "নতুন স্টক নেওয়ার ছোট বিরতি। চালান মিলান, পরিমাণ গুনুন, রেকর্ড যাচাই",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_015",
+      "approved": true,
+      "scheduled_at": "2026-12-30T11:00:00+06:00",
+      "expires_at": "2026-12-31T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "একটি কাজ বুঝিয়ে পোস্ট করুন\n\nআপনার কাজের এমন একটি ধাপ বেছে নিন যা গ্রাহক প্রায়ই জানতে চান।\n\nকী করতে হয় এবং কোথায় ভুল বোঝাবুঝি হয় তা সহজভাবে লিখুন। নিজের কাজের সঙ্গে সম্পর্কহীন বড় দাবি যোগ না করেও একটি পোস্ট উপকারী হতে পারে।\n\nআপনার সেবা সম্পর্কে কোন ধাপটি মানুষ কম বোঝেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-015.png",
+        "sha256": "3ce097bc5e08fe1c6a84f98f9564a025126d32e1402cf9eb53cc76cc5c5a055e"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "15",
+        "title": "একটি কাজ বুঝিয়ে পোস্ট করুন",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "একটি কাজ বুঝিয়ে পোস্ট করুন। বাস্তব প্রশ্ন, সহজ ব্যাখ্যা, ছোট উদাহরণ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_016",
+      "approved": true,
+      "scheduled_at": "2026-12-31T11:00:00+06:00",
+      "expires_at": "2027-01-01T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "দূর থেকে দেখার আগে ঠিক করুন\n\nদোকানের বাইরে থেকে কোন তথ্যটি দেখতে চান, আগে সেটি লিখুন।\n\nনিজের ব্যবহার করা ফোন বা ল্যাপটপে প্রয়োজনীয় দৃশ্যটি দেখা যায় কি না ডেমোতে যাচাই করুন। শুধু একটি সুন্দর স্ক্রিন দেখে পুরো কাজের সিদ্ধান্ত নেওয়া জরুরি নয়।\n\nAidly PMS-এর ডেমোতে আপনার দূর থেকে দেখার প্রয়োজনটি জানান।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-016.png",
+        "sha256": "06c898684076f7f15dcb5b2a6f33e1f157bcbf348aa1b0342bcdb5f447880be1"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "16",
+        "title": "দূর থেকে দেখার আগে ঠিক করুন",
+        "pillar": "operations",
+        "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "দূর থেকে দেখার আগে ঠিক করুন। নিজস্ব লগইন, প্রয়োজনীয় অ্যাক্সেস, বাস্তব পরিবেশে পরীক্ষা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_017",
+      "approved": true,
+      "scheduled_at": "2027-01-01T11:00:00+06:00",
+      "expires_at": "2027-01-02T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "অনলাইনে ঠিকানাটি মেলে তো?\n\nওয়েবসাইট, সামাজিক পেজ ও ব্যবসার প্রোফাইলে প্রতিষ্ঠানের নাম ও ঠিকানা মিলিয়ে দেখুন।\n\nকোথাও পুরনো তথ্য থাকলে গ্রাহক ভুল জায়গায় যোগাযোগ করতে পারেন। নিজের প্রতিষ্ঠানের তথ্য খুঁজে দেখে এই ছোট যাচাইটি শুরু করতে পারেন।\n\nআপনার ঠিকানা অনলাইনে একইভাবে লেখা আছে?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-017.png",
+        "sha256": "74f2bd5ad9703c6b37fbba9a90b75e196219992531fa827cc9ca9fe04bd74d20"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "17",
+        "title": "অনলাইনে ঠিকানাটি মেলে তো?",
+        "pillar": "growth",
+        "source_post_ids": "sched_20261126_agency_local_seo",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "অনলাইনে ঠিকানাটি মেলে তো?। সঠিক পরিচয়, চলতি তথ্য, কাজের যোগাযোগ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_018",
+      "approved": true,
+      "scheduled_at": "2027-01-02T11:00:00+06:00",
+      "expires_at": "2027-01-03T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "সব স্টক একদিনে নয়\n\nপুরো দোকানের হিসাব একসঙ্গে দেখার সুযোগ না থাকলে পর্যালোচনার জন্য ছোট একটি অংশ বেছে নিন।\n\nকোন অংশটি দেখা হয়েছে এবং কোনটি বাকি, তা লিখে রাখুন। পরিকল্পনা ছাড়া এলোমেলো গণনার বদলে একটি অনুসরণযোগ্য তালিকা কাজে আসে।\n\nপ্রথমে কোন শেলফটি গুনতে চান?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-018.png",
+        "sha256": "32621b68b9ed4e1358ac09553338b6aef21157867fc640408ff6f7e1a06f9888"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "18",
+        "title": "সব স্টক একদিনে নয়",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "সব স্টক একদিনে নয়। ছোট অংশ বাছুন, একইভাবে গুনুন, কারণ লিখে রাখুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_019",
+      "approved": true,
+      "scheduled_at": "2027-01-03T11:00:00+06:00",
+      "expires_at": "2027-01-04T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "প্রশ্নের উত্তর প্রথমেই দিন\n\nকেউ সেবার পদ্ধতি জানতে চাইলে বড় ভূমিকার আগে সেই প্রশ্নের উত্তর দিন।\n\nদরকারি শর্ত থাকলে পরিষ্কার করে বলুন। একটি ছোট পোস্টেও পাঠকের মূল প্রশ্নের উত্তর এবং পরের যোগাযোগের পথ রাখা সম্ভব।\n\nআপনার পেজে কোন প্রশ্নটির সরাসরি উত্তর দরকার?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-019.png",
+        "sha256": "88ec9d909b60d20bf1969764fd34724505281a36a7ba03387becdcbac41ea079"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "19",
+        "title": "প্রশ্নের উত্তর প্রথমেই দিন",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "প্রশ্নের উত্তর প্রথমেই দিন। সাধারণ প্রশ্ন, সরাসরি উত্তর, হালনাগাদ তথ্য",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_020",
+      "approved": true,
+      "scheduled_at": "2027-01-04T11:00:00+06:00",
+      "expires_at": "2027-01-05T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "কার কাজ কোথায় শেষ হয়?\n\nবিল করা, স্টক এন্ট্রি ও হিসাব সংশোধনের দায়িত্ব সবসময় একই ব্যক্তির নাও হতে পারে।\n\nপ্রতিটি কাজের দায়িত্ব পরিষ্কার করে লিখুন। সফটওয়্যারে কী করা সম্ভব দেখার আগে টিমের প্রয়োজনটি বুঝে নেওয়া ভালো।\n\nআপনার টিমে কোন দায়িত্বটি এখন অস্পষ্ট?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-020.png",
+        "sha256": "78107bf32f8a439be6325da891fdfa617c4b562e7e507fd66c79e2114cf8c7be"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "20",
+        "title": "কার কাজ কোথায় শেষ হয়?",
+        "pillar": "operations",
+        "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "কার কাজ কোথায় শেষ হয়?। কাজের দায়িত্ব, যতটুকু দরকার, পরিবর্তনের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_021",
+      "approved": true,
+      "scheduled_at": "2027-01-05T11:00:00+06:00",
+      "expires_at": "2027-01-06T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "রিপোর্টের সংখ্যাটি কী বোঝায়?\n\nকোনো রিপোর্টে কনভার্সন লেখা থাকলে সেটি ঠিক কোন কাজকে বোঝাচ্ছে জেনে নিন।\n\nফোন কল, ফর্ম বা অর্ডার এক ধরনের তথ্য নয়। একই শব্দ ব্যবহার করলেও টিমের সবাই একই অর্থ বুঝছেন কি না মিলিয়ে দেখুন।\n\nআপনার রিপোর্টে কনভার্সনের সংজ্ঞা কী?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-021.png",
+        "sha256": "6bcadc4b9de23550ec3a78d7de4d9246f393d893b0f4964d36dcdaa780b7ce64"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "21",
+        "title": "রিপোর্টের সংখ্যাটি কী বোঝায়?",
+        "pillar": "growth",
+        "source_post_ids": "day5_slot1_agency_data_retargeting",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "রিপোর্টের সংখ্যাটি কী বোঝায়?। তথ্যের উৎস, সংজ্ঞা মিলান, সীমা বুঝে সিদ্ধান্ত",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_022",
+      "approved": true,
+      "scheduled_at": "2027-01-06T11:00:00+06:00",
+      "expires_at": "2027-01-07T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ডেমোতে নিজের কাজ নিয়ে যান\n\nসুন্দর স্ক্রিন দেখার পাশাপাশি আপনার প্রতিষ্ঠানের একটি দৈনন্দিন কাজ দেখতে চাইতে পারেন।\n\nনমুনা তথ্য দিয়ে শুরু থেকে শেষ পর্যন্ত ধাপটি দেখুন। বাস্তব গ্রাহকের সংবেদনশীল তথ্যের বদলে নিরাপদ উদাহরণ ব্যবহার করুন।\n\nAidly PMS-এর ডেমোর জন্য কোন কাজটি বেছে নেবেন?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-022.png",
+        "sha256": "c3283ca1c903f50e94772dc6f44dd52734c1c4a840f535568cca9b5827bcc5b2"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "22",
+        "title": "ডেমোতে নিজের কাজ নিয়ে যান",
+        "pillar": "operations",
+        "source_post_ids": "day2_slot2_aidly_walkthrough_video",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ডেমোতে নিজের কাজ নিয়ে যান। নিজের পরিস্থিতি, হাতে করে পরীক্ষা, প্রশ্নের উত্তর",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_023",
+      "approved": true,
+      "scheduled_at": "2027-01-07T11:00:00+06:00",
+      "expires_at": "2027-01-08T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "আপনার পেজের ভাষা চেনা যায়?\n\nএক পোস্টে খুব আনুষ্ঠানিক, আরেক পোস্টে অকারণ চাপ দেওয়া ভাষা থাকলে পাঠকের অভিজ্ঞতা বদলে যায়।\n\nটিমের জন্য কয়েকটি ভালো উদাহরণ রাখুন। ব্র্যান্ড কীভাবে প্রশ্নের উত্তর দেয়, সেই স্বরটি লেখাতেও ধরে রাখার চেষ্টা করুন।\n\nআপনার ব্র্যান্ডের লেখার ধরন কোন কথায় বোঝাবেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-023.png",
+        "sha256": "d2659a0e4ab6dfe23947812325ac3caec6e4c68b685473e863dcb0734a7a05c9"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "23",
+        "title": "আপনার পেজের ভাষা চেনা যায়?",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "আপনার পেজের ভাষা চেনা যায়?। চেনা ভাষা, একই পরিচয়, প্রাসঙ্গিক নতুন বিষয়",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_024",
+      "approved": true,
+      "scheduled_at": "2027-01-08T11:00:00+06:00",
+      "expires_at": "2027-01-09T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "সপ্তাহ শেষে একটি প্রশ্ন রাখুন\n\nস্টক ও হিসাবের রিপোর্ট দেখে আপনার কোন প্রশ্নটির উত্তর দরকার, আগে লিখুন।\n\nকোন পণ্যের রেকর্ড মেলেনি বা কোন কাজটি বাকি আছে, সেটি দেখতে পারেন। অনেক সংখ্যা দেখার চেয়ে একটি বাস্তব প্রশ্ন নিয়ে বসা কাজে লাগে।\n\nএই সপ্তাহে আপনার হিসাবের মূল প্রশ্নটি কী?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-024.png",
+        "sha256": "bac78f9feaf6b0947ce6cbc1a3dd0b6c06aca53127abec03315c7ccc6bdebf61"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "24",
+        "title": "সপ্তাহ শেষে একটি প্রশ্ন রাখুন",
+        "pillar": "inventory",
+        "source_post_ids": "day5_slot2_aidly_roi_savings",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "সপ্তাহ শেষে একটি প্রশ্ন রাখুন। রেকর্ড দেখুন, কারণ খুঁজুন, পরের কাজ লিখুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_025",
+      "approved": true,
+      "scheduled_at": "2027-01-09T11:00:00+06:00",
+      "expires_at": "2027-01-10T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "আগ্রহী মানুষটির পরের প্রশ্ন কী?\n\nকেউ আপনার সেবার তথ্য দেখেছেন মানেই তাঁর সব প্রশ্নের উত্তর মিলেছে, এমন নয়।\n\nসিদ্ধান্ত নেওয়ার আগে কোন তথ্যটি দরকার হতে পারে ভেবে দেখুন। পরের কনটেন্টে সেই প্রশ্নের উত্তর দিন, শুধু একই বিক্রির বাক্য ঘুরিয়ে পাঠাবেন না।\n\nগ্রাহক সিদ্ধান্ত নেওয়ার আগে আপনাকে কী জিজ্ঞেস করেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-025.png",
+        "sha256": "0ed517a82c776f091824d8d7a1e251a553eb550523dc14acfdcc58e5759845ca"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "25",
+        "title": "আগ্রহী মানুষটির পরের প্রশ্ন কী?",
+        "pillar": "growth",
+        "source_post_ids": "day5_slot1_agency_data_retargeting",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "আগ্রহী মানুষটির পরের প্রশ্ন কী?। আগ্রহের প্রেক্ষাপট, অনুমোদিত ব্যবহার, প্রাসঙ্গিক পরের বার্তা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_026",
+      "approved": true,
+      "scheduled_at": "2027-01-10T11:00:00+06:00",
+      "expires_at": "2027-01-11T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "কোন লিডটি কাজে লাগছে?\n\nসব ইনবক্স মেসেজ এক ধরনের সম্ভাবনা নয়।\n\nকেউ দাম জানতে চান, কেউ নিজের প্রয়োজন বুঝিয়ে বলেন। সেলস টিমকে দিয়ে আলোচনার ফল লিখিয়ে রাখুন। বিজ্ঞাপনের রিপোর্টের পাশে এই তথ্য থাকলে পরের সিদ্ধান্ত নেওয়া সহজ হয়।\n\nলিডের মান বুঝতে আপনার টিম কী লিখে রাখে?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-026.png",
+        "sha256": "e54739dc83fe4db224624350811a8ed273072abc16694922f702407e1e0ebfd4"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "26",
+        "title": "কোন লিডটি কাজে লাগছে?",
+        "pillar": "growth",
+        "source_post_ids": "day1_slot1_agency_roi_funnel",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "কোন লিডটি কাজে লাগছে?। ব্যবসার লক্ষ্য, সঠিক পরিমাপ, পরবর্তী পদক্ষেপ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_027",
+      "approved": true,
+      "scheduled_at": "2027-01-11T11:00:00+06:00",
+      "expires_at": "2027-01-12T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "স্টক এন্ট্রিতে কী বাদ যাচ্ছে?\n\nশুধু মোট পিস লিখে রাখলে কোন ব্যাচের কত স্টক আছে তা বোঝা কঠিন হয়।\n\nপণ্যের পরিচয়, পরিমাণ এবং মেয়াদের তথ্য একই রেকর্ডে রাখার অভ্যাস করুন। সফটওয়্যার দেখার সময় নিজের একটি নমুনা পণ্য দিয়ে এই কাজটি পরীক্ষা করুন।\n\nAidly PMS-এর ডেমোতে আপনার স্টক এন্ট্রির ধাপটি নিয়ে আলোচনা করুন।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-027.png",
+        "sha256": "4ffe069d2b920826ec55df4191dd2adb162b0367a1098fedae127f2e403a9ed1"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "27",
+        "title": "স্টক এন্ট্রিতে কী বাদ যাচ্ছে?",
+        "pillar": "inventory",
+        "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "স্টক এন্ট্রিতে কী বাদ যাচ্ছে?। পণ্যের পরিচয়, ব্যাচের হিসাব, মেয়াদের তারিখ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_028",
+      "approved": true,
+      "scheduled_at": "2027-01-12T11:00:00+06:00",
+      "expires_at": "2027-01-13T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "এক পোস্টে একটি বিষয় রাখুন\n\nএকটি পোস্টে সব সেবা, সব অফার এবং সব যোগাযোগের পথ ঢোকালে মূল কথাটি হারিয়ে যায়।\n\nপাঠক কী মনে রাখবেন, আগে সেই বাক্যটি লিখুন। বাকি তথ্য তার সঙ্গে সরাসরি যুক্ত না হলে পরের পোস্টের জন্য রাখুন।\n\nআপনার পরের পোস্টের মূল কথাটি এক বাক্যে লিখতে পারবেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-028.png",
+        "sha256": "9b83ce5233aa29807270818cca183b89e711e675d224d854ab07eedda67669c4"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "28",
+        "title": "এক পোস্টে একটি বিষয় রাখুন",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "এক পোস্টে একটি বিষয় রাখুন। পাঠকের প্রশ্ন, একটি বিষয়, স্পষ্ট পরের ধাপ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_029",
+      "approved": true,
+      "scheduled_at": "2027-01-13T11:00:00+06:00",
+      "expires_at": "2027-01-14T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "বারকোড কাজ করছে কি না দেখুন\n\nসফটওয়্যারের ডেমোতে শুধু তৈরি করা বিল দেখবেন না।\n\nনিজের ব্যবহার করা স্ক্যানার ও একটি নমুনা পণ্য দিয়ে খোঁজা থেকে রসিদ পর্যন্ত পুরো ধাপ দেখুন। কোথাও হাতে তথ্য লিখতে হচ্ছে কি না, সেটিও নোট করুন।\n\nAidly PMS-এর ডেমোর জন্য আপনার কাউন্টারের কাজের তালিকা নিয়ে আসুন।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-029.png",
+        "sha256": "b39c67bfa97286556c8793149d83b21996bf5ac87c832cc132c55863827bb537"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "29",
+        "title": "বারকোড কাজ করছে কি না দেখুন",
+        "pillar": "operations",
+        "source_post_ids": "day3_slot2_aidly_pos_spotlight",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "বারকোড কাজ করছে কি না দেখুন। সঠিক পণ্য, পরিমাণ যাচাই, রসিদ মিলিয়ে দিন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_030",
+      "approved": true,
+      "scheduled_at": "2027-01-14T11:00:00+06:00",
+      "expires_at": "2027-01-15T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "মোবাইলে ফর্মটি পূরণ করে দেখুন\n\nফর্ম আছে মানেই সেটি ব্যবহার করা সহজ, এমন নয়।\n\nনিজের ফোন থেকে জমা দিয়ে দেখুন কোন তথ্য চাইছে এবং শেষে কী দেখাচ্ছে। অপ্রয়োজনীয় ঘর থাকলে কেন রাখা হয়েছে, তা নিয়ে টিমের সঙ্গে আলোচনা করুন।\n\nআপনার যোগাযোগ ফর্মটি শেষ কবে নিজে ব্যবহার করেছেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-030.png",
+        "sha256": "71116b447f44fc42d6b9f3c35c6aed734a783d05dca1a7a7b1dc6bac984c8f70"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "30",
+        "title": "মোবাইলে ফর্মটি পূরণ করে দেখুন",
+        "pillar": "growth",
+        "source_post_ids": "day3_slot1_agency_ppc_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "মোবাইলে ফর্মটি পূরণ করে দেখুন। বিজ্ঞাপনের প্রতিশ্রুতি, পৃষ্ঠার তথ্য, সহজ যোগাযোগ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_031",
+      "approved": true,
+      "scheduled_at": "2027-01-15T11:00:00+06:00",
+      "expires_at": "2027-01-16T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "সতর্কতা দেখার পর কাজ কী?\n\nকোনো সতর্কতা এলেই কাজ শেষ হয়ে যায় না।\n\nতালিকাটি কে দেখবেন, কে স্টক যাচাই করবেন এবং কার সঙ্গে পরের আলোচনা হবে, আগে ঠিক করুন। সফটওয়্যারের ডেমোতে তথ্য দেখার পাশাপাশি এই কাজের ধাপটি মিলিয়ে নিন।\n\nAidly PMS-এর ডেমোতে মেয়াদ ব্যবস্থাপনার ধাপ নিয়ে কথা বলুন।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-031.png",
+        "sha256": "868ac2bbffa93cec6ae1d54e867aaaecdd1115b811fb62956b7d1e0e47f59b86"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "31",
+        "title": "সতর্কতা দেখার পর কাজ কী?",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "সতর্কতা দেখার পর কাজ কী?। মেয়াদ দেখুন, আলাদা তালিকা, দায়িত্ব ঠিক করুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_032",
+      "approved": true,
+      "scheduled_at": "2027-01-16T11:00:00+06:00",
+      "expires_at": "2027-01-17T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "চেনা বিন্যাসে নতুন বিষয় বলুন\n\nপ্রতিটি পোস্টে একেবারে আলাদা রঙ ও ফন্ট ব্যবহার করলে ব্র্যান্ডের পরিচয় ছড়িয়ে যেতে পারে।\n\nএকটি নির্দিষ্ট বিন্যাস রেখে বিষয় অনুযায়ী লেখা ও চিত্র বদলান। এতে একই পেজের পোস্ট হিসেবে কাজগুলো চিনতে সুবিধা হয়।\n\nআপনার ব্র্যান্ডের নির্দিষ্ট রঙ ও লেখার ধরন ঠিক করা আছে?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-032.png",
+        "sha256": "eba74fe8688d0157bd3c0d50a88db728b07382132eab3e44abd1e640b319a638"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "32",
+        "title": "চেনা বিন্যাসে নতুন বিষয় বলুন",
+        "pillar": "brand",
+        "source_post_ids": "sched_20261202_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "চেনা বিন্যাসে নতুন বিষয় বলুন। পড়ার মতো শিরোনাম, পরিমিত লেখা, চেনা রঙ ও বিন্যাস",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_033",
+      "approved": true,
+      "scheduled_at": "2027-01-17T11:00:00+06:00",
+      "expires_at": "2027-01-18T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "সব পেমেন্টকে ক্যাশ ভাববেন না\n\nমোট বিক্রির মধ্যে নগদ ও ডিজিটাল পেমেন্ট আলাদা থাকতে পারে।\n\nড্রয়ার মেলানোর সময় শুধু মোট বিক্রির সংখ্যা দেখে সিদ্ধান্ত নেবেন না। পেমেন্টের ধরন অনুযায়ী রেকর্ড মিলিয়ে দেখার অভ্যাস রাখুন।\n\nআপনার হিসাবের কোন পেমেন্টটি আলাদা করে দেখা দরকার?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-033.png",
+        "sha256": "8aec6d0c2a421ed2ac7e6113fdf34c22a6e9a77e85b913d567b248312654f40d"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "33",
+        "title": "সব পেমেন্টকে ক্যাশ ভাববেন না",
+        "pillar": "operations",
+        "source_post_ids": "day3_slot2_aidly_pms_cash_drawer_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "সব পেমেন্টকে ক্যাশ ভাববেন না। শুরুর ক্যাশ, পেমেন্টের ধরন, শেষের মিল",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_034",
+      "approved": true,
+      "scheduled_at": "2027-01-18T11:00:00+06:00",
+      "expires_at": "2027-01-19T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "একটি প্রশ্নের পরিষ্কার উত্তর দিন\n\nসার্চের জন্য লেখা মানে একই শব্দ বারবার বসানো নয়।\n\nপাঠক যে প্রশ্ন নিয়ে পৃষ্ঠায় এসেছেন, তার উত্তরটি পরিষ্কার করে লিখুন। নিজের সেবার প্রাসঙ্গিক উদাহরণ থাকলে ব্যবহার করুন, কিন্তু প্রমাণ ছাড়া ফলাফলের দাবি যোগ করবেন না।\n\nআপনার ওয়েবসাইটে কোন প্রশ্নটির উত্তর এখনো নেই?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-034.png",
+        "sha256": "50ff368bd69cd4cba4994ee71f4c297f292ecfcd3b9a5b1cc76ae6d5469bd61b"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "34",
+        "title": "একটি প্রশ্নের পরিষ্কার উত্তর দিন",
+        "pillar": "growth",
+        "source_post_ids": "day1_slot1_agency_seo_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "একটি প্রশ্নের পরিষ্কার উত্তর দিন। সার্চের প্রশ্ন, প্রাসঙ্গিক উত্তর, নিজস্ব ব্যাখ্যা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_035",
+      "approved": true,
+      "scheduled_at": "2027-01-19T11:00:00+06:00",
+      "expires_at": "2027-01-20T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "কে যোগাযোগ করেছেন লিখে রাখুন\n\nএকই স্টক নিয়ে টিমের একাধিক সদস্য আলাদা কথা বললে বিভ্রান্তি হতে পারে।\n\nকে যোগাযোগ করেছেন, কী উত্তর পেয়েছেন এবং পরের যোগাযোগ কবে হবে, তা লিখুন। দায়িত্ব বদলালেও আলোচনার ধারাবাহিকতা বজায় থাকে।\n\nসরবরাহকারীর আলোচনার রেকর্ড কোথায় রাখেন?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-035.png",
+        "sha256": "cca84419861461ac6ac9d7b5640617ec07fafd5431fb1bfba9a9e89176e8a75d"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "35",
+        "title": "কে যোগাযোগ করেছেন লিখে রাখুন",
+        "pillar": "inventory",
+        "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "কে যোগাযোগ করেছেন লিখে রাখুন। সরবরাহকারীর তথ্য, স্টকের তালিকা, যোগাযোগের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_036",
+      "approved": true,
+      "scheduled_at": "2027-01-20T11:00:00+06:00",
+      "expires_at": "2027-01-21T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ইনবক্সের উত্তর গুছিয়ে রাখুন\n\nবারবার প্রয়োজন হয় এমন তথ্যের একটি ছোট উত্তরভান্ডার তৈরি করুন।\n\nপণ্যের তথ্য বদলালে উত্তরগুলোও আপডেট করুন। প্রস্তুত উত্তর সময় বাঁচাতে পারে, কিন্তু গ্রাহকের প্রশ্ন না পড়ে পাঠালে ভুল তথ্য চলে যাওয়ার ঝুঁকি থাকে।\n\nআপনার প্রস্তুত উত্তরগুলো শেষ কবে যাচাই করেছেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-036.png",
+        "sha256": "e1cfd4eb7341b8c3cc9a4c3cd5b68a0a61e155d7298c3aae77fc6558801695c2"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "36",
+        "title": "ইনবক্সের উত্তর গুছিয়ে রাখুন",
+        "pillar": "brand",
+        "source_post_ids": "day4_slot1_agency_social_commerce",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ইনবক্সের উত্তর গুছিয়ে রাখুন। প্রশ্নটি বুঝুন, তথ্য দিন, পরের ধাপ জানান",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_037",
+      "approved": true,
+      "scheduled_at": "2027-01-21T11:00:00+06:00",
+      "expires_at": "2027-01-22T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "স্মরণবার্তা পাঠানোর আগে মিলান\n\nবকেয়ার কথা মনে করিয়ে দেওয়ার আগে পরিশোধের সর্বশেষ তথ্য মিলিয়ে নিন।\n\nবার্তায় ভদ্র ভাষা ব্যবহার করুন এবং যোগাযোগের উপযুক্ত অনুমতি ও পদ্ধতি মেনে চলুন। সংবেদনশীল কেনাকাটার বিবরণ অপ্রয়োজনে বার্তায় দেবেন না।\n\nআপনার টিম স্মরণবার্তার আগে হিসাব যাচাই করে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-037.png",
+        "sha256": "cbf947f8354a2033b7d47adf19c46cf4d207b5b8fc9b5375217483d7648723f2"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "37",
+        "title": "স্মরণবার্তা পাঠানোর আগে মিলান",
+        "pillar": "operations",
+        "source_post_ids": "day6_slot2_aidly_deepdive_video",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "স্মরণবার্তা পাঠানোর আগে মিলান। পরিষ্কার লেজার, সম্মানজনক স্মরণ, সমন্বয়ের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_038",
+      "approved": true,
+      "scheduled_at": "2027-01-22T11:00:00+06:00",
+      "expires_at": "2027-01-23T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "একসঙ্গে সব বদলাবেন কেন?\n\nএকটি বিজ্ঞাপনের ছবি, লেখা ও প্রস্তাব সব একসঙ্গে বদলালে কোন পরিবর্তনটি কাজে লাগল বোঝা কঠিন হতে পারে।\n\nসম্ভব হলে একটি মূল পরিবর্তন বেছে নিয়ে পরীক্ষা সাজান। তুলনার সময় সময়সীমা ও অন্যান্য পার্থক্যও নোট করুন।\n\nএইবার শুধু কোন বিষয়টি বদলে দেখবেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-038.png",
+        "sha256": "6de24d6fe991a67c4f49135f17c0807a68eda3bbb8491e6745eeaee11998d766"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "38",
+        "title": "একসঙ্গে সব বদলাবেন কেন?",
+        "pillar": "growth",
+        "source_post_ids": "day2_slot1_agency_boosting_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "একসঙ্গে সব বদলাবেন কেন?। একটি অনুমান, সীমিত পরিবর্তন, ফল নথিভুক্ত",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_039",
+      "approved": true,
+      "scheduled_at": "2027-01-23T11:00:00+06:00",
+      "expires_at": "2027-01-24T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "এন্ট্রির পর আবার দেখে নিন\n\nচালান থেকে তথ্য লেখা শেষ হওয়ার পরে একটি নমুনা রেকর্ড আবার মিলিয়ে দেখুন।\n\nপরিমাণের একক ও ব্যাচের তথ্য ভুল বোঝা হয়েছে কি না যাচাই করুন। ছোট এই পর্যালোচনা পরের স্টক গণনার জন্য একটি পরিষ্কার শুরু দেয়।\n\nআপনার টিম নতুন এন্ট্রি কীভাবে যাচাই করে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-039.png",
+        "sha256": "f5a7777c394a92b547811cd261b07c0c4df415c491fec496a7ada19f3365e291"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "39",
+        "title": "এন্ট্রির পর আবার দেখে নিন",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "এন্ট্রির পর আবার দেখে নিন। চালান মিলান, পরিমাণ গুনুন, রেকর্ড যাচাই",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_040",
+      "approved": true,
+      "scheduled_at": "2027-01-24T11:00:00+06:00",
+      "expires_at": "2027-01-25T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "উদাহরণ হলে উদাহরণই বলুন\n\nবোঝানোর জন্য বানানো পরিস্থিতি ব্যবহার করলে সেটিকে উদাহরণ হিসেবে পরিচয় দিন।\n\nবাস্তব গ্রাহকের ঘটনা বা ফলাফল বলে উপস্থাপন করবেন না। এতে পাঠক কোনটি ব্যাখ্যা আর কোনটি প্রমাণ, তা আলাদা করে বুঝতে পারেন।\n\nআপনার পোস্টের উদাহরণটি পাঠক ঠিকভাবে বুঝতে পারবেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-040.png",
+        "sha256": "be42f767df2f50e59742c977d9a13f23f6a387b9c05da4eac3ac4f51cce01a0b"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "40",
+        "title": "উদাহরণ হলে উদাহরণই বলুন",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "উদাহরণ হলে উদাহরণই বলুন। বাস্তব প্রশ্ন, সহজ ব্যাখ্যা, ছোট উদাহরণ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_041",
+      "approved": true,
+      "scheduled_at": "2027-01-25T11:00:00+06:00",
+      "expires_at": "2027-01-26T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "একটি লগইন সবার জন্য নয়\n\nকাজের দায়িত্ব অনুযায়ী আলাদা লগইন ও প্রয়োজনীয় অ্যাক্সেসের ব্যবস্থা আছে কি না দেখুন।\n\nকার কাজের জন্য কোন তথ্য দরকার, তা আগে বোঝা প্রয়োজন। একসঙ্গে একই লগইন ব্যবহার করলে পরে কে কী করেছেন বোঝা কঠিন হতে পারে।\n\nআপনার টিমের লগইনের ব্যবস্থা কীভাবে করা আছে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-041.png",
+        "sha256": "0401d585041e4f0a05be3b4d7f34386c569283b3392451e611f4f78230b37ffe"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "41",
+        "title": "একটি লগইন সবার জন্য নয়",
+        "pillar": "operations",
+        "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "একটি লগইন সবার জন্য নয়। নিজস্ব লগইন, প্রয়োজনীয় অ্যাক্সেস, বাস্তব পরিবেশে পরীক্ষা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_042",
+      "approved": true,
+      "scheduled_at": "2027-01-26T11:00:00+06:00",
+      "expires_at": "2027-01-27T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ব্যবসার সময় বদলালে জানান\n\nখোলা থাকার সময় বা যোগাযোগের ব্যবস্থা বদলালে সংশ্লিষ্ট অনলাইন প্রোফাইলেও তথ্যটি দেখুন।\n\nগ্রাহক পুরনো তথ্য দেখে এলে অসুবিধা হতে পারে। কোন জায়গায় তথ্য আপডেট করতে হয়, তার একটি তালিকা রাখুন।\n\nআপনার প্রোফাইলের সময়সূচি কে আপডেট করেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-042.png",
+        "sha256": "7719b390a6d92a5cf2b250569a13935f75c1225cc0c166ff68f2e511f820c215"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "42",
+        "title": "ব্যবসার সময় বদলালে জানান",
+        "pillar": "growth",
+        "source_post_ids": "sched_20261126_agency_local_seo",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ব্যবসার সময় বদলালে জানান। সঠিক পরিচয়, চলতি তথ্য, কাজের যোগাযোগ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_043",
+      "approved": true,
+      "scheduled_at": "2027-01-27T11:00:00+06:00",
+      "expires_at": "2027-01-28T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "গণনার নিয়ম সবার কাছে স্পষ্ট?\n\nদুজন কর্মী একই পণ্য আলাদা এককে গুনলে ফল ভিন্ন হতে পারে।\n\nগণনার আগে একক ও রেকর্ড করার নিয়ম ঠিক করুন। অমিল দেখা দিলে আবার কীভাবে যাচাই করবেন, তার একটি সহজ ধাপ রাখুন।\n\nআপনার স্টক গণনার নিয়ম কি লিখে রাখা আছে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-043.png",
+        "sha256": "a45d7f90177f18811e12dba209e5b193048d21a7d35789cce2614ef092b75bf0"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "43",
+        "title": "গণনার নিয়ম সবার কাছে স্পষ্ট?",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "গণনার নিয়ম সবার কাছে স্পষ্ট?। ছোট অংশ বাছুন, একইভাবে গুনুন, কারণ লিখে রাখুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_044",
+      "approved": true,
+      "scheduled_at": "2027-01-28T11:00:00+06:00",
+      "expires_at": "2027-01-29T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "দামের প্রশ্নে অস্পষ্টতা কমান\n\nএকই সেবার কাজের পরিধি আলাদা হতে পারে।\n\nমূল্য আলোচনা করতে কী তথ্য দরকার, তা পাঠককে জানান। যাচাই ছাড়া নির্দিষ্ট মূল্য বা সব ক্ষেত্রে একই ফলের প্রতিশ্রুতি দেওয়ার বদলে আলোচনার ভিত্তি পরিষ্কার করুন।\n\nআপনার সেবার কাজের পরিধি গ্রাহক কীভাবে বোঝেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-044.png",
+        "sha256": "4d84e7d21e9a44da1c7d6b90612e20b224a6c1b51faa88f77b2aedde6f03aaef"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "44",
+        "title": "দামের প্রশ্নে অস্পষ্টতা কমান",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "দামের প্রশ্নে অস্পষ্টতা কমান। সাধারণ প্রশ্ন, সরাসরি উত্তর, হালনাগাদ তথ্য",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_045",
+      "approved": true,
+      "scheduled_at": "2027-01-29T11:00:00+06:00",
+      "expires_at": "2027-01-30T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ডেমোতে আলাদা ভূমিকা দেখুন\n\nশুধু মালিকের লগইন দিয়ে সব স্ক্রিন দেখা হলে কর্মীর অভিজ্ঞতা বোঝা যায় না।\n\nএকটি নমুনা দায়িত্ব নিয়ে সেই ভূমিকায় প্রয়োজনীয় কাজটি পরীক্ষা করতে বলুন। কোন তথ্য দেখা বা পরিবর্তন করা যাবে, তা জিজ্ঞেস করুন।\n\nAidly PMS-এর ডেমোতে আপনার কর্মীদের ভূমিকা নিয়ে আলোচনা করুন।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-045.png",
+        "sha256": "59c70fb5d3f50bd30d60d0eabf1f0b47071c8fb80c90a9fbe769595a574c94b2"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "45",
+        "title": "ডেমোতে আলাদা ভূমিকা দেখুন",
+        "pillar": "operations",
+        "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ডেমোতে আলাদা ভূমিকা দেখুন। কাজের দায়িত্ব, যতটুকু দরকার, পরিবর্তনের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_046",
+      "approved": true,
+      "scheduled_at": "2027-01-30T11:00:00+06:00",
+      "expires_at": "2027-01-31T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "বিজ্ঞাপন আর সেলসের তথ্য মিলান\n\nঅ্যাড প্ল্যাটফর্মের রিপোর্টের পাশে সেলস টিমের রেকর্ড দেখুন।\n\nসময়সীমা ও হিসাবের সংজ্ঞা আলাদা হলে সংখ্যাও ভিন্ন হতে পারে। পার্থক্য দেখেই একটি উৎসকে ভুল বলার আগে কী মাপা হয়েছে তা বোঝার চেষ্টা করুন।\n\nআপনার দুই রিপোর্টের কোন পার্থক্যটি ব্যাখ্যা করা দরকার?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-046.png",
+        "sha256": "88a3aa1894846b07c952f0d823f9930e307df3c13ef2c66f5e34df28f4ac6f77"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "46",
+        "title": "বিজ্ঞাপন আর সেলসের তথ্য মিলান",
+        "pillar": "growth",
+        "source_post_ids": "day5_slot1_agency_data_retargeting",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "বিজ্ঞাপন আর সেলসের তথ্য মিলান। তথ্যের উৎস, সংজ্ঞা মিলান, সীমা বুঝে সিদ্ধান্ত",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_047",
+      "approved": true,
+      "scheduled_at": "2027-01-31T11:00:00+06:00",
+      "expires_at": "2027-02-01T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ডেমো শেষে কী বুঝলেন লিখুন\n\nএকটি ডেমো শেষে ভালো লেগেছে বলার পাশাপাশি কী পরিষ্কার হয়েছে তা লিখুন।\n\nকোন প্রশ্নের উত্তর বাকি এবং কোথায় আরও পরীক্ষা দরকার, আলাদা করুন। পরের আলোচনায় সেই তালিকা নিয়ে গেলে সময়টি ভালোভাবে ব্যবহার করা যায়।\n\nআপনার সফটওয়্যার বাছাইয়ের প্রধান প্রশ্নটি কী?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-047.png",
+        "sha256": "b7d0176369258ee7922d89076407c14e6dbf55c025c60b7149c59f72f2800168"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "47",
+        "title": "ডেমো শেষে কী বুঝলেন লিখুন",
+        "pillar": "operations",
+        "source_post_ids": "day2_slot2_aidly_walkthrough_video",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ডেমো শেষে কী বুঝলেন লিখুন। নিজের পরিস্থিতি, হাতে করে পরীক্ষা, প্রশ্নের উত্তর",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_048",
+      "approved": true,
+      "scheduled_at": "2027-02-01T11:00:00+06:00",
+      "expires_at": "2027-02-02T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "একটি বিষয়ের আলাদা দিক দেখান\n\nএকই সেবার কথা বলা মানেই একই ক্যাপশন আবার প্রকাশ করা নয়।\n\nএকটি দিন সমস্যা বুঝিয়ে বলুন, অন্য দিন যাচাইয়ের তালিকা দিন। বিষয় পরিচিত থাকলেও প্রতিটি পোস্টে পাঠকের জন্য আলাদা কাজের তথ্য রাখুন।\n\nআপনার সেবার কোন দিকটি এখনো ব্যাখ্যা করা হয়নি?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-048.png",
+        "sha256": "3c34887d0225bcd636ee1d9c7bc96d5f8a91cbc9dc4e796361151d9019173218"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "48",
+        "title": "একটি বিষয়ের আলাদা দিক দেখান",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "একটি বিষয়ের আলাদা দিক দেখান। চেনা ভাষা, একই পরিচয়, প্রাসঙ্গিক নতুন বিষয়",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_049",
+      "approved": true,
+      "scheduled_at": "2027-02-02T11:00:00+06:00",
+      "expires_at": "2027-02-03T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "বিক্রির সংখ্যার পাশে খরচ দেখুন\n\nমোট বিক্রি দেখেই ব্যবসার পুরো ফল বোঝা যায় না।\n\nসংশ্লিষ্ট খরচ, ফেরত ও বাকি হিসাব কোন রেকর্ডে আছে, তা জেনে রাখুন। আপনার হিসাবপদ্ধতি অনুযায়ী দায়িত্বপ্রাপ্ত ব্যক্তির সঙ্গে সংখ্যাগুলো মিলিয়ে দেখুন।\n\nকোন তথ্যটি না থাকলে আপনার রিপোর্ট অসম্পূর্ণ লাগে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-049.png",
+        "sha256": "a1e27974ee74a07d5eefd3d499f19245611c273e10252d164d2b2133160e13de"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "49",
+        "title": "বিক্রির সংখ্যার পাশে খরচ দেখুন",
+        "pillar": "inventory",
+        "source_post_ids": "day5_slot2_aidly_roi_savings",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "বিক্রির সংখ্যার পাশে খরচ দেখুন। রেকর্ড দেখুন, কারণ খুঁজুন, পরের কাজ লিখুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_050",
+      "approved": true,
+      "scheduled_at": "2027-02-03T11:00:00+06:00",
+      "expires_at": "2027-02-04T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "তথ্য ব্যবহারের উদ্দেশ্য পরিষ্কার করুন\n\nকাস্টমারের তথ্য সংগ্রহের আগে কোন কাজের জন্য লাগবে তা ঠিক করুন।\n\nপ্রয়োজনের বাইরে তথ্য চাওয়া বা অপ্রাসঙ্গিক কাজে ব্যবহার করা এড়িয়ে চলুন। প্ল্যাটফর্মের বর্তমান নিয়ম ও আপনার প্রতিষ্ঠানের অনুমোদিত পদ্ধতি যাচাই করে পরিকল্পনা করুন।\n\nআপনার টিম তথ্য ব্যবহারের উদ্দেশ্য কীভাবে জানায়?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-050.png",
+        "sha256": "af98d781af45b4b05564347bf8873b4f5ac9c14b34155d8c2b3977bc5d1ff29d"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "50",
+        "title": "তথ্য ব্যবহারের উদ্দেশ্য পরিষ্কার করুন",
+        "pillar": "growth",
+        "source_post_ids": "day5_slot1_agency_data_retargeting",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "তথ্য ব্যবহারের উদ্দেশ্য পরিষ্কার করুন। আগ্রহের প্রেক্ষাপট, অনুমোদিত ব্যবহার, প্রাসঙ্গিক পরের বার্তা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_051",
+      "approved": true,
+      "scheduled_at": "2027-02-04T11:00:00+06:00",
+      "expires_at": "2027-02-05T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "একটি ফানেলে একটি পরের ধাপ\n\nপরিচিতি তৈরির পোস্ট দেখেই সবাই কেনার সিদ্ধান্ত নেবেন না।\n\nআগ্রহী মানুষটির পরের প্রশ্নের উত্তর কোথায় পাবেন, সেটি ভেবে রাখুন। পণ্য সম্পর্কে জানার জায়গা, আলোচনা করার পথ এবং অর্ডারের ধাপ যেন আলাদা করে বোঝা যায়।\n\nআপনার ক্রেতা কোন ধাপে সবচেয়ে বেশি আটকে যান?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-051.png",
+        "sha256": "2389264c9c375317059bcbd261cc5f51d0fa913e8d2160b36ae20331605b2e22"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "51",
+        "title": "একটি ফানেলে একটি পরের ধাপ",
+        "pillar": "growth",
+        "source_post_ids": "day1_slot1_agency_roi_funnel",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "একটি ফানেলে একটি পরের ধাপ। ব্যবসার লক্ষ্য, সঠিক পরিমাপ, পরবর্তী পদক্ষেপ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_052",
+      "approved": true,
+      "scheduled_at": "2027-02-05T11:00:00+06:00",
+      "expires_at": "2027-02-06T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "শেলফের সঙ্গে রেকর্ড মেলান\n\nস্ক্রিনে একটি সংখ্যা দেখা যাচ্ছে বলেই শেলফে একই পরিমাণ থাকবে, এমন ধরে নেবেন না।\n\nএকটি ছোট অংশ বেছে হাতে গুনে রেকর্ডের সঙ্গে মিলিয়ে দেখুন। অমিল পেলে কোন ব্যাচে হয়েছে, তা লিখে সংশোধনের কারণ সংরক্ষণ করুন।\n\nনিয়মিত কোন শেলফটি যাচাই করলে আপনার কাজের সুবিধা হবে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-052.png",
+        "sha256": "02a53f4b59aa0078115f607871d5628cdcb1f9fcfc6056b2535199167524f4ef"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "52",
+        "title": "শেলফের সঙ্গে রেকর্ড মেলান",
+        "pillar": "inventory",
+        "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "শেলফের সঙ্গে রেকর্ড মেলান। পণ্যের পরিচয়, ব্যাচের হিসাব, মেয়াদের তারিখ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_053",
+      "approved": true,
+      "scheduled_at": "2027-02-06T11:00:00+06:00",
+      "expires_at": "2027-02-07T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "কনটেন্ট ক্যালেন্ডারে প্রশ্ন রাখুন\n\nক্যালেন্ডারে শুধু পণ্যের নাম লিখলে লেখার সময় আবার শুরু থেকে ভাবতে হয়।\n\nপ্রতিটি দিনের পাশে পাঠকের প্রশ্ন এবং উত্তরটির দিক লিখে রাখুন। একই বিষয়কে ব্যাখ্যা, ব্যবহারিক তালিকা ও আলোচনা হিসেবে আলাদা দিনে সাজানো যায়।\n\nInfo AidTech-এর সঙ্গে আপনার কনটেন্ট পরিকল্পনা নিয়ে কথা বলতে ইনবক্স করুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-053.png",
+        "sha256": "7235a650a9344009ec84875748b58b35fa687d59b63eecaff37bc4a7be30361e"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "53",
+        "title": "কনটেন্ট ক্যালেন্ডারে প্রশ্ন রাখুন",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "কনটেন্ট ক্যালেন্ডারে প্রশ্ন রাখুন। পাঠকের প্রশ্ন, একটি বিষয়, স্পষ্ট পরের ধাপ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_054",
+      "approved": true,
+      "scheduled_at": "2027-02-07T11:00:00+06:00",
+      "expires_at": "2027-02-08T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "বিল সংশোধনের কারণ লিখুন\n\nভুল পরিমাণ বা ভুল পণ্য ধরা পড়লে তা সংশোধনের একটি নির্দিষ্ট পদ্ধতি থাকা দরকার।\n\nকে পরিবর্তন করলেন এবং কেন করলেন, সেই তথ্য রাখুন। সংশোধনের রেকর্ড থাকলে পরে ক্যাশ ও স্টকের অমিল খুঁজতে সুবিধা হয়।\n\nআপনার টিম বিল সংশোধনের কারণ কোথায় রাখে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-054.png",
+        "sha256": "233babfbde0beeb8b0c55ae989926acfdd32777d03e6e164dfaa7a7c5262c1cc"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "54",
+        "title": "বিল সংশোধনের কারণ লিখুন",
+        "pillar": "operations",
+        "source_post_ids": "day3_slot2_aidly_pos_spotlight",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "বিল সংশোধনের কারণ লিখুন। সঠিক পণ্য, পরিমাণ যাচাই, রসিদ মিলিয়ে দিন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_055",
+      "approved": true,
+      "scheduled_at": "2027-02-08T11:00:00+06:00",
+      "expires_at": "2027-02-09T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "বোতামের পর কী হয় জানিয়ে দিন\n\nকেউ যোগাযোগের বোতাম চাপলে ফোন হবে, মেসেজ যাবে, নাকি ফর্ম খুলবে? বোতামের লেখায় সেই কাজটি বোঝানোর চেষ্টা করুন।\n\nকাজটি শেষ হলে একটি পরিষ্কার নিশ্চিতকরণ দেখানোও ব্যবহারকারীর অভিজ্ঞতার অংশ।\n\nওয়েবসাইটের যোগাযোগের পথ নিয়ে Info AidTech-এর সঙ্গে আলোচনা করুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-055.png",
+        "sha256": "0de2fa4a39276e1ec94624a6c9ff5c9cc39552d02d029fc5ede26489c79ecc2f"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "55",
+        "title": "বোতামের পর কী হয় জানিয়ে দিন",
+        "pillar": "growth",
+        "source_post_ids": "day3_slot1_agency_ppc_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "বোতামের পর কী হয় জানিয়ে দিন। বিজ্ঞাপনের প্রতিশ্রুতি, পৃষ্ঠার তথ্য, সহজ যোগাযোগ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_056",
+      "approved": true,
+      "scheduled_at": "2027-02-09T11:00:00+06:00",
+      "expires_at": "2027-02-10T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ফেরতের নিয়ম আগে জেনে রাখুন\n\nসব সরবরাহকারীর ফেরত নেওয়ার শর্ত এক নাও হতে পারে।\n\nসংশ্লিষ্ট প্রতিষ্ঠানের বর্তমান নিয়ম ও সময়সীমা তাদের কাছ থেকেই জেনে রাখুন। শুধু মেয়াদের সতর্কতার ওপর নির্ভর না করে যোগাযোগ ও প্রয়োজনীয় কাগজপত্রের তথ্যও সংরক্ষণ করুন।\n\nআপনার টিম ফেরতের শর্ত কোথায় লিখে রাখে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-056.png",
+        "sha256": "7a6fab8967ccc67022ca9f2b915aa72df86b07d48fc6b341f9814c6b5f4e8840"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "56",
+        "title": "ফেরতের নিয়ম আগে জেনে রাখুন",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ফেরতের নিয়ম আগে জেনে রাখুন। মেয়াদ দেখুন, আলাদা তালিকা, দায়িত্ব ঠিক করুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_057",
+      "approved": true,
+      "scheduled_at": "2027-02-10T11:00:00+06:00",
+      "expires_at": "2027-02-11T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "শিরোনাম আর ক্যাপশন একসঙ্গে দেখুন\n\nছবিতে একটি প্রতিশ্রুতি, ক্যাপশনে অন্য কথা হলে পাঠক বিভ্রান্ত হতে পারেন।\n\nদুটো একসঙ্গে পড়ে মূল কথাটি মিলিয়ে নিন। কোনো সংখ্যা বা ফলাফলের দাবি থাকলে প্রকাশের আগে তার প্রমাণও খুঁজে দেখুন।\n\nএকটি পোস্টের কপি ও ডিজাইন নিয়ে Info AidTech-এর সঙ্গে আলোচনা করুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-057.png",
+        "sha256": "c0e11608c1b6309f1b298e4d23454135d0bc4dcc2cf371b977dab9233de059e2"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "57",
+        "title": "শিরোনাম আর ক্যাপশন একসঙ্গে দেখুন",
+        "pillar": "brand",
+        "source_post_ids": "sched_20261202_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "শিরোনাম আর ক্যাপশন একসঙ্গে দেখুন। পড়ার মতো শিরোনাম, পরিমিত লেখা, চেনা রঙ ও বিন্যাস",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_058",
+      "approved": true,
+      "scheduled_at": "2027-02-11T11:00:00+06:00",
+      "expires_at": "2027-02-12T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "খরচের ছোট রেকর্ডও রাখুন\n\nড্রয়ার থেকে ছোট একটি খরচ হলেও তার কারণ ও দায়িত্বপ্রাপ্ত ব্যক্তির তথ্য রাখুন।\n\nপরে হিসাব মেলানোর সময় স্মৃতির ওপর নির্ভর করতে হবে না। আপনার ব্যবহৃত পদ্ধতিতে এই তথ্য কীভাবে রাখা যায়, তা টিমকে দেখিয়ে দিন।\n\nAidly PMS-এর ডেমোতে আপনার দৈনিক খরচের হিসাবের ধাপটি যাচাই করুন।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-058.png",
+        "sha256": "85ad86fc138c9e0039dd154cd30631df8644ce7cf842091c9fbc4c7d0eed70ed"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "58",
+        "title": "খরচের ছোট রেকর্ডও রাখুন",
+        "pillar": "operations",
+        "source_post_ids": "day3_slot2_aidly_pms_cash_drawer_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "খরচের ছোট রেকর্ডও রাখুন। শুরুর ক্যাশ, পেমেন্টের ধরন, শেষের মিল",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_059",
+      "approved": true,
+      "scheduled_at": "2027-02-12T11:00:00+06:00",
+      "expires_at": "2027-02-13T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "পুরনো সেবার পৃষ্ঠা পড়ুন\n\nআপনার টিম যে ভাষায় সেবা বোঝান, ওয়েবসাইটেও কি সেই ভাষা আছে? পুরনো পৃষ্ঠা পড়ে ভুল তথ্য বা অস্পষ্ট কথাগুলো চিহ্নিত করুন।\n\nযোগাযোগের আগে গ্রাহকের জানা দরকার এমন বিষয়গুলো সহজে পাওয়া যাচ্ছে কি না দেখুন।\n\nসেবার পৃষ্ঠা পর্যালোচনায় Info AidTech-এর সঙ্গে আলোচনা করতে পারেন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-059.png",
+        "sha256": "3e2b553d747f0222fa235c5fd684963eceb9a4aefbf92a196b6277c0c919a8ed"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "59",
+        "title": "পুরনো সেবার পৃষ্ঠা পড়ুন",
+        "pillar": "growth",
+        "source_post_ids": "day1_slot1_agency_seo_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "পুরনো সেবার পৃষ্ঠা পড়ুন। সার্চের প্রশ্ন, প্রাসঙ্গিক উত্তর, নিজস্ব ব্যাখ্যা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_060",
+      "approved": true,
+      "scheduled_at": "2027-02-13T11:00:00+06:00",
+      "expires_at": "2027-02-14T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ফেরতের স্টক আলাদা করে মিলান\n\nফেরতের জন্য বেছে রাখা পণ্য যেন সাধারণ স্টকের হিসাবের সঙ্গে অস্পষ্টভাবে মিশে না থাকে।\n\nআপনার প্রতিষ্ঠানের নিয়ম অনুযায়ী পরিমাণ ও অবস্থান চিহ্নিত করুন। সফটওয়্যারের ডেমোতে এই পরিস্থিতির হিসাব কীভাবে হবে, তা জিজ্ঞেস করুন।\n\nAidly PMS-এর ডেমোর জন্য একটি নমুনা ফেরতের পরিস্থিতি নিয়ে আসুন।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-060.png",
+        "sha256": "12f108661eee7eb7d89374ed6f2680caa968b1e4f422bc959afe42a188688e39"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "60",
+        "title": "ফেরতের স্টক আলাদা করে মিলান",
+        "pillar": "inventory",
+        "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ফেরতের স্টক আলাদা করে মিলান। সরবরাহকারীর তথ্য, স্টকের তালিকা, যোগাযোগের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_061",
+      "approved": true,
+      "scheduled_at": "2027-02-14T11:00:00+06:00",
+      "expires_at": "2027-02-15T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "যোগাযোগের পরের ধাপ বলুন\n\nপ্রয়োজনের তথ্য দেওয়ার পরে গ্রাহক কীভাবে আলোচনা এগিয়ে নিতে পারেন, তা স্পষ্ট করুন।\n\nফোনে কথা হবে নাকি বিস্তারিত বার্তা লাগবে, সেটি জানিয়ে দিন। এমন কিছু প্রতিশ্রুতি দেবেন না যা টিম বাস্তবে পালন করতে পারবে না।\n\nইনবক্সের কাজের ধাপ সাজাতে Info AidTech-এর সঙ্গে কথা বলুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-061.png",
+        "sha256": "dcf549e606a96aa7a6b57098075c629ec11d589a1e5c5f621333264b734939a8"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "61",
+        "title": "যোগাযোগের পরের ধাপ বলুন",
+        "pillar": "brand",
+        "source_post_ids": "day4_slot1_agency_social_commerce",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "যোগাযোগের পরের ধাপ বলুন। প্রশ্নটি বুঝুন, তথ্য দিন, পরের ধাপ জানান",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_062",
+      "approved": true,
+      "scheduled_at": "2027-02-15T11:00:00+06:00",
+      "expires_at": "2027-02-16T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "আংশিক পরিশোধ আলাদা করে রাখুন\n\nএকটি বাকি হিসাব একাধিকবারে পরিশোধ হতে পারে।\n\nপ্রতিবারের পরিমাণ ও তারিখ লিখে রাখলে বাকি অংশ বুঝতে সুবিধা হয়। ডেমোর সময় এমন একটি নমুনা পরিস্থিতি দিয়ে রেকর্ডটি দেখতে চাইতে পারেন।\n\nAidly PMS-এর ডেমোতে আংশিক পরিশোধের হিসাব কীভাবে হবে জিজ্ঞেস করুন।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-062.png",
+        "sha256": "3a29b594680989544412649f13c2ad53a06ffd0418d23e939b3ab437771b00ac"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "62",
+        "title": "আংশিক পরিশোধ আলাদা করে রাখুন",
+        "pillar": "operations",
+        "source_post_ids": "day6_slot2_aidly_deepdive_video",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "আংশিক পরিশোধ আলাদা করে রাখুন। পরিষ্কার লেজার, সম্মানজনক স্মরণ, সমন্বয়ের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_063",
+      "approved": true,
+      "scheduled_at": "2027-02-16T11:00:00+06:00",
+      "expires_at": "2027-02-17T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ফল বোঝার সময় আগে ঠিক করুন\n\nঅল্প কিছু প্রতিক্রিয়া দেখেই একটি ক্রিয়েটিভকে সেরা বলা কঠিন।\n\nকী তথ্য দেখে সিদ্ধান্ত নেবেন এবং কখন পর্যালোচনা করবেন, আগে ঠিক করুন। প্রয়োজনীয় তথ্য না পেলে সিদ্ধান্তের পাশে সেই সীমাবদ্ধতাটিও লিখুন।\n\nক্রিয়েটিভ পরীক্ষা সাজাতে Info AidTech-এর সঙ্গে আলোচনা করুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-063.png",
+        "sha256": "ea81f4973e0bed266c0a75946b2a8dd6ebf99dc17ec337179bc0c82bf0a27141"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "63",
+        "title": "ফল বোঝার সময় আগে ঠিক করুন",
+        "pillar": "growth",
+        "source_post_ids": "day2_slot1_agency_boosting_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ফল বোঝার সময় আগে ঠিক করুন। একটি অনুমান, সীমিত পরিবর্তন, ফল নথিভুক্ত",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_064",
+      "approved": true,
+      "scheduled_at": "2027-02-17T11:00:00+06:00",
+      "expires_at": "2027-02-18T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "দাম ও পরিমাণের একক পরিষ্কার রাখুন\n\nবক্স, স্ট্রিপ বা পিস, কোন এককে পরিমাণ লেখা হয়েছে তা যেন সবার কাছে স্পষ্ট থাকে।\n\nএকটি এককের দাম অন্য এককের সঙ্গে তুলনা করলে হিসাব অস্পষ্ট হতে পারে। সফটওয়্যার দেখার সময় নিজের কাজের একক দিয়ে উদাহরণ চাইতে পারেন।\n\nAidly PMS-এর ডেমোতে আপনার স্টকের এককগুলোর হিসাব আলোচনা করুন।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-064.png",
+        "sha256": "bf0f7a11694ece3fe98b91a9a79729edde24749afb99e2cdc3ae98c34952b912"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "64",
+        "title": "দাম ও পরিমাণের একক পরিষ্কার রাখুন",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "দাম ও পরিমাণের একক পরিষ্কার রাখুন। চালান মিলান, পরিমাণ গুনুন, রেকর্ড যাচাই",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_065",
+      "approved": true,
+      "scheduled_at": "2027-02-18T11:00:00+06:00",
+      "expires_at": "2027-02-19T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "একটি তালিকা কাজে লাগার মতো করুন\n\nঅনেক বিষয় একসঙ্গে দেওয়ার বদলে পাঠক আজ ব্যবহার করতে পারবেন এমন কয়েকটি ধাপ লিখুন।\n\nপ্রতিটি ধাপে একটি কাজ রাখুন। শুধু সুন্দর শব্দ নয়, কাজটি কীভাবে শুরু করবেন সেটি বোঝানোই তালিকার মূল উদ্দেশ্য।\n\nব্যবহারিক কনটেন্ট তৈরি নিয়ে Info AidTech-এর সঙ্গে আলোচনা করুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-065.png",
+        "sha256": "d0a6b229e3126792356d12db8efd2f8d2420c39e89a0d5e7af41b3909565ef04"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "65",
+        "title": "একটি তালিকা কাজে লাগার মতো করুন",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "একটি তালিকা কাজে লাগার মতো করুন। বাস্তব প্রশ্ন, সহজ ব্যাখ্যা, ছোট উদাহরণ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_066",
+      "approved": true,
+      "scheduled_at": "2027-02-19T11:00:00+06:00",
+      "expires_at": "2027-02-20T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ইন্টারনেটের বাস্তব অবস্থায় দেখুন\n\nডেমোর পরিবেশ আর আপনার দোকানের কাজের পরিবেশ এক নাও হতে পারে।\n\nব্যবহৃত ডিভাইস ও সংযোগে প্রয়োজনীয় ধাপগুলো পরীক্ষা করুন। সংযোগে সমস্যা হলে কাজের অনুমোদিত বিকল্প পদ্ধতি কী হবে, সেটিও জেনে রাখুন।\n\nআপনার দৈনন্দিন কাজের কোন পরিস্থিতি ডেমোতে দেখতে চান?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-066.png",
+        "sha256": "1e104579fd95b9a8d4a8f59c1a28c5f9b7bc5d5fe639fadd8474e3e0384afd29"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "66",
+        "title": "ইন্টারনেটের বাস্তব অবস্থায় দেখুন",
+        "pillar": "operations",
+        "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ইন্টারনেটের বাস্তব অবস্থায় দেখুন। নিজস্ব লগইন, প্রয়োজনীয় অ্যাক্সেস, বাস্তব পরিবেশে পরীক্ষা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_067",
+      "approved": true,
+      "scheduled_at": "2027-02-20T11:00:00+06:00",
+      "expires_at": "2027-02-21T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ছবিতে বর্তমান প্রতিষ্ঠান দেখান\n\nপ্রোফাইলে ব্যবহৃত ছবি প্রতিষ্ঠান ও সেবার বর্তমান অবস্থার সঙ্গে মানাচ্ছে কি না দেখুন।\n\nঅনুমতি ছাড়া কারও ব্যক্তিগত ছবি ব্যবহার করবেন না। সাধারণ কিন্তু প্রাসঙ্গিক ছবি গ্রাহককে জায়গা ও সেবা বুঝতে সাহায্য করতে পারে।\n\nলোকাল উপস্থিতি পর্যালোচনায় Info AidTech-এর সঙ্গে কথা বলুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-067.png",
+        "sha256": "521955e6d1bf636db8af01f3c17c4ff803704f58412060a4274621b65e6fffad"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "67",
+        "title": "ছবিতে বর্তমান প্রতিষ্ঠান দেখান",
+        "pillar": "growth",
+        "source_post_ids": "sched_20261126_agency_local_seo",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ছবিতে বর্তমান প্রতিষ্ঠান দেখান। সঠিক পরিচয়, চলতি তথ্য, কাজের যোগাযোগ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_068",
+      "approved": true,
+      "scheduled_at": "2027-02-21T11:00:00+06:00",
+      "expires_at": "2027-02-22T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "অমিল মানেই সংখ্যা বদল নয়\n\nহাতে গোনা সংখ্যা ও রেকর্ড না মিললে শুধু সংখ্যা সংশোধন করে থামবেন না।\n\nসাম্প্রতিক বিক্রি, গ্রহণ বা ফেরতের কোন তথ্য বাদ গেছে কি না দেখুন। কারণটি লিখে রাখলে একই ধরনের অমিল চিনতে সুবিধা হয়।\n\nAidly PMS-এর ডেমোতে স্টক অমিলের একটি পরিস্থিতি নিয়ে আলোচনা করুন।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-068.png",
+        "sha256": "360fbd01eef507e0fea5223fa7a8397f555f79bf48ea218a41c5509deec4c968"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "68",
+        "title": "অমিল মানেই সংখ্যা বদল নয়",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "অমিল মানেই সংখ্যা বদল নয়। ছোট অংশ বাছুন, একইভাবে গুনুন, কারণ লিখে রাখুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_069",
+      "approved": true,
+      "scheduled_at": "2027-02-22T11:00:00+06:00",
+      "expires_at": "2027-02-23T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ডেমোর আগে প্রশ্নের তালিকা পাঠান\n\nডেমো বা আলোচনা আরও কার্যকর করতে গ্রাহক কোন কাজটি দেখতে চান, তা জানতে পারেন।\n\nপ্রস্তুত প্রশ্ন থাকলে কথোপকথন নির্দিষ্ট থাকে। উত্তর জানা না থাকলে পরে যাচাই করে জানাবেন বলাই সৎ ও পরিষ্কার যোগাযোগ।\n\nপ্রশ্নভিত্তিক কনটেন্ট সাজাতে Info AidTech-এর সঙ্গে যোগাযোগ করুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-069.png",
+        "sha256": "654f90682a52a123effa66d0b953749e7d04a126960d6daf8a22c79a851e913f"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "69",
+        "title": "ডেমোর আগে প্রশ্নের তালিকা পাঠান",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ডেমোর আগে প্রশ্নের তালিকা পাঠান। সাধারণ প্রশ্ন, সরাসরি উত্তর, হালনাগাদ তথ্য",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_070",
+      "approved": true,
+      "scheduled_at": "2027-02-23T11:00:00+06:00",
+      "expires_at": "2027-02-24T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "সংশোধনের অনুমতি আলাদা করে ভাবুন\n\nপ্রতিদিনের তথ্য দেখা আর পুরনো রেকর্ড বদলানোর দায়িত্ব এক নয়।\n\nআপনার টিমে কে কোন পরিবর্তন অনুমোদন করবেন, তা ঠিক করুন। কোনো ভুল সংশোধন হলে আগের তথ্য ও কারণ সংরক্ষণের পদ্ধতিও জেনে নিন।\n\nপুরনো রেকর্ড পরিবর্তনের অনুমতি কার কাছে থাকে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-070.png",
+        "sha256": "d7d84a0f02468c8d196b5c5a1e0ad4e698da55d74f5ddeae5434e56a0b195c22"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "70",
+        "title": "সংশোধনের অনুমতি আলাদা করে ভাবুন",
+        "pillar": "operations",
+        "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "সংশোধনের অনুমতি আলাদা করে ভাবুন। কাজের দায়িত্ব, যতটুকু দরকার, পরিবর্তনের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_071",
+      "approved": true,
+      "scheduled_at": "2027-02-24T11:00:00+06:00",
+      "expires_at": "2027-02-25T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "পরিমাপের ঘাটতিও লিখে রাখুন\n\nসব তথ্য সবসময় পাওয়া যাবে এমন নিশ্চয়তা নেই।\n\nকোনো ধাপের তথ্য না থাকলে রিপোর্টে সেটি উল্লেখ করুন। অসম্পূর্ণ তথ্যকে সম্পূর্ণ ধরে ফলাফলের প্রতিশ্রুতি দেওয়ার বদলে পরের যাচাইয়ের কাজটি নির্দিষ্ট করুন।\n\nপরিমাপের পরিকল্পনা নিয়ে Info AidTech-এর সঙ্গে আলোচনা করুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-071.png",
+        "sha256": "e9a6bb6201946b8ae6ad34b1e9aeeaff31b6b52155bdf21688faa32288d1a403"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "71",
+        "title": "পরিমাপের ঘাটতিও লিখে রাখুন",
+        "pillar": "growth",
+        "source_post_ids": "day5_slot1_agency_data_retargeting",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "পরিমাপের ঘাটতিও লিখে রাখুন। তথ্যের উৎস, সংজ্ঞা মিলান, সীমা বুঝে সিদ্ধান্ত",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_072",
+      "approved": true,
+      "scheduled_at": "2027-02-25T11:00:00+06:00",
+      "expires_at": "2027-02-26T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "টিমকে শেখানোর সময় রাখুন\n\nনতুন পদ্ধতি নেওয়ার সময় শুধু সেটআপের দিন নয়, টিমের শেখার ধাপটিও ভাবুন।\n\nকে কোন কাজ শিখবেন এবং কোথায় প্রশ্ন জানাবেন, তা নির্দিষ্ট করুন। প্রশিক্ষণ বা সহায়তার বর্তমান ব্যবস্থা সরাসরি জেনে নিন।\n\nAidly PMS নিয়ে আলোচনায় আপনার টিমের প্রশিক্ষণের প্রয়োজনটি জানান।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-072.png",
+        "sha256": "938b8dfc9508270a9f77e25b730b3ed5b132156edbde9fc2744761b1a016f9e2"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "72",
+        "title": "টিমকে শেখানোর সময় রাখুন",
+        "pillar": "operations",
+        "source_post_ids": "day2_slot2_aidly_walkthrough_video",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "টিমকে শেখানোর সময় রাখুন। নিজের পরিস্থিতি, হাতে করে পরীক্ষা, প্রশ্নের উত্তর",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_073",
+      "approved": true,
+      "scheduled_at": "2027-02-26T11:00:00+06:00",
+      "expires_at": "2027-02-27T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "টিমের জন্য ভালো উদাহরণ রাখুন\n\nযে পোস্টগুলো আপনার ব্র্যান্ডের ভাষা ও তথ্য ঠিকভাবে তুলে ধরে, সেগুলো আলাদা করে রাখুন।\n\nনতুন লেখা পর্যালোচনার সময় উদাহরণগুলো কাজে আসবে। শুধু রঙ নয়, দাবি করার ধরন ও পাঠকের সঙ্গে কথা বলার ভঙ্গিও পরিচয়ের অংশ।\n\nব্র্যান্ডের কনটেন্ট গাইড নিয়ে Info AidTech-এর সঙ্গে কথা বলুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-073.png",
+        "sha256": "e77069c8c2582b02c19499dd0425d7a20ac4d100191525fe5fd801242d39ed9d"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "73",
+        "title": "টিমের জন্য ভালো উদাহরণ রাখুন",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "টিমের জন্য ভালো উদাহরণ রাখুন। চেনা ভাষা, একই পরিচয়, প্রাসঙ্গিক নতুন বিষয়",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_074",
+      "approved": true,
+      "scheduled_at": "2027-02-27T11:00:00+06:00",
+      "expires_at": "2027-02-28T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "সাশ্রয়ের দাবি নিজের হিসাবে যাচাই\n\nকোনো নতুন পদ্ধতিতে কাজের সুবিধা হলে আগে ও পরের তুলনা কীভাবে করবেন, তা ঠিক করুন।\n\nসময় বা ভুলের রেকর্ড রাখার একটি সহজ নিয়ম হতে পারে। মাপা তথ্য ছাড়া নির্দিষ্ট সাশ্রয়ের সংখ্যা ধরে সিদ্ধান্ত নেবেন না।\n\nAidly PMS-এর ডেমোতে আপনার তুলনার প্রয়োজনটি নিয়ে আলোচনা করুন।\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-074.png",
+        "sha256": "d69690e7b349530905d443e1faea9f7b54f11a9287f2f547c87f99043eaafd37"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "74",
+        "title": "সাশ্রয়ের দাবি নিজের হিসাবে যাচাই",
+        "pillar": "inventory",
+        "source_post_ids": "day5_slot2_aidly_roi_savings",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "সাশ্রয়ের দাবি নিজের হিসাবে যাচাই। রেকর্ড দেখুন, কারণ খুঁজুন, পরের কাজ লিখুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_075",
+      "approved": true,
+      "scheduled_at": "2027-02-28T11:00:00+06:00",
+      "expires_at": "2027-03-01T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "পরের বার্তায় নতুন তথ্য দিন\n\nএকই মানুষ বারবার একই বিজ্ঞাপন দেখলে আপনার নতুন কিছু বলার সুযোগ নষ্ট হতে পারে।\n\nআগের কনটেন্টে যা বলা হয়নি, সেই প্রাসঙ্গিক তথ্যটি বেছে নিন। প্রশ্নের উত্তর বা সেবার ধাপ পরিষ্কার করা একটি আলাদা আলোচনা হতে পারে।\n\nপরের কনটেন্টের পরিকল্পনা নিয়ে Info AidTech-এর সঙ্গে আলোচনা করুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-075.png",
+        "sha256": "b11726967a0c5708ee71f0ad454bdb133cb7d8aeda88a9e17ac8a65448ca7876"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "75",
+        "title": "পরের বার্তায় নতুন তথ্য দিন",
+        "pillar": "growth",
+        "source_post_ids": "day5_slot1_agency_data_retargeting",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "পরের বার্তায় নতুন তথ্য দিন। আগ্রহের প্রেক্ষাপট, অনুমোদিত ব্যবহার, প্রাসঙ্গিক পরের বার্তা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_076",
+      "approved": true,
+      "scheduled_at": "2027-03-01T11:00:00+06:00",
+      "expires_at": "2027-03-02T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "রিপোর্ট দেখে পরের কাজ ঠিক করুন\n\nসপ্তাহ শেষে শুধু কত খরচ হয়েছে তা লিখে রাখলে কাজ শেষ হয় না।\n\nকোন বিজ্ঞাপন থেকে কাজের আলোচনা এসেছে এবং কোথায় যোগাযোগ থেমেছে, সেটিও দেখুন। পরের সপ্তাহে বদলাবেন এমন একটি বিষয় বেছে নিয়ে তার ফল আলাদা করে লিখুন।\n\nক্যাম্পেইন পর্যালোচনায় Info AidTech-এর সঙ্গে আলোচনা করতে ইনবক্স করুন।\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-076.png",
+        "sha256": "c08e43266b2022e67cb154f5bfc1683310204a93bf7142975b4d6103cd188143"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "76",
+        "title": "রিপোর্ট দেখে পরের কাজ ঠিক করুন",
+        "pillar": "growth",
+        "source_post_ids": "day1_slot1_agency_roi_funnel",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "রিপোর্ট দেখে পরের কাজ ঠিক করুন। ব্যবসার লক্ষ্য, সঠিক পরিমাপ, পরবর্তী পদক্ষেপ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_077",
+      "approved": true,
+      "scheduled_at": "2027-03-02T11:00:00+06:00",
+      "expires_at": "2027-03-03T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ব্যাচের তথ্য হস্তান্তর করুন\n\nকর্মী বদলের সময় শুধু মোট স্টক বললে কিছু তথ্য বাদ পড়ে যেতে পারে।\n\nযেসব ব্যাচ নিয়ে আলাদা নজর দরকার, সেগুলোর তালিকা পরের দায়িত্বপ্রাপ্ত ব্যক্তিকে দিন। কে তালিকা দেখেছেন এবং কোন কাজটি বাকি, সেটিও লিখে রাখা ভালো।\n\nআপনার স্টক হস্তান্তরের তালিকায় কী থাকে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-077.png",
+        "sha256": "c38ed62d15bdc5de3ffbd3d979e8a07a2bb3ec8038c1db66c9721108fa7e14e7"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "77",
+        "title": "ব্যাচের তথ্য হস্তান্তর করুন",
+        "pillar": "inventory",
+        "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ব্যাচের তথ্য হস্তান্তর করুন। পণ্যের পরিচয়, ব্যাচের হিসাব, মেয়াদের তারিখ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_078",
+      "approved": true,
+      "scheduled_at": "2027-03-03T11:00:00+06:00",
+      "expires_at": "2027-03-04T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "পুরনো প্রশ্নের উত্তর নতুন করে দেখুন\n\nএকটি পুরনো পোস্ট আবার ব্যবহার করার আগে তার তথ্য ও যোগাযোগের পথ যাচাই করুন।\n\nপাঠকের নতুন প্রশ্ন থাকলে উত্তরটি আপডেট করুন। কেবল তারিখ বদলে একই দাবি প্রকাশ করলে পাঠকের প্রয়োজনের সঙ্গে পোস্টের দূরত্ব থেকে যেতে পারে।\n\nকোন পুরনো পোস্টটির নতুন ব্যাখ্যা দরকার বলে মনে হয়?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-078.png",
+        "sha256": "12f83629dc2ff0a3621bf3e6ff2d51ce3accdb15adae5c48f0644df5a27af916"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "78",
+        "title": "পুরনো প্রশ্নের উত্তর নতুন করে দেখুন",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "পুরনো প্রশ্নের উত্তর নতুন করে দেখুন। পাঠকের প্রশ্ন, একটি বিষয়, স্পষ্ট পরের ধাপ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_079",
+      "approved": true,
+      "scheduled_at": "2027-03-04T11:00:00+06:00",
+      "expires_at": "2027-03-05T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ব্যস্ত সময়ের কাজ আলাদা করে দেখুন\n\nফাঁকা সময়ে সহজ মনে হওয়া ধাপ ভিড়ের সময় জটিল লাগতে পারে।\n\nকোন জায়গায় কর্মী থামছেন, তা দেখে নিন। পণ্য খোঁজা, পেমেন্ট নেওয়া বা প্রিন্টের মধ্যে যে ধাপটি বাধা হচ্ছে, আগে সেটি নিয়ে কাজ করুন।\n\nকাউন্টারের কোন ধাপে আপনার টিম বেশি সময় নেয়?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-079.png",
+        "sha256": "fc6926d79df1324240fbc130f6f8d38b232c314887ed8cfb1b901d1c25acba66"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "79",
+        "title": "ব্যস্ত সময়ের কাজ আলাদা করে দেখুন",
+        "pillar": "operations",
+        "source_post_ids": "day3_slot2_aidly_pos_spotlight",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ব্যস্ত সময়ের কাজ আলাদা করে দেখুন। সঠিক পণ্য, পরিমাণ যাচাই, রসিদ মিলিয়ে দিন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_080",
+      "approved": true,
+      "scheduled_at": "2027-03-05T11:00:00+06:00",
+      "expires_at": "2027-03-06T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "একটি পৃষ্ঠা যাচাইয়ের ছোট তালিকা\n\nআপনার সেবার পৃষ্ঠায় কার জন্য সেবাটি, কী নিয়ে আলোচনা করা যাবে এবং যোগাযোগের পথ আছে কি না দেখুন।\n\nপুরনো অফার বা কাজ না করা লিংক থাকলে ঠিক করুন। নতুন বিজ্ঞাপনের আগে এই মৌলিক যাচাইটিও পরিকল্পনায় রাখুন।\n\nকোন পৃষ্ঠাটি আগে পর্যালোচনা করতে চান?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-080.png",
+        "sha256": "73735d9d77be7d1a83a6bf1220d601e304f6be4f3028bc599a10f9974bb1f11f"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "80",
+        "title": "একটি পৃষ্ঠা যাচাইয়ের ছোট তালিকা",
+        "pillar": "growth",
+        "source_post_ids": "day3_slot1_agency_ppc_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "একটি পৃষ্ঠা যাচাইয়ের ছোট তালিকা। বিজ্ঞাপনের প্রতিশ্রুতি, পৃষ্ঠার তথ্য, সহজ যোগাযোগ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_081",
+      "approved": true,
+      "scheduled_at": "2027-03-06T11:00:00+06:00",
+      "expires_at": "2027-03-07T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "মেয়াদের তালিকার অগ্রগতি দেখুন\n\nগত পর্যালোচনায় যে স্টক নিয়ে আলোচনা হয়েছিল, তার কী অগ্রগতি হয়েছে দেখুন।\n\nএকই পণ্য পরের তালিকায় আবার থাকলে কারণ লিখুন। তালিকা তৈরি থেকে সিদ্ধান্ত বাস্তবায়ন পর্যন্ত কাজটি অনুসরণ করলেই রেকর্ডটি কার্যকর হয়।\n\nকোন কাজটি এখনো কারও উত্তরের অপেক্ষায় আছে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-081.png",
+        "sha256": "bf1a089d96ad77ef4c96ccb114e1f7b484bf8f3629f19822db17f59932f2b32a"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "81",
+        "title": "মেয়াদের তালিকার অগ্রগতি দেখুন",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "মেয়াদের তালিকার অগ্রগতি দেখুন। মেয়াদ দেখুন, আলাদা তালিকা, দায়িত্ব ঠিক করুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_082",
+      "approved": true,
+      "scheduled_at": "2027-03-07T11:00:00+06:00",
+      "expires_at": "2027-03-08T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ডিজাইনের ফাইলও গুছিয়ে রাখুন\n\nকোন লোগোটি ব্যবহার হবে, কোন রঙের কোড এবং কোন ফন্ট থাকবে, একটি নথিতে রাখুন।\n\nনতুন ডিজাইনার বা টিম সদস্য এলে শুরু থেকে অনুমান করতে হবে না। একই নির্দেশনা দিয়ে তৈরি কাজ পর্যালোচনা করাও সহজ হয়।\n\nআপনার টিমের জন্য ছোট একটি ডিজাইন গাইড আছে?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-082.png",
+        "sha256": "07489d18bc02b0f9b06a6aafd2b5312857d911064a8c939146748836eea45a71"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "82",
+        "title": "ডিজাইনের ফাইলও গুছিয়ে রাখুন",
+        "pillar": "brand",
+        "source_post_ids": "sched_20261202_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ডিজাইনের ফাইলও গুছিয়ে রাখুন। পড়ার মতো শিরোনাম, পরিমিত লেখা, চেনা রঙ ও বিন্যাস",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_083",
+      "approved": true,
+      "scheduled_at": "2027-03-08T11:00:00+06:00",
+      "expires_at": "2027-03-09T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "অমিল পেলে আগে তথ্য মিলান\n\nক্যাশে অমিল ধরা পড়লে কারও ওপর দোষ দেওয়ার আগে শুরুর ব্যালেন্স, পেমেন্ট ও খরচের রেকর্ড দেখুন।\n\nকোন তথ্য বাদ গেছে, তা আলাদা করে লিখুন। একই সমস্যা বারবার হলে কাজের ধাপটি বদলানোর প্রয়োজন হতে পারে।\n\nআপনার টিম অমিলের কারণ কীভাবে নথিভুক্ত করে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-083.png",
+        "sha256": "6f69b33db5ad33d0c3d628ab7c0566fc487b7debab186dd3996be24f231f5421"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "83",
+        "title": "অমিল পেলে আগে তথ্য মিলান",
+        "pillar": "operations",
+        "source_post_ids": "day3_slot2_aidly_pms_cash_drawer_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "অমিল পেলে আগে তথ্য মিলান। শুরুর ক্যাশ, পেমেন্টের ধরন, শেষের মিল",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_084",
+      "approved": true,
+      "scheduled_at": "2027-03-09T11:00:00+06:00",
+      "expires_at": "2027-03-10T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "র‍্যাঙ্কের পাশে ব্যবহারও দেখুন\n\nকোনো সার্চ থেকে মানুষ পৃষ্ঠায় এলেই তার প্রয়োজন মিটেছে, তা নিশ্চিত নয়।\n\nপৃষ্ঠার বিষয় ও পরের যোগাযোগের ধাপ একসঙ্গে দেখুন। শুধু একটি অবস্থানের সংখ্যা দিয়ে পুরো ওয়েবসাইটের কাজের মূল্য বিচার না করে প্রাসঙ্গিক তথ্য মিলিয়ে সিদ্ধান্ত নিন।\n\nআপনার ওয়েবসাইটের কোন পৃষ্ঠাটি গ্রাহকের কাজে বেশি লাগে?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-084.png",
+        "sha256": "343521035b5149311ad927c2054441306f3437b6539b46c2b5d88bea8da43ded"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "84",
+        "title": "র‍্যাঙ্কের পাশে ব্যবহারও দেখুন",
+        "pillar": "growth",
+        "source_post_ids": "day1_slot1_agency_seo_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "র‍্যাঙ্কের পাশে ব্যবহারও দেখুন। সার্চের প্রশ্ন, প্রাসঙ্গিক উত্তর, নিজস্ব ব্যাখ্যা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_085",
+      "approved": true,
+      "scheduled_at": "2027-03-10T11:00:00+06:00",
+      "expires_at": "2027-03-11T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "তালিকার কাজ শেষ হয়েছে কি?\n\nফেরত পাঠানোর তালিকা তৈরি হয়েছিল, কিন্তু তার রসিদ বা পরের সমন্বয় কি রেকর্ড হয়েছে? অসম্পূর্ণ কাজগুলো আলাদা করে দেখুন।\n\nশুধু তালিকা তৈরি নয়, আলোচনার ফল ও হিসাবের শেষ অবস্থাটিও সংরক্ষণ করুন।\n\nআপনার কোন ফেরতের কাজটি এখনো অসম্পূর্ণ?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-085.png",
+        "sha256": "fcf6ead9c2f119235a2b244f789fe402c96068d4054f570ff8fb648183f33c92"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "85",
+        "title": "তালিকার কাজ শেষ হয়েছে কি?",
+        "pillar": "inventory",
+        "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "তালিকার কাজ শেষ হয়েছে কি?। সরবরাহকারীর তথ্য, স্টকের তালিকা, যোগাযোগের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_086",
+      "approved": true,
+      "scheduled_at": "2027-03-11T11:00:00+06:00",
+      "expires_at": "2027-03-12T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "পুরনো কথোপকথন থেকে শিখুন\n\nআলোচনা কোথায় থেমেছে, তা বুঝতে কয়েকটি পুরনো ইনবক্স কথোপকথন পড়ুন।\n\nএকই প্রশ্নের উত্তর বারবার অস্পষ্ট থাকলে সেটি ঠিক করুন। গ্রাহকের ব্যক্তিগত তথ্য ঢেকে রেখে টিমের শেখার জন্য উদাহরণ ব্যবহার করা যায়।\n\nকোন প্রশ্নটির আরও সহজ উত্তর তৈরি করা দরকার?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-086.png",
+        "sha256": "753736fa971b85a3b1b222902383e28f00cb6dc70764f6b9ebc24896a76e635a"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "86",
+        "title": "পুরনো কথোপকথন থেকে শিখুন",
+        "pillar": "brand",
+        "source_post_ids": "day4_slot1_agency_social_commerce",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "পুরনো কথোপকথন থেকে শিখুন। প্রশ্নটি বুঝুন, তথ্য দিন, পরের ধাপ জানান",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_087",
+      "approved": true,
+      "scheduled_at": "2027-03-12T11:00:00+06:00",
+      "expires_at": "2027-03-13T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "লেজারের অমিল আলাপ করে মেটান\n\nকারও হিসাবে অমিল দেখলে পুরনো রসিদ ও পরিশোধের তথ্য একসঙ্গে দেখুন।\n\nসংশোধন হলে তার কারণ লিখে রাখুন। গ্রাহকের সঙ্গে সম্মানজনক আলোচনা ও পরিষ্কার নথি, দুটোই হিসাব মেলানোর অংশ।\n\nআপনার লেজারে সংশোধনের রেকর্ড রাখা হয় কীভাবে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-087.png",
+        "sha256": "d2bd8ef79b274ca4fe8293c31bed1fc576591f49affeb2ef909b7f641a03d83e"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "87",
+        "title": "লেজারের অমিল আলাপ করে মেটান",
+        "pillar": "operations",
+        "source_post_ids": "day6_slot2_aidly_deepdive_video",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "লেজারের অমিল আলাপ করে মেটান। পরিষ্কার লেজার, সম্মানজনক স্মরণ, সমন্বয়ের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_088",
+      "approved": true,
+      "scheduled_at": "2027-03-13T11:00:00+06:00",
+      "expires_at": "2027-03-14T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "পরীক্ষার শেখাটা সংরক্ষণ করুন\n\nএকটি পরীক্ষা শেষ হলে শুধু ভালো লাগা ছবিটি রেখে দেবেন না।\n\nকী বদলেছিল, কী দেখেছেন এবং পরের প্রশ্ন কী, তার ছোট নোট রাখুন। পরের ক্যাম্পেইনে একই ভুল বা একই পরীক্ষা বারবার করার প্রয়োজন কমে আসতে পারে।\n\nআপনার টিম পরীক্ষার শেখাগুলো কোথায় রাখে?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-088.png",
+        "sha256": "7a343c414005226b2ea2eef02ded2c506f7370f24b5551632d715b2db67dbda1"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "88",
+        "title": "পরীক্ষার শেখাটা সংরক্ষণ করুন",
+        "pillar": "growth",
+        "source_post_ids": "day2_slot1_agency_boosting_bn",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "পরীক্ষার শেখাটা সংরক্ষণ করুন। একটি অনুমান, সীমিত পরিবর্তন, ফল নথিভুক্ত",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "false"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_089",
+      "approved": true,
+      "scheduled_at": "2027-03-14T11:00:00+06:00",
+      "expires_at": "2027-03-15T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "স্টক গ্রহণের দায়িত্ব হস্তান্তর\n\nযিনি স্টক গুনেছেন আর যিনি তথ্য লিখেছেন, তাঁদের মধ্যে শেষ মিলটি কে করবেন ঠিক করুন।\n\nকোনো চালান আংশিক এন্ট্রি হলে সেটি চিহ্নিত রাখুন। পরের শিফট যেন অসম্পূর্ণ কাজকে সম্পূর্ণ ভেবে না নেয়।\n\nআপনার চালানের অসম্পূর্ণ কাজ কীভাবে চেনা যায়?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-089.png",
+        "sha256": "65e127ed45e8390cb20e7cd52f1a257718eaa711fdc819ac5879015f0ecf0434"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "89",
+        "title": "স্টক গ্রহণের দায়িত্ব হস্তান্তর",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "স্টক গ্রহণের দায়িত্ব হস্তান্তর। চালান মিলান, পরিমাণ গুনুন, রেকর্ড যাচাই",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_090",
+      "approved": true,
+      "scheduled_at": "2027-03-15T11:00:00+06:00",
+      "expires_at": "2027-03-16T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "পাঠকের প্রশ্নে পরের পোস্ট খুঁজুন\n\nএকটি ব্যাখ্যামূলক পোস্টের নিচে নতুন প্রশ্ন এলে সেটি নোট করুন।\n\nউত্তর দিতে গিয়ে একই লেখা বারবার বড় করার বদলে আলাদা পোস্টের বিষয় হতে পারে। পাঠকের ব্যক্তিগত তথ্য প্রকাশ না করে প্রশ্নটির সাধারণ দিকটি ব্যাখ্যা করুন।\n\nআপনার শেষ পোস্টের কোন প্রশ্নটি আলাদা আলোচনা চায়?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-090.png",
+        "sha256": "29b91396ac1664ec9821b3aff90c27d01c6ffa0384a5e2cbf59aa26147e33ef3"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "90",
+        "title": "পাঠকের প্রশ্নে পরের পোস্ট খুঁজুন",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "পাঠকের প্রশ্নে পরের পোস্ট খুঁজুন। বাস্তব প্রশ্ন, সহজ ব্যাখ্যা, ছোট উদাহরণ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_091",
+      "approved": true,
+      "scheduled_at": "2027-03-16T11:00:00+06:00",
+      "expires_at": "2027-03-17T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "অ্যাক্সেসের তালিকা আবার দেখুন\n\nটিম বা দায়িত্ব বদলালে পুরনো অ্যাক্সেসও পর্যালোচনা করুন।\n\nএখন কার কোন তথ্য দরকার, তা দেখে তালিকা মিলিয়ে নিন। কাজ শেষ হওয়া বা দায়িত্ব বদলানোর খবর যেন অ্যাক্সেস পরিচালনাকারী ব্যক্তিও পান।\n\nআপনার অ্যাক্সেস তালিকাটি শেষ কবে পর্যালোচনা করা হয়েছে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-091.png",
+        "sha256": "77d383cd66261633bdcbd6eb51b4daf0786be63bc631dc8ac195c89e356ae704"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "91",
+        "title": "অ্যাক্সেসের তালিকা আবার দেখুন",
+        "pillar": "operations",
+        "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "অ্যাক্সেসের তালিকা আবার দেখুন। নিজস্ব লগইন, প্রয়োজনীয় অ্যাক্সেস, বাস্তব পরিবেশে পরীক্ষা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_092",
+      "approved": true,
+      "scheduled_at": "2027-03-17T11:00:00+06:00",
+      "expires_at": "2027-03-18T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "রিভিউয়ের প্রশ্নটি ভদ্রভাবে করুন\n\nকারও বাস্তব অভিজ্ঞতা জানতে চাইলে স্বাধীনভাবে মত দেওয়ার সুযোগ রাখুন।\n\nনিজেরা গ্রাহক সেজে রিভিউ লিখবেন না বা বানানো প্রশংসা ব্যবহার করবেন না। পাওয়া মতামত থেকে কোন কাজটি ঠিক করা যায় সেটিও দেখুন।\n\nগ্রাহকের মতামত থেকে সম্প্রতি কী শিখেছেন?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-092.png",
+        "sha256": "8168b2ae7faba1d2c57f872232ad04e26d4ded9f39f52333e1d93783a1922b97"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "92",
+        "title": "রিভিউয়ের প্রশ্নটি ভদ্রভাবে করুন",
+        "pillar": "growth",
+        "source_post_ids": "sched_20261126_agency_local_seo",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "রিভিউয়ের প্রশ্নটি ভদ্রভাবে করুন। সঠিক পরিচয়, চলতি তথ্য, কাজের যোগাযোগ",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_093",
+      "approved": true,
+      "scheduled_at": "2027-03-18T11:00:00+06:00",
+      "expires_at": "2027-03-19T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "গণনার পরে শেখাটা কাজে লাগান\n\nবারবার একই অংশে অমিল হলে সেখানে কাজের ধাপটি দেখুন।\n\nপণ্য রাখা, এন্ট্রি বা হস্তান্তরের নিয়মে অস্পষ্টতা আছে কি না পরীক্ষা করুন। একটি ছোট পরিবর্তনের পরে পরের গণনায় ফল মিলিয়ে দেখুন।\n\nকোন স্টক অমিলটি আপনার টিম বারবার দেখছে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-093.png",
+        "sha256": "3b338715e5d78c01fd2d9a2885f3d48f5facbcd69e5eefb59fe5f15dc0ae9bcc"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "93",
+        "title": "গণনার পরে শেখাটা কাজে লাগান",
+        "pillar": "inventory",
+        "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "গণনার পরে শেখাটা কাজে লাগান। ছোট অংশ বাছুন, একইভাবে গুনুন, কারণ লিখে রাখুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_094",
+      "approved": true,
+      "scheduled_at": "2027-03-19T11:00:00+06:00",
+      "expires_at": "2027-03-20T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "উত্তরের তারিখও গুরুত্বপূর্ণ\n\nসেবা বা কাজের পদ্ধতি বদলালে পুরনো FAQ-ও বদলানো দরকার হতে পারে।\n\nনিয়মিত ব্যবহৃত উত্তরগুলোর দায়িত্ব একজনকে দিন। একই প্রশ্নে পেজ ও ওয়েবসাইট থেকে ভিন্ন তথ্য যাচ্ছে কি না মিলিয়ে দেখুন।\n\nআপনার FAQ তালিকাটি শেষ কবে আপডেট হয়েছে?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-094.png",
+        "sha256": "18382de90a6cfa1dc9295eb94cabb903f5f7f9f0218292dbf7c59c5eef784e42"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "94",
+        "title": "উত্তরের তারিখও গুরুত্বপূর্ণ",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "উত্তরের তারিখও গুরুত্বপূর্ণ। সাধারণ প্রশ্ন, সরাসরি উত্তর, হালনাগাদ তথ্য",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_095",
+      "approved": true,
+      "scheduled_at": "2027-03-20T11:00:00+06:00",
+      "expires_at": "2027-03-21T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "কর্মী বদলালে তালিকাও বদলান\n\nকেউ দায়িত্ব ছেড়ে দিলে কাজের নথি ও অ্যাক্সেসের তালিকাও পর্যালোচনা করা দরকার।\n\nকে নতুন দায়িত্ব নিয়েছেন, তা সংশ্লিষ্ট সবাইকে জানান। শুধু মৌখিক হস্তান্তরের বদলে ছোট একটি লিখিত তালিকা রাখা যায়।\n\nআপনার দায়িত্ব হস্তান্তরের তালিকা কোথায় রাখা আছে?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-095.png",
+        "sha256": "5232638c8345b4cdf01db4a475935ba80518cfd46c9968fa3ca8bfbd81139be3"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "95",
+        "title": "কর্মী বদলালে তালিকাও বদলান",
+        "pillar": "operations",
+        "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "কর্মী বদলালে তালিকাও বদলান। কাজের দায়িত্ব, যতটুকু দরকার, পরিবর্তনের রেকর্ড",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_096",
+      "approved": true,
+      "scheduled_at": "2027-03-21T11:00:00+06:00",
+      "expires_at": "2027-03-22T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "শেখা থেকে একটি পরিবর্তন বাছুন\n\nঅনেক রিপোর্ট দেখে একসঙ্গে অনেক কাজ বদলানোর চাপ আসতে পারে।\n\nএই সপ্তাহের তথ্য থেকে একটি নির্দিষ্ট পরিবর্তন বেছে নিন। কেন সেটি করছেন এবং কী দেখে ফল বুঝবেন, তা লিখে পরের পর্যালোচনায় মিলিয়ে দেখুন।\n\nএই সপ্তাহের রিপোর্ট থেকে আপনার পরের কাজটি কী?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-096.png",
+        "sha256": "bcc96eb0b37ff2248eba621430f5c9ce46e663c5e822033481f68b0857405de0"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "96",
+        "title": "শেখা থেকে একটি পরিবর্তন বাছুন",
+        "pillar": "growth",
+        "source_post_ids": "day5_slot1_agency_data_retargeting",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "শেখা থেকে একটি পরিবর্তন বাছুন। তথ্যের উৎস, সংজ্ঞা মিলান, সীমা বুঝে সিদ্ধান্ত",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_097",
+      "approved": true,
+      "scheduled_at": "2027-03-22T11:00:00+06:00",
+      "expires_at": "2027-03-23T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ডেমোর নোট সিদ্ধান্তে ব্যবহার করুন\n\nভিন্ন পদ্ধতি বা সফটওয়্যার দেখলে একই কাজের তালিকা দিয়ে তুলনা করুন।\n\nকোনটি আপনার প্রয়োজন মেটাচ্ছে এবং কোনটির উত্তর এখনো জানা নেই, তা লিখুন। প্রচারের বড় সংখ্যার চেয়ে নিজের কাজের যাচাইকে সিদ্ধান্তে জায়গা দিন।\n\nআপনার তুলনার তালিকায় কোন কাজটি সবচেয়ে জরুরি?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-097.png",
+        "sha256": "3569c35560686af6ec4958d08a94469d13cc27f992f0fa549726e6757bd80b4a"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "97",
+        "title": "ডেমোর নোট সিদ্ধান্তে ব্যবহার করুন",
+        "pillar": "operations",
+        "source_post_ids": "day2_slot2_aidly_walkthrough_video",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ডেমোর নোট সিদ্ধান্তে ব্যবহার করুন। নিজের পরিস্থিতি, হাতে করে পরীক্ষা, প্রশ্নের উত্তর",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_098",
+      "approved": true,
+      "scheduled_at": "2027-03-23T11:00:00+06:00",
+      "expires_at": "2027-03-24T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "ধারাবাহিকতা মানে যাচাইও\n\nনিয়মিত পোস্ট করা ভালো অভ্যাস হতে পারে, কিন্তু পুরনো তথ্য যাচাই বাদ দেওয়া ঠিক নয়।\n\nপ্রকাশের আগে বিষয়টি এখনো প্রাসঙ্গিক কি না দেখুন। সংশোধনের দরকার হলে সময় নিয়ে ঠিক করুন, শুধু ক্যালেন্ডারের ঘর পূরণ করতে প্রকাশ করবেন না।\n\nআপনার টিমের প্রকাশের আগের শেষ যাচাইটি কী?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-098.png",
+        "sha256": "2e16e11fbbb826c1a7374cff029755ef7b44a5acdfec502a8ac24df3d274ee83"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "98",
+        "title": "ধারাবাহিকতা মানে যাচাইও",
+        "pillar": "brand",
+        "source_post_ids": "day6_slot1_agency_content_strategy",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "ধারাবাহিকতা মানে যাচাইও। চেনা ভাষা, একই পরিচয়, প্রাসঙ্গিক নতুন বিষয়",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_099",
+      "approved": true,
+      "scheduled_at": "2027-03-24T11:00:00+06:00",
+      "expires_at": "2027-03-25T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "পর্যালোচনার শেষে দায়িত্ব দিন\n\nআলোচনায় সমস্যা চিহ্নিত হলো, কিন্তু পরের কাজ কার কাছে গেল? কাজের নাম, দায়িত্বপ্রাপ্ত ব্যক্তি ও পরের দেখার সময় লিখে রাখুন।\n\nপরের বৈঠকে পুরনো সিদ্ধান্তের অগ্রগতি দেখা হলে নোটটি কার্যকর থাকে।\n\nআপনার পরের পর্যালোচনায় কোন কাজটির অগ্রগতি দেখবেন?\n\n#InfoAidTech #AidlyPMS",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-099.png",
+        "sha256": "c993ed697c202c8e28125a1e812ab9144a55838b50a0b27f494e82c3a2f45b33"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "99",
+        "title": "পর্যালোচনার শেষে দায়িত্ব দিন",
+        "pillar": "inventory",
+        "source_post_ids": "day5_slot2_aidly_roi_savings",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "পর্যালোচনার শেষে দায়িত্ব দিন। রেকর্ড দেখুন, কারণ খুঁজুন, পরের কাজ লিখুন",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
+      }
+    },
+    {
+      "id": "infoaidtech_100d_100",
+      "approved": true,
+      "scheduled_at": "2027-03-25T11:00:00+06:00",
+      "expires_at": "2027-03-26T11:00:00+06:00",
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "message": "পুরনো তালিকা ব্যবহার করার আগে দেখুন\n\nআগে সংগ্রহ করা তথ্য এখনো প্রয়োজনীয় ও অনুমোদিত উদ্দেশ্যের সঙ্গে মানাচ্ছে কি না পর্যালোচনা করুন।\n\nপুরনো যোগাযোগের তালিকা পেলেই সেটি প্রচারের জন্য প্রস্তুত ধরে নেবেন না। তথ্যের উৎস ও ব্যবহারের প্রেক্ষাপট জেনে সিদ্ধান্ত নিন।\n\nআপনার তথ্যের তালিকার দায়িত্ব কার কাছে আছে?\n\n#InfoAidTech #BusinessNotes",
+      "media": {
+        "kind": "image",
+        "mime": "image/png",
+        "path": "campaigns/infoaidtech-100-days/assets/day-100.png",
+        "sha256": "b6028517195128cf1e1f3aec4aea79c668a007ff3572c1cf76842234ad86b8d0"
+      },
+      "metadata": {
+        "campaign": "infoaidtech-100-days",
+        "day": "100",
+        "title": "পুরনো তালিকা ব্যবহার করার আগে দেখুন",
+        "pillar": "growth",
+        "source_post_ids": "day5_slot1_agency_data_retargeting",
+        "design_system": "infoaidtech-editorial-v1",
+        "image_alt": "পুরনো তালিকা ব্যবহার করার আগে দেখুন। আগ্রহের প্রেক্ষাপট, অনুমোদিত ব্যবহার, প্রাসঙ্গিক পরের বার্তা",
+        "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
+        "credential_review_required": "true"
       }
     }
   ]

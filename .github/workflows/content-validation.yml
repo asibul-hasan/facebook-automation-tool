@@ -1,7 +1,7 @@
 name: Validate editorial content
 on:
   push:
-    paths: ['content-v1.json', 'schemas/**', 'scripts/validate-content.cjs', 'tests/content-validation.test.cjs', 'package*.json', '.github/workflows/content-validation.yml']
+    paths: ['content-v1.json', 'campaigns/**', 'publishing-history/**', 'schemas/**', 'scripts/**', 'tests/**', 'package*.json', '.github/workflows/content-validation.yml']
   pull_request:
   workflow_dispatch:
 permissions:
@@ -21,3 +21,4 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run content:validate
+      - run: npm run campaign:verify

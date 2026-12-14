@@ -1,85 +1,34 @@
-# Automated Facebook Page Posting Pipeline
+# Info AidTech Facebook content
 
-Engine integration is prepared in `content-v1.json`, `publishing-history/facebook.json` and the content validation workflow. The current 33 remote queue records were already marked published when converted; migrated content stays unapproved. The existing publisher described below remains active until a separate approved cutover. Do not enable a second publisher for the same Page. Haptic is separate and receives none of this queue's content or history.
+This repository holds editorial copy, image assets, schedules and historical receipts for InfoaidTech. [social-publishing-engine](https://github.com/asibul-hasan/social-publishing-engine) validates this content and owns the publishing ledger. Credentials belong to the engine, not this repository.
 
-Run `npm test` and `npm run content:validate` to check the prepared manifest. The schema snapshot comes from social-publishing-engine's content-v1 contract; the engine still performs full runtime and target validation before any delivery. No page secrets are needed for validation.
+## 100-day campaign
 
-A 100% free, serverless, automated social media pipeline that publishes scheduled content to a Meta Facebook Page using **Python** (standard library only) and **GitHub Actions**.
+The owner authorized one automatic Facebook post daily at **11:00 AM Asia/Dhaka**, December 16, 2026 through March 25, 2027, without individual approvals. The campaign has 100 unique captions and 100 consistent navy/cyan 1080 × 1080 images. Publishing is gated by the engine's handoff checks.
 
----
+- [Browse all images and captions](campaigns/infoaidtech-100-days/index.html).
+- [Download the complete schedule](campaigns/infoaidtech-100-days/calendar.csv).
+- [Read the campaign brief and rebuild instructions](campaigns/infoaidtech-100-days/README.md).
 
-## 🚀 Features
+`content-v1.json` is the engine input: 32 historical business records plus the 100 approved campaign posts. Each image has a repository path, MIME type and SHA-256 checksum. The engine pins a Git commit, preserves approved copy and records outcomes in its own database.
 
-- **Zero Third-Party Dependencies:** Uses purely Python standard libraries (`urllib.request`, `json`, `os`, `sys`). No `pip install` required.
-- **Serverless & 100% Free:** Orchestrated via GitHub Actions cron schedules.
-- **Automated Queue Management:** Sequentially reads posts from `posts.json`, publishes the next unpublished post, updates `published: true` with Facebook post ID and timestamp, and commits the state back to the repository.
-- **Loop-Safe & Atomic:** Uses atomic file writes, fast-forward checks (`git pull --rebase`), and `[skip ci]` to prevent recursive workflow runs.
-- **Meta Graph API v21.0:** Fully compatible with latest Meta endpoints and permanent Page Access Tokens.
+## Validate changes
 
----
-
-## 📁 Repository Structure
-
-```text
-├── .github/
-│   └── workflows/
-│       └── scheduler.yml    # GitHub Actions workflow (runs at 04:00 & 14:00 UTC)
-├── post_to_fb.py            # Publisher engine using Python standard library
-├── posts.json               # Content queue file
-├── get_page_token.py        # Token exchange utility (exchanges short-lived token for permanent token)
-├── .gitignore
-└── README.md
+```bash
+npm ci
+npm test
+npm run content:validate
+npm run campaign:verify
 ```
 
----
+The campaign generator is a local editorial tool. The engine never executes scripts from this repository. Use the installed ai-writing-signs skill when writing content, and verify factual claims before publication. The campaign avoids the unsupported performance guarantees and made-up statistics found in some older drafts.
 
-## ⚙️ Setup & Configuration
+## Historical records
 
-### 1. Configure GitHub Actions Workflow Permissions
-1. Go to repository **Settings** > **Actions** > **General**.
-2. Under **Workflow permissions**, select **"Read and write permissions"**.
-3. Click **Save**.
+`posts.json` and `publishing-history/facebook.json` preserve the legacy queue and original migration export. Do not add the new campaign to that old queue or replay published records.
 
-### 2. Configure Repository Secrets
-Go to **Settings** > **Secrets and variables** > **Actions** > **New repository secret**:
+[publishing-history/reconciliation-2026-12-15.json](publishing-history/reconciliation-2026-12-15.json) records the verified replacement receipt for the boosting post and the retirement of a non-editorial setup test. The test's unavailable object is not treated as verified publication or asserted deletion. Its original records remain archived.
 
-| Secret Name | Description |
-|---|---|
-| `FB_PAGE_ID` | Your Facebook Page ID |
-| `FB_PAGE_TOKEN` | Permanent (never-expiring) Page Access Token |
+The old `scheduler.yml` job publishes to Facebook and can cross-post to LinkedIn/Instagram. It remains a rollback artifact and must be disabled before the engine owns Facebook. The separate manual LinkedIn workflow is independent. Track the exact cutover state in the engine's handoff record; never run both Facebook publishers for this Page.
 
----
-
-## 📝 Managing the Queue (`posts.json`)
-
-To schedule new posts, simply edit `posts.json`:
-
-```json
-[
-  {
-    "id": "post_001",
-    "message": "🚀 Excited to announce our new open-source automation toolkit!",
-    "link": "https://example.com/blog/automation-toolkit",
-    "published": false
-  },
-  {
-    "id": "post_002",
-    "message": "💡 DevOps Tip: Always treat infrastructure as code.",
-    "link": "https://example.com/devops-tips",
-    "published": false
-  }
-]
-```
-
-When a post is published, the bot automatically appends `facebook_post_id`, `published_at`, and flips `"published": true`.
-
----
-
-## ⏰ Schedule
-
-The GitHub Action is scheduled to run twice daily at **04:00 UTC** and **14:00 UTC**:
-```yaml
-schedule:
-  - cron: '0 4,14 * * *'
-```
-You can also trigger a manual run anytime from the **Actions** tab using the **Run workflow** button.
+Haptic is a separate Page. It receives none of this repository's content, history or credentials.

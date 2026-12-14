@@ -1,0 +1,36 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const crypto=require('node:crypto');
+const assert=require('node:assert/strict');
+const {validateFile}=require('./validate-content.cjs');
+const root=path.resolve(__dirname,'..');
+const campaign=JSON.parse(fs.readFileSync(path.join(root,'campaigns/infoaidtech-100-days/content-v1.json')));
+const main=JSON.parse(fs.readFileSync(path.join(root,'content-v1.json')));
+validateFile(path.join(root,'content-v1.json'));
+assert.equal(campaign.posts.length,100);
+assert.equal(new Set(campaign.posts.map(p=>p.message)).size,100);
+assert.equal(new Set(campaign.posts.map(p=>p.media.sha256)).size,100);
+let prior;
+for(const [i,p] of campaign.posts.entries()){
+  assert.equal(p.id,`infoaidtech_100d_${String(i+1).padStart(3,'0')}`);
+  assert.equal(p.timezone,'Asia/Dhaka');
+  assert.match(p.scheduled_at,/T11:00:00\+06:00$/);
+  assert.equal(p.approved,true);
+  assert.deepEqual(p.targets,['infoaidtech-facebook']);
+  assert.deepEqual(main.posts.find(x=>x.id===p.id),p);
+  const date=Date.parse(p.scheduled_at);
+  if(prior!==undefined)assert.equal(date-prior,86400000);
+  prior=date;
+  assert.equal(Date.parse(p.expires_at)-date,86400000);
+  const image=fs.readFileSync(path.join(root,p.media.path));
+  assert.equal(image.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
+  assert.equal(image.readUInt32BE(16),1080);assert.equal(image.readUInt32BE(20),1080);
+  assert(image.length<26214400);
+}
+const history=JSON.parse(fs.readFileSync(path.join(root,'publishing-history/reconciliation-2026-12-15.json')));
+const queue=fs.readFileSync(path.join(root,'posts.json'));
+assert.equal(crypto.createHash('sha256').update(queue).digest('hex'),history.legacy_posts_sha256);
+assert(JSON.parse(queue).every(p=>p.published===true));
+assert(!main.posts.some(p=>p.id==='post_001'));
+assert.equal(history.exclusions[0].replay_allowed,false);
+console.log(JSON.stringify({valid:true,posts:100,approved:100,images:100,dimensions:'1080x1080',first:campaign.posts[0].scheduled_at,last:campaign.posts.at(-1).scheduled_at,legacyQueueUnchanged:true}));

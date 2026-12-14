@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "node --test tests/content-validation.test.cjs",
-    "content:validate": "node scripts/validate-content.cjs"
+    "content:validate": "node scripts/validate-content.cjs",
+    "campaign:verify": "node scripts/verify-infoaidtech-campaign.cjs"
   },
   "repository": {
     "type": "git",
