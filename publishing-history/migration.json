@@ -1,0 +1,13 @@
+{
+  "source_revision": "384a195eea10aee0271cc19cfab9012d1d153dd8",
+  "source_file": "posts.json",
+  "target_id": "infoaidtech-facebook",
+  "posts": 33,
+  "receipts": 33,
+  "warnings": [
+    "day1_slot1_agency_seo_bn: remote media omitted; provide immutable URL and hash before approving",
+    "day1_slot2_aidly_pms_expiry_bn: remote media omitted; provide immutable URL and hash before approving",
+    "day2_slot1_agency_boosting_bn: remote media omitted; provide immutable URL and hash before approving",
+    "day2_slot2_aidly_pms_pos_bn: remote media omitted; provide immutable URL and hash before approving"
+  ]
+}

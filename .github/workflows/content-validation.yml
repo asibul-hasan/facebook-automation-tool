@@ -1,0 +1,23 @@
+name: Validate editorial content
+on:
+  push:
+    paths: ['content-v1.json', 'schemas/**', 'scripts/validate-content.cjs', 'tests/content-validation.test.cjs', 'package*.json', '.github/workflows/content-validation.yml']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run content:validate

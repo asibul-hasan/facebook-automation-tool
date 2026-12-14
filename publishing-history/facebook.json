@@ -1,0 +1,200 @@
+[
+  {
+    "content_id": "post_001",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1063869546702728",
+    "published_at": "2026-11-04T13:26:13.730597+00:00"
+  },
+  {
+    "content_id": "day1_slot1_agency_seo_bn",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "1063906576699025",
+    "published_at": "2026-11-04T14:10:57.514763+00:00"
+  },
+  {
+    "content_id": "day1_slot2_aidly_pms_expiry_bn",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "1064196146670068",
+    "published_at": "2026-11-04T20:36:21.022680+00:00"
+  },
+  {
+    "content_id": "day2_slot1_agency_boosting_bn",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "1070008806088802_1070011359421880",
+    "published_at": "2026-11-10T17:16:46.000000+00:00"
+  },
+  {
+    "content_id": "day2_slot2_aidly_pms_pos_bn",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1070018149421201",
+    "published_at": "2026-11-10T11:25:06.869188+00:00"
+  },
+  {
+    "content_id": "day3_slot1_agency_ppc_bn",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1071182625971420",
+    "published_at": "2026-11-11T14:07:32.055021+00:00"
+  },
+  {
+    "content_id": "day3_slot2_aidly_pms_cash_drawer_bn",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1071182835971399",
+    "published_at": "2026-11-11T14:07:42.325232+00:00"
+  },
+  {
+    "content_id": "day1_slot1_agency_roi_funnel",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1073274125762270",
+    "published_at": "2026-11-13T14:23:38.478361+00:00"
+  },
+  {
+    "content_id": "day1_slot2_aidly_pain_point",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1073558952400454",
+    "published_at": "2026-11-13T20:56:34.376807+00:00"
+  },
+  {
+    "content_id": "day2_slot1_agency_algorithm",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1074210989001917",
+    "published_at": "2026-11-14T13:19:43.146700+00:00"
+  },
+  {
+    "content_id": "day2_slot2_aidly_walkthrough_video",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "2389949515108295",
+    "published_at": "2026-11-14T19:19:15.331369+00:00"
+  },
+  {
+    "content_id": "day3_slot1_agency_leadgen_seo",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1075208338902182",
+    "published_at": "2026-11-15T13:46:44.243310+00:00"
+  },
+  {
+    "content_id": "day3_slot2_aidly_pos_spotlight",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1075492578873758",
+    "published_at": "2026-11-15T19:52:34.776219+00:00"
+  },
+  {
+    "content_id": "day4_slot1_agency_social_commerce",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1076292445460438",
+    "published_at": "2026-11-16T15:27:21.323070+00:00"
+  },
+  {
+    "content_id": "day4_slot2_aidly_story_video",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "1135103989144235",
+    "published_at": "2026-11-16T23:27:20.840035+00:00"
+  },
+  {
+    "content_id": "day5_slot1_agency_data_retargeting",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1077298218693194",
+    "published_at": "2026-11-17T15:48:58.366245+00:00"
+  },
+  {
+    "content_id": "day5_slot2_aidly_roi_savings",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1077560772000272",
+    "published_at": "2026-11-17T22:30:40.808375+00:00"
+  },
+  {
+    "content_id": "day6_slot1_agency_content_strategy",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1078241885265494",
+    "published_at": "2026-11-18T15:28:10.127863+00:00"
+  },
+  {
+    "content_id": "day6_slot2_aidly_deepdive_video",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "1911419213559968",
+    "published_at": "2026-11-18T22:11:03.387388+00:00"
+  },
+  {
+    "content_id": "day7_slot1_agency_tool_stack",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1079248568498159",
+    "published_at": "2026-11-19T15:34:24.865203+00:00"
+  },
+  {
+    "content_id": "day7_slot2_aidly_social_proof",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1080592078363808",
+    "published_at": "2026-11-20T21:53:58.226838+00:00"
+  },
+  {
+    "content_id": "launch_aidly_google_flow_story_video",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "1181867957870763",
+    "published_at": "2026-11-21T16:36:33.368896+00:00"
+  },
+  {
+    "content_id": "sched_20261122_agency_roi_funnel",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1082282161528133",
+    "published_at": "2026-11-22T12:58:46.916664+00:00"
+  },
+  {
+    "content_id": "sched_20261123_aidly_flow_excel_struggle",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "1165071249203724",
+    "published_at": "2026-11-22T16:53:30.125515+00:00"
+  },
+  {
+    "content_id": "sched_20261124_agency_algorithm",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1083471931409156",
+    "published_at": "2026-11-23T15:35:47.702133+00:00"
+  },
+  {
+    "content_id": "sched_20261125_aidly_flow_pos_billing",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "1517068303677247",
+    "published_at": "2026-11-23T20:52:01.218436+00:00"
+  },
+  {
+    "content_id": "sched_20261126_agency_local_seo",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1084528077970208",
+    "published_at": "2026-11-24T15:27:51.641265+00:00"
+  },
+  {
+    "content_id": "sched_20261127_aidly_flow_inventory_shelves",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "1875834630281945",
+    "published_at": "2026-11-24T19:55:42.598592+00:00"
+  },
+  {
+    "content_id": "sched_20261128_agency_social_commerce",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1085605821195767",
+    "published_at": "2026-11-25T15:13:26.191482+00:00"
+  },
+  {
+    "content_id": "sched_20261129_aidly_flow_cloud_laptop",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "1778116610117375",
+    "published_at": "2026-11-25T18:58:40.610467+00:00"
+  },
+  {
+    "content_id": "sched_20261130_agency_data_retargeting",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1086651041091245",
+    "published_at": "2026-11-26T14:38:52.103540+00:00"
+  },
+  {
+    "content_id": "sched_20261201_aidly_flow_counter_service",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "2366656190855167",
+    "published_at": "2026-11-26T18:50:16.915399+00:00"
+  },
+  {
+    "content_id": "sched_20261202_agency_content_strategy",
+    "target_id": "infoaidtech-facebook",
+    "provider_id": "115692601520788_1087758664313816",
+    "published_at": "2026-11-27T14:34:02.016883+00:00"
+  }
+]

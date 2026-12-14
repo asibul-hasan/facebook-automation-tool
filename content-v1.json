@@ -1,0 +1,749 @@
+{
+  "schema_version": 1,
+  "posts": [
+    {
+      "id": "post_001",
+      "message": "🚀 Excited to announce our new open-source automation toolkit! Check out the details in our latest blog post.",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-04T13:26:13.730597+00:00",
+      "metadata": {
+        "category": "Setup Verification"
+      },
+      "link": "https://example.com/blog/automation-toolkit"
+    },
+    {
+      "id": "day1_slot1_agency_seo_bn",
+      "message": "🔍 আপনার কাস্টমার যখন Google-এ আপনার Service খুঁজছে, তখন কি তারা আপনাকে পাচ্ছে, নাকি আপনার Competitor-কে?\n\nবর্তমানে ৮২% এর বেশি মানুষ যেকোনো Service বা Product কেনার আগে Google-এ সার্চ করে। আপনার Website যদি Google-এর ১ম পেজে না থাকে, তবে প্রতিদিন শত শত পটেনশিয়াল Client সরাসরি চলে যাচ্ছে আপনার Competitor-দের কাছে!\n\nInfo AidTech আপনার বিজনেসের জন্য নিয়ে এলো Data-Driven SEO সলিউশন:\n✅ কমপ্লিট Technical SEO & Website Speed Optimization\n✅ High-Intent Commercial Keyword Ranking\n✅ Google Maps ও Local SEO Dominance\n✅ কোয়ালিটি Backlink ও Authority Content Strategy\n\nঅযথা পিছিয়ে না থেকে আপনার Website-কে Google-এর Top Rank-এ নিয়ে আসুন। আজই Free SEO Audit-এর জন্য ইনবক্স করুন!\n\n#InfoAidTech #SEO #DigitalMarketing #GoogleRanking #LocalSEO #BusinessGrowthBD #BangladeshBusiness #AgencyMarketing",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-04T14:10:57.514763+00:00",
+      "metadata": {
+        "category": "Agency Marketing (SEO)"
+      },
+      "link": "https://infoaidtech.net/services/seo"
+    },
+    {
+      "id": "day1_slot2_aidly_pms_expiry_bn",
+      "message": "💊 ফার্মেসি মালিক ভাইয়েরা, প্রতি মাসে Date Expired Medicine-এ আপনার কত টাকা লোকসান হচ্ছে জানেন?\n\nএকবার হিসাব করে দেখেছেন কি? একটি সাধারণ Pharmacy-তে প্রতি মাসে বিক্রি না হওয়া ওষুধের কারণে প্রায় ৫% থেকে ১২% Capital নষ্ট হয়ে যায়। শুধুমাত্র সঠিক Batch Tracking না থাকার কারণেই এই বিশাল ক্ষতি!\n\nএই সমস্যার স্থায়ী সমাধান নিয়ে এলো Aidly PMS (Pharmacy Management Software):\n🛡️ ওষুধের Expiry Date শেষ হওয়ার ৩০/৬০/৯০ দিন আগেই Automatic Alert\n📦 First-Expiry-First-Out (FEFO) মেথডে আগে ডেট শেষ হওয়া ওষুধ আগে বিক্রির সুবিধা\n📊 Shelf অনুযায়ী প্রতি Batch-এর Live Stock Tracking\n📉 মেয়াদ শেষ হওয়ার আগেই Supplier বা Company-কে সহজে Return করার সুবিধা\n\nলোকসান বন্ধ করে আজই আপনার Pharmacy-কে লাভজনক ও Smart করুন। Aidly PMS-এর Free Demo দেখতে ইনবক্স করুন!\n\n#AidlyPMS #PharmacyManagement #PharmacySoftware #HealthTechBD #PharmaRetail #MedicineBusiness #PharmacyPOS #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-04T20:36:21.022680+00:00",
+      "metadata": {
+        "category": "Aidly PMS (Pharmacy Management)"
+      },
+      "link": "https://infoaidtech.net/aidly-pms"
+    },
+    {
+      "id": "day2_slot1_agency_boosting_bn",
+      "message": "📉 Facebook-এর Blue 'Boost Post' বাটনে ক্লিক করে Ad Budget নষ্ট করছেন না তো?\n\nProper Audience Targeting, Pixel Tracking আর Retargeting Funnel ছাড়া শুধু পোস্ট Boost করলে Reach হয়তো বাড়ে, কিন্তু Real Sales বা Paying Customer আসে না। এতে শুধু মার্কেটিং বাজেটই অপচয় হয়!\n\nInfo AidTech যেভাবে আপনার Meta Ads Campaign লাভজনক করে তোলে:\n🎯 High-Precision Audience Research ও Demographic Targeting\n🧪 আকর্ষণীয় Creative Banner, Video ও High-Converting Ad Copy দিয়ে A/B Testing\n🔄 Retargeting Funnel-এর মাধ্যমে Interested কাস্টমারকে Sales-এ রূপান্তর\n📈 প্রতি Sales-এ Cost per Acquisition (CPA) কমিয়ে সর্বোচ্চ ROAS নিশ্চিত করা\n\nঅযথা বুস্টিং নয়, লাভজনক Sales নিশ্চিত করুন। আজই আপনার Ad Campaign Scale করতে আমাদের সাথে আলোচনা করুন!\n\n#FacebookAds #MetaAds #AdBoosting #DigitalMarketingBD #ROI #ROAS #PerformanceMarketing #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-10T17:16:46.000000+00:00",
+      "metadata": {
+        "category": "Agency Marketing (Meta Ads & Boosting)"
+      },
+      "link": "https://infoaidtech.net/services/paid-ads"
+    },
+    {
+      "id": "day2_slot2_aidly_pms_pos_bn",
+      "message": "🚨 **Rush Hour-এ কাস্টমারকে লাইনে দাঁড় করিয়ে রাখছেন? পাশের দোকানে কাস্টমার চলে যাচ্ছে!** ⏳\n\nকাউন্টারের ভিড়ে ম্যানুয়ালি ওষুধ খোঁজা আর খাতায় হিসাব লেখার দিন শেষ! ৫ সেকেন্ডের দেরিতে কাস্টমার অধৈর্য হয়ে পাশের ফার্মেসিতে চলে যায় — **মানে প্রতি মিনিটে আপনার পকেটের টাকা অন্য দোকানে চলে যাচ্ছে!** 💸\n\nতার ওপর Cashier-এর ভুলে Wrong Billing বা Stock অমিল? **Stop this right now!**\n\n🔥 **Aidly PMS নিয়ে এলো Superfast Cloud POS System — ফার্মেসির বিলিং স্পিড বাড়ান ৩ গুণ:**\n⚡ **৩-সেকেন্ডে Barcode Billing:** ড্রয়ার খোলার আগেই ইনভয়েস প্রিন্ট!\n🔍 **Smart Drug Search:** Trade বা Generic যে নামেই খুঁজুন, ১ সেকেন্ডে ওষুধ হাজির।\n🧾 **Instant Thermal Print & SMS Receipt:** কাস্টমারের ফোনে সরাসরি ডিজিটাল ক্যাশমেমো।\n💳 **Multi-Payment Support:** Cash, Card, bKash, Nagad বা Rocket — সব এক ক্লিকে।\n🔄 **Multi-Counter Live Sync:** ১০টি কাউন্টার থাকলেও স্টকের গরমিল হবে না ০.০১% ও!\n\n🛑 **পুরনো পদ্ধতিতে ব্যবসা চালিয়ে নিজের লোকসান ডেকে আনবেন না!**\n🚀 আপনার ফার্মেসিকে আজই বানান সুপারফাস্ট ও স্মার্ট।\n\n📲 **Free Live Demo দেখতে এখনই ইনবক্স করুন অথবা যোগাযোগ করুন:**\n👉 **Website:** https://infoaidtech.net/aidly-pms\n\n#AidlyPMS #PharmacyPOS #FastBilling #PharmacySoftware #PharmaBusinessBD #HealthcareTech #InfoAidTech #SmartPharmacy",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-10T11:25:06.869188+00:00",
+      "metadata": {
+        "category": "Aidly PMS (Pharmacy Management)"
+      },
+      "link": "https://infoaidtech.net/aidly-pms"
+    },
+    {
+      "id": "day3_slot1_agency_ppc_bn",
+      "message": "🔥 **Facebook-এ শত শত Like আসছে, কিন্তু আপনার Sales Team কেন বসে আছে?** 🎯\n\nকারণ Like আর Comment দিয়ে কারখানার বেতন বা অফিসের ভাড়া দেওয়া যায় না! মানুষ যখন কিছু কেনার চূড়ান্ত সিদ্ধান্ত নেয়, তখন তারা সোশ্যাল মিডিয়ায় সময় নষ্ট না করে সরাসরি **Google Search** করে।\n\nআপনার কাস্টমার যখন গুগলে আপনার সার্ভিস খুঁজছে, তখন কি তারা আপনাকে পাচ্ছে, নাকি আপনার Competitor-কে? 🔍\n\n🚀 **Info AidTech High-Intent Google Ads (PPC) Funnel:**\n🎯 **Ready-to-Buy Keywords:** শুধুমাত্র যারা আজই কিনতে প্রস্তুত, তাদের টার্গেট করি।\n🛑 **Negative Keyword Shield:** ফালতু ক্লিকে Ad Budget অপচয় হওয়া ১০০% বন্ধ।\n⭐ **High Quality Score Ads:** প্রতি ক্লিকে খরচ (CPC) কমিয়ে সর্বোচ্চ রিটার্ন।\n📈 **High-Converting Landing Pages:** ভিজিটর আসা মাত্রই হট লিড বা সরাসরি কল!\n\n❌ **অহেতুক ক্লিকে বাজেট পোড়ানো বন্ধ করুন।**\n✅ আপনার ইনবক্স আর ফোন ভরে তুলুন Paying Clients দিয়ে!\n\n📲 **আজই আপনার ব্যবসার জন্য Free PPC Strategy Call বুক করুন:**\n👉 **Contact Us:** https://infoaidtech.net/services/ppc\n\n#GoogleAds #PPC #LeadGeneration #SearchMarketing #DigitalAgencyBD #B2BMarketing #InfoAidTech #HighROAS\n\nhttps://infoaidtech.net/services/ppc",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-11T14:07:32.055021+00:00",
+      "metadata": {
+        "category": "Agency Marketing (Google PPC)"
+      },
+      "media": {
+        "path": "banners/agency_meta_ads.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "4ae2eaf0197b37cce8634270cd6c9145d1a1436b9b0844509f7edd48a36828d4"
+      }
+    },
+    {
+      "id": "day3_slot2_aidly_pms_cash_drawer_bn",
+      "message": "⚠️ **দিনশেষে ক্যাশ ড্রয়ার মেলাতে গিয়ে টাকার গরমিল? কোথায় গায়েব হচ্ছে আসল ক্যাশ?** 🔍💰\n\nসারাদিন কাউন্টারে ব্যস্ত সেলস, অথচ রাত ১০টায় দোকান বন্ধ করার সময় হিসাব মিলছে না! শিফট পরিবর্তনের সময় ক্যাশিয়াররা একজন আরেকজনের ওপর দোষ চাপাচ্ছে?\n\n**একটি ফার্মেসিতে সবচেয়ে বড় লিক হয় এই ক্যাশ ড্রয়ারের গরমিল থেকে!** 🛑\n\n🔥 **Aidly PMS নিয়ে এলো অটোমেটিক Cash Management & Day-Book System:**\n💵 **Shift-Based Cash Tracking:** প্রতি শিফটে ড্রয়ারের Opening ও Closing ব্যালেন্সের নিখুঁত হিসাব।\n📥 **Voucher-Locked Expenses:** খরচের স্লিপ আপলোড ছাড়া ড্রয়ার থেকে ১ টাকাও বের করা অসম্ভব!\n⚖️ **Instant 1-Click Reconciliation:** সফটওয়্যারের মোট সেলস বনাম ক্যাশ বাক্সের টাকার অটো মিল।\n🔒 **Strict Security Permissions:** অ্যাডমিন ছাড়া কোনো সেলসম্যান পুরনো বিল Edit বা Delete করতে পারবে না!\n\nনিজের ঘাম ঝরানো টাকার ১০০% স্বচ্ছ হিসাব রাখুন আপনার হাতের মুঠোয়।\n\n📲 **আজই আপনার ফার্মেসিতে Aidly PMS সেটআপ করতে ইনবক্স করুন:**\n👉 **Free Demo:** https://infoaidtech.net/aidly-pms\n\n#AidlyPMS #CashManagement #PharmacyFinance #DayBook #CashAudit #PharmaTech #InfoAidTech #SmartBusiness\n\nhttps://infoaidtech.net/aidly-pms",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-11T14:07:42.325232+00:00",
+      "metadata": {
+        "category": "Aidly PMS (Pharmacy Management)"
+      },
+      "media": {
+        "path": "banners/aidly_pos_billing.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "5a4948a049c73a9b6e6410b89f43924f6f067f34466abc09ac947e83e951ac83"
+      }
+    },
+    {
+      "id": "day1_slot1_agency_roi_funnel",
+      "message": "📉 **বিজ্ঞাপনে টাকা ঢালছেন, কিন্তু কাঙ্ক্ষিত সেলস বা প্রফিট কোথায়?** 💸\n\nবাংলাদেশের বেশিরভাগ অনলাইন বিজনেস শুধু ফেসবুকের নীল 'Boost Post' বাটনে ক্লিক করে অ্যাড চালায়। ফলাফল? প্রচুর লাইক-কমেন্ট আসে, কিন্তু পকেটে কোনো সেলস ঢোকে না! **Stop Blind Boosting!**\n\nস্মার্ট গ্লোবাল ব্র্যান্ডগুলো অ্যাড চালায় **৩-ধাপের ফুল-ফানেল সিস্টেমে (Full-Funnel Marketing)**:\n\n🎯 **১. Top of Funnel (TOFU) — Brand Awareness:**\nকাস্টমারকে সরাসরি কিনতে না বলে তাদের সমস্যার সমাধান নিয়ে হাই-হুমিং ভিডিও ও ইনফরমেটিভ কনটেন্ট দিন।\n\n⚡ **২. Middle of Funnel (MOFU) — Consideration & Trust:**\nযারা ভিডিওটি দেখেছে বা পেজে এনগেজ হয়েছে, তাদের রিয়েল কাস্টমার রিভিউ ও সোশ্যাল প্রুফ দেখিয়ে ট্রাস্ট তৈরি করুন।\n\n💰 **৩. Bottom of Funnel (BOFU) — Conversion & Retargeting:**\nআগ্রহী ক্রেতাদের জন্য লিমিটেড টাইম ডিসকাউন্ট ও ক্লিয়ার কল-টু-অ্যাকশন দিয়ে সেলস ক্লোজ করুন।\n\n📈 **রেজাল্ট?** আমাদের ক্লায়েন্টদের ক্যাম্পেইনে এই ফানেল স্ট্র্যাটেজি নিশ্চিত করেছে **5X থেকে 8X পর্যন্ত ROAS (Return On Ad Spend)**!\n\n🚀 আপনার বিজনেসের জন্য কি সঠিক সেলস ফানেল তৈরি করতে চান?\n📲 **ফ্রি সেলস ফানেল অডিটের জন্য এখনই ইনবক্স করুন অথবা ভিজিট করুন:** https://infoaidtech.net\n\n#DigitalMarketingBD #SalesFunnel #PerformanceMarketing #ROAS #GrowthStrategy #FacebookAdsBD #AgencyMarketing #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-13T14:23:38.478361+00:00",
+      "metadata": {
+        "category": "Digital Marketing",
+        "topic": "ROI & Funnel Education",
+        "day": "Day 1",
+        "cycle": "Cycle A",
+        "slot": "Post 1 (12:00 PM)",
+        "scheduled_time": "12:00 PM BST"
+      },
+      "media": {
+        "path": "banners/day1_agency_roi_funnel.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "0363580aab27244ec8328966315f5ca68b6b19585a9438082060e2de52feb785"
+      }
+    },
+    {
+      "id": "day1_slot2_aidly_pain_point",
+      "message": "🚨 **দিনশেষে ক্যাশ ড্রয়ারের হিসাব মিলছে না? বাকির খাতায় টাকা আটকে আপনার ঘুম হারাম?** ⏳\n\nফার্মেসি ব্যবসা দেখতে সহজ মনে হলেও ৩টি গোপন ভুলের কারণে প্রতি মাসে হাজার হাজার টাকা নিঃশব্দে গলে যায়:\n\n❌ **১. সেলফে ডেট ওভার হওয়া ওষুধ:** কোন ড্রাগের মেয়াদ কবে শেষ হচ্ছে তা না জানার কারণে প্রতি মাসে বড় অঙ্কের পুঁজি নষ্ট হয়।\n❌ **২. ছেঁড়াখোঁড়া কাগজের বাকি খাতা:** কাস্টমার হয়তো বাকি নিয়ে ভুলে গেছে, কিন্তু ডায়রির পাতা হারিয়ে যাওয়ায় আপনার আর টাকা তোলা হয় না।\n❌ **৩. কাউন্টারে লম্বা লাইন ও ভুল মেমো:** ভিড়ের সময় ম্যানুয়ালি ড্রাগ খুঁজতে গিয়ে কাস্টমার বিরক্ত হয়ে পাশের দোকানে চলে যায়।\n\n🛑 **এই সব ঝামেলার স্থায়ী সমাধান এনেছে Aidly PMS — Smart Cloud Pharmacy ERP!**\n\n⚡ **৩ সেকেন্ডে বারকোড POS বিলিং:** কাউন্টারের ভিড় সামলান সুপারফাস্ট গতিতে।\n🛡️ **অটোমেটিক FEFO এক্সপায়ারি গার্ড:** মেয়াদ শেষ হওয়ার আগেই কোম্পানি রিটার্ন রিকুইজিশন রেডি।\n📲 **ডিজিটাল বাকি খাতা ও ১-ক্লিক SMS:** কাস্টমার ফোনে প্রফেশনাল SMS তাগাদায় দ্রুত বকেয়া কালেকশন।\n📊 **লাইভ প্রফিট ড্যাশবোর্ড:** কম্পিউটার বা মোবাইলে দেখুন আজকের নিট বিক্রি ও লাভ।\n\n👉 আপনার ফার্মেসিকে আজই করুন ১০০% লাভজনক ও আধুনিক।\n🎁 **ফ্রি লাইভ ডেমো দেখতে এখনই ইনবক্স করুন অথবা ভিজিট করুন:** https://infoaidtech.net\n\n#AidlyPMS #PharmacyManagement #PharmacySoftware #PharmacyBusiness #BanglaPharma #HealthTechBD #SmartPOS #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-13T20:56:34.376807+00:00",
+      "metadata": {
+        "category": "AidlyPMS SMM Post",
+        "topic": "Pain-Point Agitation",
+        "day": "Day 1",
+        "cycle": "Cycle A",
+        "slot": "Post 2 (8:30 PM)",
+        "scheduled_time": "8:30 PM BST"
+      },
+      "media": {
+        "path": "banners/day1_aidly_pain_point.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "8d70aa4b9ff91d3e0bb813acee982e1df511eb107f8f52b9f2bcd84bc37d5cc4"
+      }
+    },
+    {
+      "id": "day2_slot1_agency_algorithm",
+      "message": "📉 **পেইজের রিচ কি হঠাৎ করে তলানিতে নেমে গেছে? বিজ্ঞাপন ছাড়া লাইক-কমেন্ট প্রায় শূন্য?** 🧐\n\n২০২৬ সালে এসে মেটা অ্যালগরিদম পুরো বদলে গেছে। মেটা এখন সাধারণ পোস্টকে রিচ দেয় না, বরং নির্দিষ্ট ৩টি মেট্রিক দেখে কনটেন্ট পুশ করে:\n\n⏱️ **১. Dwell Time (থেমে থাকার সময়):** ইউজার আপনার ফটো বা ইনফোগ্রাফিকে কত সেকেন্ড চোখ আটকে রাখল। ছবি যত ডিটেইলড হবে, রিচ তত বাড়বে।\n🔄 **২. Private Shares & Saves (শেয়ার ও সেভ):** ইউজার পোস্টটি সেভ করল কিনা বা ফ্রেন্ডকে ইনবক্সে পাঠাল কিনা। এটি অ্যালগরিদমের জন্য #1 ট্রাস্ট সিগন্যাল!\n💬 **৩. Meaningful Comments:** শুধু 'Price please' নয়, বাস্তব আলোচনা বা মতামত কমেন্টে থাকলে পোস্ট অর্গানিকালি ভাইরাল হয়।\n\n💡 **প্রো টিপ:** শুধুমাত্র 'আমাদের কাছে পণ্য আছে' টাইপ বোরিং পোস্ট বন্ধ করুন। কাস্টমারদের ইনফরমেটিভ ভ্যালু ও প্রবলেম সলভিং গাইড উপহার দিন।\n\n🚀 আপনার সোশ্যাল মিডিয়া পেজের অর্গানিক রিচ ও সেলস ৩ গুণ বাড়াতে চান?\n💬 **আমাদের সোশ্যাল গ্রোথ টিমের সাথে আজই ইনবক্সে আলোচনা করুন:** https://infoaidtech.net\n\n#MetaAlgorithm #SocialMediaMarketing #FacebookGrowth #ContentEngagement #OrganicReach #SMMStrategy #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-14T13:19:43.146700+00:00",
+      "metadata": {
+        "category": "Social Media Marketing",
+        "topic": "Algorithm & Engagement",
+        "day": "Day 2",
+        "cycle": "Cycle B",
+        "slot": "Post 1 (12:00 PM)",
+        "scheduled_time": "12:00 PM BST"
+      },
+      "media": {
+        "path": "banners/day2_agency_algorithm.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "0363580aab27244ec8328966315f5ca68b6b19585a9438082060e2de52feb785"
+      }
+    },
+    {
+      "id": "day2_slot2_aidly_walkthrough_video",
+      "message": "🎬 **সম্পূর্ণ ফার্মেসি ব্যবসা এখন হাতের মুঠোয়! দেখুন Aidly PMS-এর ফুল ড্যাশবোর্ড ও সুপারফাস্ট পিওএস ভিডিও।** 📹\n\nদিনশেষে বিক্রি কত হলো? কোন ওষুধের মেয়াদ কবে শেষ হবে? আর বাকির খাতায় কার কাছে কত টাকা পাওনা?\nসবকিছু এক সফটওয়্যারে কীভাবে মাত্র ৩ সেকেন্ডে সমাধান হয় — দেখুন এই লাইভ ওয়াকথ্রু ভিডিওতে!\n\n🔥 **ভিডিওর প্রধান ফিচারসমূহ:**\n📊 **০১. এক্সিকিউটিভ ড্যাশবোর্ড (1st Screen):** আজকের মোট বিক্রি, নিট প্রফিট ও ক্যাশ কাউন্টারের লাইভ আপডেট।\n⚡ **০২. সুপারফাস্ট POS কাউন্টার (2nd Screen):** মাত্র ৩ সেকেন্ডে বারকোড স্ক্যান ও ইনস্ট্যান্ট থার্মাল প্রিন্ট।\n🚨 **০৩. জিরো লস এক্সপায়ারি গার্ড:** ওষুধ নষ্ট হওয়ার আগেই স্বয়ংক্রিয় FEFO অ্যালার্ট ও কোম্পানি রিটার্ন শিট।\n📲 **০৪. ডিজিটাল বাকি খাতা ও SMS:** কাস্টমার মোবাইলে ১-ক্লিকে প্রফেশনাল SMS তাগাদা পাঠিয়ে দ্রুত টাকা আদায়।\n\n👉 পুরো ভিডিওটি দেখে আপনার মতামত কমেন্টে জানান।\n🎁 **আপনার ফার্মেসিতে ফ্রি ডেমো টেস্ট করতে কমেন্টে লিখুন 'Demo' অথবা এখনই ইনবক্স করুন!**\n🌐 ওয়েবসাইট: https://infoaidtech.net\n\n#AidlyPMS #PharmaERP #PharmacyVideo #POSSoftware #MedicalStoreBD #HealthcareIT #BanglaSoftware #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-14T19:19:15.331369+00:00",
+      "metadata": {
+        "category": "AidlyPMS Bengali Video",
+        "topic": "Product Walkthrough",
+        "day": "Day 2",
+        "cycle": "Cycle B",
+        "slot": "Post 2 (8:30 PM)",
+        "scheduled_time": "8:30 PM BST"
+      },
+      "media": {
+        "path": "aidly_bangla_promo.mp4",
+        "kind": "video",
+        "mime": "video/mp4",
+        "sha256": "dcf2703370c6a8f21371817f8a178e2d53abf80a40cc0dfeb11a998f3f406d89"
+      }
+    },
+    {
+      "id": "day3_slot1_agency_leadgen_seo",
+      "message": "🔍 **সোশ্যাল মিডিয়ার বাইরেও কোটি টাকার ক্লায়েন্ট গুগলে আপনার সার্ভিসের জন্য সার্চ করছে! আপনি কি প্রস্তুত?** 🚀\n\nসোশ্যাল মিডিয়ায় মানুষ আসে অবসর কাটাতে বা এন্টারটেইনমেন্টের জন্য। কিন্তু গুগল সার্চে মানুষ আসে **সরাসরি কেনার তীব্র ইচ্ছা (High Intent) নিয়ে!**\n\nগুগল র‍্যাঙ্কিংয়ে ১ নম্বরে থাকার ৩টি অপ্রতিদ্বন্দ্বী সুবিধা:\n\n🎯 **১. হাই-টিকেটিং B2B লিড:** যারা সরাসরি 'Best Software Company' বা 'Wholesale Supplier' খুঁজছে, তারা সরাসরি আপনাকে কল দিবে।\n💰 **২. Zero Ongoing Ad Spend:** গুগল এডসের পেছনে প্রতি ক্লিকে ডলার না গুনেও প্রতিদিন রেগুলার অর্গানিক কাস্টমার পাবেন।\n🏆 **৩. মার্কেট অথরিটি ও ট্রাস্ট:** কাস্টমারদের চোখে গুগলের ফার্স্ট পেজে থাকা কোম্পানিগুলোই সবচেয়ে বেশি ভরসাযোগ্য।\n\nInfo AidTech দিচ্ছে সম্পূর্ণ ডাটা-ব্যাকড **Technical SEO, Keyword Research & Local Google Map Dominance** সলিউশন।\n\n📊 **আপনার ওয়েবসাইটের বর্তমান দুর্বলতা ও ফ্রি টেকনিক্যাল SEO অডিট রিপোর্ট পেতে আজই ইনবক্স করুন!**\n🌐 ভিজিট করুন: https://infoaidtech.net\n\n#SEO #GoogleRanking #LocalSEO #B2BLeads #InboundMarketing #OrganicTraffic #SearchEngineMarketing #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-15T13:46:44.243310+00:00",
+      "metadata": {
+        "category": "Digital Marketing",
+        "topic": "Lead Generation & SEO",
+        "day": "Day 3",
+        "cycle": "Cycle A",
+        "slot": "Post 1 (12:00 PM)",
+        "scheduled_time": "12:00 PM BST"
+      },
+      "media": {
+        "path": "banners/day3_agency_leadgen_seo.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "711021c37019e68b3c63c69dccc43773fb64f8dfa63cb71104645ff199e0abb6"
+      }
+    },
+    {
+      "id": "day3_slot2_aidly_pos_spotlight",
+      "message": "⚡ **কাউন্টারে কাস্টমারের লম্বা লাইন? ভিড়ের চাপে ভুল ক্যাশ মেমো বা ভুল দাম নেওয়া বন্ধ করুন!** 🧾\n\nব্যস্ত ফার্মেসি কাউন্টারে প্রতি সেকেন্ডের মূল্য অপরিসীম। ড্রাগের স্ট্রিপ খুঁজতে দেরি হলে বা ক্যালকুলেটরে ভুল হিসাব কষলে ক্ষতি কেবল আপনারই!\n\n🔥 **Aidly PMS Superfast Barcode POS বিলিং যেভাবে আপনার কাউন্টার রাখে ১০০% গতিশীল:**\n⚡ **৩ সেকেন্ডে বারকোড স্ক্যান:** কোনো ড্রাগ নাম টাইপ ছাড়াই সাথে সাথে ব্যাচ, রেট ও অটোমেটিক ডিসকাউন্ট ক্যালকুলেট।\n🖨️ **ইনস্ট্যান্ট থার্মাল প্রিন্ট ও SMS মেমো:** সেকেন্ডের মধ্যে প্রিন্ট মেমো রেডি এবং কাস্টমার ফোনে ডিজিটাল SMS ইনভয়েস।\n💳 **ক্যাশ ও মোবাইল ব্যাংকিং:** ক্যাশ, কার্ড, বিকাশ বা নগদে ওয়ান-ক্লিকে পেমেন্ট রিসিভ ও ড্রয়ার ব্যালেন্স আপডেট।\n🔄 **রিয়েল-টাইম মাল্টি-কাউন্টার সিঙ্ক:** ৫ জন সেলসম্যান একই সাথে বিলিং করলেও স্টকে ০.০১% ও গরমিলের সুযোগ নেই।\n\n🛑 পুরনো কায়দায় সময় ও কাস্টমার নষ্ট করবেন না। কাউন্টার রাখুন সুপার স্মুথ ও প্রফেশনাল!\n📲 **ফ্রি লাইভ POS ডেমো টেস্ট করতে এখনই ইনবক্স করুন অথবা ভিজিট করুন:** https://infoaidtech.net\n\n#AidlyPOS #FastBilling #PharmacyPOS #BarcodeScanner #PharmaRetail #PharmacyCounter #PharmacyManagement #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-15T19:52:34.776219+00:00",
+      "metadata": {
+        "category": "AidlyPMS SMM Post",
+        "topic": "Feature Spotlight",
+        "day": "Day 3",
+        "cycle": "Cycle A",
+        "slot": "Post 2 (8:30 PM)",
+        "scheduled_time": "8:30 PM BST"
+      },
+      "media": {
+        "path": "banners/day3_aidly_pos_spotlight.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "72405377854c99a8e21308b3890af1c955f766402ff2a85e02ffac6402eaa9f4"
+      }
+    },
+    {
+      "id": "day4_slot1_agency_social_commerce",
+      "message": "🛒 **ইনবক্সে শত শত মেসেজ আসে, কিন্তু দাম শুনেই কাস্টমার গায়েব? সোশ্যাল কমার্সে সেলস ডাবল করার সিক্রেট!** 📦\n\nবাংলাদেশে ই-কমার্স বা এফ-কমার্সে সেলস না আসার প্রধান কারণ বাজে পণ্য নয়, বরং **ইনবক্স কনভার্সন ফ্রেমওয়ার্কের ভুল**!\n\nকনভার্সন রেট ৩৫% থেকে ৫০% বাড়াতে এই ৩টি সাইকোলজিক্যাল কৌশল আজই প্রয়োগ করুন:\n\n⚡ **১. ১ মিনিটের গোল্ডেন উইন্ডো:** কাস্টমার যখন মেসেজ দেয়, তখন সে কেনার মুডে থাকে। ১ মিনিটের মধ্যে উত্তর দিলে কনভার্সন রেট ৩ গুণ বৃদ্ধি পায়।\n🤝 **২. ট্রাস্ট সিগন্যাল ও সিওডি গ্যারান্টি:** 'প্যাকেট দেখে পেমেন্ট করুন' এবং আসল কাস্টমারদের আনবক্সিং ভিডিও ইনবক্সে শেয়ার করলে সন্দেহ দূর হয়।\n🎁 **৩. স্মার্ট আপসেলিং ও বান্ডেল অফার:** 'ম্যাম, এই আইটেমের সাথে এই কম্বো নিলে ডেলিভারি চার্জ সম্পূর্ণ ফ্রি' — এতে এক অর্ডারে প্রফিট দ্বিগুণ হয়।\n\n🚀 আপনার অনলাইন ব্র্যান্ডের ইনবক্স অটোমেশন ও হাই-কনভার্টিং সেলস ফানেল তৈরি করতে চান?\n📲 **আমাদের কমার্স গ্রোথ এক্সপার্টদের সাথে আজই ইনবক্সে যোগাযোগ করুন:** https://infoaidtech.net\n\n#SocialCommerce #EcommerceBD #FCommerce #InboxSales #ConversionRateOptimization #GrowthHacking #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-16T15:27:21.323070+00:00",
+      "metadata": {
+        "category": "Social Media Marketing",
+        "topic": "Social Commerce BD",
+        "day": "Day 4",
+        "cycle": "Cycle B",
+        "slot": "Post 1 (12:00 PM)",
+        "scheduled_time": "12:00 PM BST"
+      },
+      "media": {
+        "path": "banners/day4_agency_social_commerce.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "0363580aab27244ec8328966315f5ca68b6b19585a9438082060e2de52feb785"
+      }
+    },
+    {
+      "id": "day4_slot2_aidly_story_video",
+      "message": "🎥 **'প্রতি মাসে ২০-৩০ হাজার টাকার ওষুধ নষ্ট হতো!' — শুনুন এক ফার্মেসি ব্যবসায়ীর লোকসান বন্ধের বাস্তব গল্প।** 💔➡️❤️\n\nফার্মেসির লাভ কি মেয়াদোত্তীর্ণ ওষুধ আর বাকি টাকার খাতায় হারিয়ে যাচ্ছে?\nএই ভুল ম্যানেজমেন্টের কারণে প্রতি মাসে হাজার হাজার টাকা নিঃশব্দে গলে যায়।\n\n💡 কিন্তু সঠিক সময়ে সঠিক প্রযুক্তির ব্যবহার বদলে দিতে পারে পুরো দৃশ্যপট! দেখুন কীভাবে **Aidly PMS** এনে দিয়েছে স্থায়ী সমাধান:\n\n🛡️ **অটোমেটিক FEFO অ্যালার্ট:** কোন ওষুধ আগে বিক্রি করতে হবে সফটওয়্যার নিজেই জানাবে।\n📄 **১-ক্লিকে কোম্পানি রিটার্ন শিট:** মেয়াদ শেষ হওয়ার আগেই ভেন্ডরকে ফেরত পাঠিয়ে লোকসান ০%।\n⚡ **৩ সেকেন্ডে বারকোড বিলিং:** ভুল ড্রাগ এন্ট্রি বা প্রাইস মিসম্যাচের কোনো সুযোগ নেই।\n📲 **১-ক্লিক SMS তাগাদা:** খাতার ডায়রি বাদ দিয়ে কাস্টমার মোবাইলে রিমাইন্ডার পাঠিয়ে দ্রুত বকেয়া কালেকশন।\n\n👉 পুরো ভিডিওটি দেখে জেনে নিন কীভাবে আপনার ফার্মেসিও হতে পারে ১০০% লাভজনক।\n🎁 **ফ্রি লাইভ ডেমো দেখার জন্য এখনই ইনবক্স করুন অথবা কমেন্টে জানান!**\n🌐 ওয়েবসাইট: https://infoaidtech.net\n\n#AidlyPMS #PharmaStory #ZeroLoss #ExpiryManagement #PharmacySoftware #PharmaBusinessBD #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-16T23:27:20.840035+00:00",
+      "metadata": {
+        "category": "AidlyPMS Bengali Video",
+        "topic": "Problem-Solution Story",
+        "day": "Day 4",
+        "cycle": "Cycle B",
+        "slot": "Post 2 (8:30 PM)",
+        "scheduled_time": "8:30 PM BST"
+      },
+      "media": {
+        "path": "aidly_bangla_story.mp4",
+        "kind": "video",
+        "mime": "video/mp4",
+        "sha256": "9610f31292e1cefa6298fe18a7122e004610768b1afc94891e7435adcaf588a7"
+      }
+    },
+    {
+      "id": "day5_slot1_agency_data_retargeting",
+      "message": "🎯 **আপনার বিজ্ঞাপনের ৯৭% বাজেট কি স্রেফ অপচয় হচ্ছে? কারণ ৯৭% মানুষ প্রথম দেখায় কখনোই কেনে না!** 📊\n\nকোল্ড অডিয়েন্সের পেছনে বারবার নতুন বাজেট খরচ করা মানে সমুদ্রে টাকা ঢালা। স্মার্ট মার্কেটাররা জানেন — আসল লাভ লুকিয়ে থাকে **রিটার্গেটিংয়ে (Retargeting)**!\n\nকেন রিটার্গেটিংয়ে প্রতি অর্ডারের খরচ ৬০% কমে যায়?\n\n👥 **১. কাস্টম অডিয়েন্স (Custom Audience):** যারা ইতিমধ্যে আপনার পেজে এসেছে, ভিডিও দেখেছে বা অ্যাড টু কার্ট করেছে, তারা আপনার ব্র্যান্ডকে চেনে।\n🔥 **২. হাই-কনভার্টিং রিলেশনশিপ:** 'আপনি কি প্রোডাক্টটি কার্টে রেখে গেছেন?' — এমন পার্সোনালাইজড মেসেজ নিমেষেই অর্ডার কনফার্ম করায়।\n📈 **৩. সার্ভার-সাইড ট্র্যাকিং (Meta CAPI):** ব্রাউজার কুকি ব্লক হলেও ১০০% নির্ভুল ডেটা ট্র্যাক করে রিটার্গেটিং শক্তিশালী করা।\n\nআমাদের ক্লায়েন্টদের ক্ষেত্রে কোল্ড ট্রাফিকের চেয়ে রিটার্গেটিং ক্যাম্পেইনে **ROAS ৩ গুণ বেশি** প্রমাণিত হয়েছে!\n\n🚀 আপনার বিজনেসে অ্যাডভান্সড মেটা পিক্সেল ও রিটার্গেটিং ফানেল সেটআপ করতে আজই আমাদের ইনবক্স করুন।\n🌐 বিস্তারিত দেখুন: https://infoaidtech.net\n\n#Retargeting #MetaPixel #ConversionAPI #PerformanceMarketing #AdSpendEfficiency #DataDrivenMarketing #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-17T15:48:58.366245+00:00",
+      "metadata": {
+        "category": "Digital Marketing",
+        "topic": "Data & Retargeting",
+        "day": "Day 5",
+        "cycle": "Cycle A",
+        "slot": "Post 1 (12:00 PM)",
+        "scheduled_time": "12:00 PM BST"
+      },
+      "media": {
+        "path": "banners/day5_agency_data_retargeting.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "711021c37019e68b3c63c69dccc43773fb64f8dfa63cb71104645ff199e0abb6"
+      }
+    },
+    {
+      "id": "day5_slot2_aidly_roi_savings",
+      "message": "💰 **হিসাব করে দেখেছেন কি? Aidly PMS ব্যবহারে আপনার ফার্মেসিতে প্রতি মাসে কত টাকা সাশ্রয় হচ্ছে?** 📈\n\nAidly PMS কোনো সাধারণ খরচ নয়, এটি আপনার ফার্মেসির একজন নিবেদিত ডিজিটাল ম্যানেজার — যার রিটার্ন অন ইনভেস্টমেন্ট (ROI) তাৎক্ষণিক!\n\nহিসাবটা নিজেই মিলিয়ে নিন:\n🛡️ **৳ ১৫,০০০+ ওষুধ মেয়াদোত্তীর্ণ সাশ্রয়:** মেয়াদ শেষ হওয়ার আগেই কোম্পানি রিটার্ন দিয়ে শূন্য লোকসান।\n⏱️ **৫০+ মূল্যবান কর্মঘণ্টা সাশ্রয়:** ম্যানুয়াল ডায়রি ও খাতা লেখার সময় বাঁচিয়ে ড্রাগ সেলস ও সার্ভিসে ফোকাস।\n💵 **৯০% দ্রুত বকেয়া কালেকশন:** মোবাইল SMS তাগাদায় আটকে থাকা বাকির টাকা ক্যাশে রূপান্তর।\n❌ **ভুল মেমো ও চুরি বন্ধ:** স্টক ও ড্রয়ার ব্যালেন্সের নিখুঁত ট্যালি থাকায় অভ্যন্তরীণ গরমিল ০%।\n\nসফটওয়্যারের সামান্য সাবস্ক্রিপশন ফি দিয়ে প্রতি মাসে ফার্মেসির নিট প্রফিট বাড়ান ২৫,০০০ থেকে ৫০,০০০ টাকা পর্যন্ত!\n\n👉 বুদ্ধিমান ফার্মেসি মালিকের মতো সঠিক সিদ্ধান্ত নিন আজই।\n🎁 **ফ্রি লাইভ ডেমো দেখতে ইনবক্স করুন অথবা ভিজিট করুন:** https://infoaidtech.net\n\n#PharmacyROI #CostSavings #BusinessEfficiency #AidlyPMS #PharmacyProfit #SmartPharma #PharmacySoftware #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-17T22:30:40.808375+00:00",
+      "metadata": {
+        "category": "AidlyPMS SMM Post",
+        "topic": "ROI & Cost Savings",
+        "day": "Day 5",
+        "cycle": "Cycle A",
+        "slot": "Post 2 (8:30 PM)",
+        "scheduled_time": "8:30 PM BST"
+      },
+      "media": {
+        "path": "banners/day5_aidly_roi_savings.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "dc94944bedb7beb2dfeda115e115801536c7015e4434666ae9f0de632a7bb74e"
+      }
+    },
+    {
+      "id": "day6_slot1_agency_content_strategy",
+      "message": "🪝 **'আমাদের প্রোডাক্ট কিনুন' — এই বোরিং পোস্ট দিয়ে কি কাস্টমারের স্ক্রোল থামানো সম্ভব? একদমই না!** 🚫\n\nসোশ্যাল মিডিয়ায় মানুষ কেনাকাটা করতে আসে না, আসে বিনোদন বা নতুন কিছু জানতে। আপনি যদি ফিডে দাঁড়িয়ে না থাকতে পারেন, আপনার প্রতিযোগী জিতে যাবে!\n\n🔥 **থাম্ব-স্টপিং ভাইরাল কনটেন্ট ফ্রেমওয়ার্ক (The 3-Second Hook Rule):**\n\n🎯 **১. প্রথম ৩ সেকেন্ডের হুক (The Hook):** 'আপনি কি এই ভুলটি করছেন?' বা '৯৯% মানুষ যা জানে না' — এমন শক্তিশালী বাক্য যা ফিডে থামতে বাধ্য করে।\n📖 **২. প্রবলেম-সলিউশন স্টোরিটেলিং (The Story):** সরাসরি বিক্রি না করে কাস্টমারের বাস্তব সমস্যা তুলে ধরুন এবং জানান কীভাবে তা সহজে সমাধান করা যায়।\n⚡ **৩. নো-ফ্রিকশন কল টু অ্যাকশন (Frictionless CTA):** কাস্টমারকে জটিল ফর্ম পূরণের কথা না বলে বলুন 'ফ্রি টিপস পেতে কমেন্টে লিখুন Info'।\n\nআপনার পেজের জন্য কি এমন প্রফেশনাল কনটেন্ট ক্যালেন্ডার ও ক্রিয়েটিভ ভিজুয়াল ডিজাইন চান?\n📲 **আজই আমাদের ক্রিয়েটিভ কনটেন্ট টিমের সাথে কথা বলুন ইনবক্সে:** https://infoaidtech.net\n\n#ContentStrategy #Storytelling #ViralMarketing #BrandBuilding #CreativeDesign #SocialMediaGrowth #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-18T15:28:10.127863+00:00",
+      "metadata": {
+        "category": "Social Media Marketing",
+        "topic": "Content Strategy",
+        "day": "Day 6",
+        "cycle": "Cycle B",
+        "slot": "Post 1 (12:00 PM)",
+        "scheduled_time": "12:00 PM BST"
+      },
+      "media": {
+        "path": "banners/day6_agency_content_strategy.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "0363580aab27244ec8328966315f5ca68b6b19585a9438082060e2de52feb785"
+      }
+    },
+    {
+      "id": "day6_slot2_aidly_deepdive_video",
+      "message": "🎬 **কাগজের খাতায় বাকি লিখে আর কত টাকা হারাবেন? দেখুন কীভাবে Aidly PMS ১-ক্লিক SMS দিয়ে টাকা তোলে!** 📲\n\nকাস্টমার হয়তো ভুলে যায়, কিন্তু Aidly PMS প্রতিটি টাকার হিসাব নিখুঁতভাবে মনে রাখে!\nএই ফিচার ডিপ-ডাইভ ভিডিওতে দেখুন কেন সারা বাংলাদেশের ফার্মেসি মালিকরা কাগজের খাতা ছুড়ে ফেলে Aidly PMS বেছে নিচ্ছেন:\n\n📒 **০১. ১০০% নির্ভুল ডিজিটাল লেজার:** কাস্টমারের নাম বা মোবাইল দিয়ে মুহূর্তেই দেখুন মোট বকেয়া ও পূর্বের মেমো হিস্ট্রি।\n📲 **০২. ১-ক্লিক মোবাইল SMS অ্যালার্ট:** 'প্রিয় কাস্টমার, আপনার বকেয়া...' — একটি ক্লিকেই প্রফেশনাল SMS তাগাদা পৌঁছে যাবে গ্রাহকের মোবাইলে।\n⚡ **০৩. ৩ সেকেন্ডে বারকোড POS বিলিং:** বারকোড স্ক্যান করলেই ব্যাচ নম্বর, ড্রাগ ও ডিসকাউন্ট অটো সিলেক্ট হয়ে সেকেন্ডে মেমো প্রিন্ট।\n📊 **০৪. রিয়েল-টাইম ক্যাশ ড্রয়ার ট্যালি:** ক্যাশ, কার্ড ও বিকাশ পেমেন্টের শিফট ক্লোজিং নিখুঁতভাবে অটোমেটেড।\n\n👉 ভিডিওটি দেখুন এবং কমেন্টে জানান আপনার ফার্মেসির অভিজ্ঞতা।\n🎁 **আপনার ফার্মেসিতে ফ্রি ডেমো টেস্ট করতে এখনই ইনবক্স করুন অথবা ভিজিট করুন:** https://infoaidtech.net\n\n#AidlyPMS #DigitalLedger #SMSAlert #PharmacyBilling #POSSystem #PharmaBD #SmartBusiness #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-18T22:11:03.387388+00:00",
+      "metadata": {
+        "category": "AidlyPMS Bengali Video",
+        "topic": "Feature Deep-Dive",
+        "day": "Day 6",
+        "cycle": "Cycle B",
+        "slot": "Post 2 (8:30 PM)",
+        "scheduled_time": "8:30 PM BST"
+      },
+      "media": {
+        "path": "aidly_bangla_deepdive.mp4",
+        "kind": "video",
+        "mime": "video/mp4",
+        "sha256": "155e48bb6bedcc8fa2e9ce9339b17bed7a324ef42cb31f08704e2ea7e30b0de4"
+      }
+    },
+    {
+      "id": "day7_slot1_agency_tool_stack",
+      "message": "⚙️ **২০২৬ সালের সেরা ডিজিটাল মার্কেটিং ও এআই টেক স্ট্যাক — যা আমাদের ক্লায়েন্টদের ১০ গুণ রেজাল্ট এনে দেয়!** 🚀\n\nমার্কেটিংয়ে শুধু পরিশ্রম নয়, আধুনিক প্রযুক্তির সঠিক সমন্বয় বিজনেসের উৎপাদন ক্ষমতা ও সেলস বহু দূর এগিয়ে নেয়।\n\nআমরা যেসব প্রিমিয়াম টুল ও অটোমেশন নিয়মিত ব্যবহার করি:\n\n⚡ **১. Meta Ads API & Automated Rules:** মানুষের ভুলের সুযোগ নেই, ২৪/৭ রোবোটিক বাজেট স্কেলিং ও রিটার্গেটিং।\n🤖 **২. Remotion Programmatic Video:** কোডিংয়ের মাধ্যমে হাই-রেজোলিউশন ডায়নামিক প্রোডাক্ট ভিডিও দ্রুত রেন্ডার।\n📈 **৩. Google Analytics 4 & Server-Side CAPI:** ব্রাউজার কুকি ছাড়াই ১০০% নির্ভুল ডেটা ও আরওআই ট্র্যাকিং।\n🧠 **৪. Advanced LLM & Copywriting Frameworks:** নিখুঁত অডিয়েন্স রিসার্চ ও হাই-কনভার্টিং সাইকোলজিক্যাল অ্যাড কপি।\n\nআপনার প্রতিষ্ঠান কি এই আধুনিক মার্কেটিং অটোমেশনের সুবিধা নিতে প্রস্তুত?\n📲 **ফ্রি কনসালটেশন ও টেকনোলজি পার্টনারশিপের জন্য আজই ইনবক্স করুন অথবা ভিজিট করুন:** https://infoaidtech.net\n\n#MarTech #MarketingStack #AIAutomation #DigitalAgency #PerformanceGrowth #TechFirst #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-19T15:34:24.865203+00:00",
+      "metadata": {
+        "category": "Digital Marketing",
+        "topic": "Weekly Tool Stack",
+        "day": "Day 7",
+        "cycle": "Cycle A",
+        "slot": "Post 1 (12:00 PM)",
+        "scheduled_time": "12:00 PM BST"
+      },
+      "media": {
+        "path": "banners/day7_agency_tool_stack.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "0309e6c30947d165e596fa910b528b634411ca043690565b9e83d9283f7a5df8"
+      }
+    },
+    {
+      "id": "day7_slot2_aidly_social_proof",
+      "message": "🏆 **'হিসাব মেলানো এখন আগের চেয়ে ৫ গুণ সহজ!' — সারা বাংলাদেশের আধুনিক ফার্মেসির আস্থা Aidly PMS!** 🌟\n\nশত শত ফার্মেসি মালিক প্রতিদিন নিশ্চিন্তে তাদের কোটি টাকার ড্রাগ ইনভেন্টরি, সেলস ও লাভ-লস পরিচালনা করছেন Aidly PMS ক্লাউডে:\n\n👥 **৫০০+ বিশ্বস্ত ফার্মেসি পার্টনার:** রিটেল ফার্মেসি থেকে শুরু করে মাল্টিপল ব্রাঞ্চ — সবার নির্ভরযোগ্য সমাধান।\n🔒 **৯৯.৯% ক্লাউড আপটাইম ও ডেটা সিকিউরিটি:** কোনো ডেটা হারানোর ভয় নেই, স্বয়ংক্রিয় ক্লাউড ব্যাকআপ।\n🎧 **২৪/৭ ডেডিকেটেড বাংলা সাপোর্ট টিম:** যেকোনো প্রয়োজনে সরাসরি কল বা অনলাইনে ইনস্ট্যান্ট সাপোর্ট।\n💻 **কোনো ভারী কম্পিউটার প্রয়োজন নেই:** সাধারণ ল্যাপটপ বা মোবাইল দিয়েই সম্পূর্ণ নিয়ন্ত্রণ সম্ভব!\n\nফার্মেসির হিসাবের ভুল ও ওষুধের লোকসান দূর করে নিজের ব্যবসাকে স্মার্ট করতে আর দেরি করবেন না।\n\n🎁 **আজই ফ্রি লাইভ ডেমো দেখে সিদ্ধান্ত নিন। ইনবক্স করুন আমাদের ফেসবুক পেইজে!**\n🌐 ওয়েবসাইট: https://infoaidtech.net\n\n#AidlyPMS #PharmacyTrust #CustomerReviews #PharmacyCommunity #SmartPharma #PharmacySoftwareBD #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-20T21:53:58.226838+00:00",
+      "metadata": {
+        "category": "AidlyPMS SMM Post",
+        "topic": "Social Proof & Trust",
+        "day": "Day 7",
+        "cycle": "Cycle A",
+        "slot": "Post 2 (8:30 PM)",
+        "scheduled_time": "8:30 PM BST"
+      },
+      "media": {
+        "path": "banners/day7_aidly_social_proof.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "dc94944bedb7beb2dfeda115e115801536c7015e4434666ae9f0de632a7bb74e"
+      }
+    },
+    {
+      "id": "launch_aidly_google_flow_story_video",
+      "message": "🎥 **রাত ৮টা ১৫। কাউন্টারে ১০ জন কাস্টমার—ঠিক তখনই বিলিং স্ক্রিন হ্যাং!** ⚡💔\n\nপিক আওয়ারে ড্রাগ সার্চ করতে গিয়ে স্ক্রিন ল্যাগ, আর ভুল ড্রাগ এন্ট্রিতে এক্সপায়ার্ড ওষুধে লাভ নষ্ট?\n\nঢাকা ও সারা বাংলাদেশের শত শত আধুনিক ফার্মেসির নির্ভরযোগ্য সমাধান — **Aidly PMS**! ✨\n\n🛡️ **অটোমেটিক FEFO ব্যাচ অ্যালার্ট:** মেয়াদ শেষ হওয়ার ৩০ দিন আগেই সতর্কতা—১ টাকাও লস নয়।\n⚡ **৩ সেকেন্ডে সুপারফাস্ট বিলিং:** ইনস্ট্যান্ট জেনেরিক ফাইন্ডার ও দ্রুত ক্যাশ মেমো প্রিন্ট।\n📦 **১-ক্লিক কোম্পানি রিটার্ন শিট:** ড্রাগ এক্সপায়ারি হওয়ার আগেই ভেন্ডরকে ফেরত পাঠিয়ে ১০০% লোকসান রোধ।\n\n👉 বাস্তবসম্মত সিনেমাটিক ভিজ্যুয়ালে দেখে নিন কীভাবে আপনার ফার্মেসি কাউন্টার হবে ফাস্ট এবং লাভ থাকবে সুরক্ষিত!\n\n🎁 **ফ্রি লাইভ ডেমো দেখার জন্য কমেন্ট করুন “AIDLY” অথবা সরাসরি ইনবক্স করুন আমাদের পেইজে!**\n🌐 ওয়েবসাইট: https://infoaidtech.net\n\n#AidlyPMS #PharmacyManagement #SmartPOS #ZeroLoss #CinematicPharmacy #PharmacySoftwareBD #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-21T15:00:00+06:00",
+      "metadata": {
+        "category": "AidlyPMS Google Flow Video",
+        "topic": "Cinematic Pharmacy Problem-Solution Story",
+        "day": "Day 1 (Launch)",
+        "cycle": "Cycle C",
+        "slot": "Special Launch (3:00 PM BST)",
+        "scheduled_time": "3:00 PM BST",
+        "created_at": "2026-11-21T10:00:00.000000+06:00"
+      },
+      "media": {
+        "path": "aidly_google_flow_story.mp4",
+        "kind": "video",
+        "mime": "video/mp4",
+        "sha256": "d8c19b475ad71ff1803254a1082ae18a69d4d4674850b566d81fb39f99800c92"
+      }
+    },
+    {
+      "id": "sched_20261122_agency_roi_funnel",
+      "message": "📊 **অ্যাড চালাচ্ছেন কিন্তু সেলস বাড়ছে না? জেনে নিন ২০২৬ সালের হাই-কনভার্টিং সেলস ফানেল সিক্রেট!** 🚀\n\nপ্রতিদিন হাজার হাজার টাকা বিজ্ঞাপনে খরচ করার পরও যদি প্রত্যাশিত সেলস না আসে, তবে সমস্যা বিজ্ঞাপনে নয়—সমস্যা ফানেলে!\n\nএকটি সফল ডিজিটাল মার্কেটিং ক্যাম্পেইনের ৩টি মূল স্তম্ভ:\n\n🎯 **১. লেজার-টার্গেটেড অডিয়েন্স ফিল্টারিং:** সাধারণ ব্রড ট্রাফিকের পেছনে বাজেট অপচয় না করে পারচেজ ইন্টেন্ট সম্পন্ন ক্রেতাদের রিচ করা।\n💡 **২. প্রবলেম-অ্যাওয়ার অ্যাড ক্রিয়েটিভ:** সাধারণ ছবির বদলে বাস্তব সমস্যার সমাধান তুলে ধরে ক্রেতার মনোযোগ ধরে রাখা।\n⚡ **৩. ফ্রিকশনলেস চেকআউট ও কনভার্সন ট্র্যাকিং:** CAPI ও পিক্সেলের নিখুঁত ইন্টিগ্রেশনে প্রতি টাকার ROI পরিমাপ করা।\n\nআপনার বিজনেসের মার্কেটিং আরও লাভজনক ও স্কেলেবল করতে চান?\n📩 **আজই আমাদের পেইজে ইনবক্স করুন ফ্রি স্ট্র্যাটেজি সেশনের জন্য অথবা ভিজিট করুন:** https://infoaidtech.net\n\n#DigitalMarketing #SalesFunnel #PerformanceMarketing #ROIGrowth #MetaAds #MarketingStrategy #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-22T11:00:00+06:00",
+      "metadata": {
+        "category": "Digital Marketing",
+        "topic": "Performance Marketing & Sales Funnel",
+        "day": "Day 2",
+        "cycle": "Cycle C",
+        "slot": "Daily Slot (11:00 AM BST)",
+        "scheduled_time": "11:00 AM BST",
+        "created_at": "2026-11-21T12:00:00.000000+06:00"
+      },
+      "media": {
+        "path": "banners/day1_agency_roi_funnel.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "0363580aab27244ec8328966315f5ca68b6b19585a9438082060e2de52feb785"
+      }
+    },
+    {
+      "id": "sched_20261123_aidly_flow_excel_struggle",
+      "message": "📊 **এক্সেলে আর কাগজের খাতায় ফার্মেসির হিসাব মেলাতে গিয়ে হিমশিম খাচ্ছেন?** 😫💔\n\nপ্রতিদিন শত শত ওষুধের হিসাব, সেলস ডাটা আর ভেন্ডর বিল এক্সেলে লিখে কত দিন সময় নষ্ট করবেন? এক সামান্য ভুলের কারণে মাস শেষে হিসাব আর মিলতেই চায় না!\n\nসারা বাংলাদেশের আধুনিক ফার্মেসিগুলো এখন বেছে নিচ্ছে **Aidly PMS**:\n\n⚡ **স্বয়ংক্রিয় ক্লাউড সিঙ্ক:** ম্যানুয়াল টাইপিং ছাড়া সব বিক্রি ও স্টক ডাটা অটোমেটিক আপডেট।\n🛡️ **১-ক্লিক ক্যাশ রিকনসিলিয়েশন:** ক্যাশ, বিকাশ ও কার্ড পেমেন্টের হিসাব দিন শেষে এক পলকেই রেডি।\n📉 **জিরো ফর্মুলা এরর:** কোনো ফর্মুলা মুখস্থ রাখার দরকার নেই, সিস্টেম স্বয়ংক্রিয়ভাবে লাভ-ক্ষতি ক্যালকুলেট করে।\n\nএক্সেলের জটিলতা দূর করে আপনার ফার্মেসি ব্যবসাকে সহজ ও নিরাপদ করুন আজই!\n\n🎁 **আজই ফ্রি লাইভ ডেমো দেখতে ইনবক্স করুন আমাদের ফেসবুক পেইজে!**\n🌐 ওয়েবসাইট: https://infoaidtech.net\n\n#AidlyPMS #PharmaManagement #NoMoreExcel #SmartPharma #PharmacyBilling #PharmaBD #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-23T11:00:00+06:00",
+      "metadata": {
+        "category": "AidlyPMS Video",
+        "topic": "Stop Excel & Paper Ledger Hassle",
+        "day": "Day 3",
+        "cycle": "Cycle C",
+        "slot": "Daily Slot (11:00 AM BST)",
+        "scheduled_time": "11:00 AM BST",
+        "created_at": "2026-11-21T13:45:00.000000+06:00"
+      },
+      "media": {
+        "path": "aidly_flow_v1_excel_struggle.mp4",
+        "kind": "video",
+        "mime": "video/mp4",
+        "sha256": "b13506ddfa1aca4cd639f6d992dc9b9b54d2b7f106a7b897d59b424837a837a6"
+      }
+    },
+    {
+      "id": "sched_20261124_agency_algorithm",
+      "message": "🤖 **মেটার অ্যালগরিদম কীভাবে আপনার অ্যাডকে কম খরচে লাখো মানুষের কাছে পৌঁছে দেয়?** 📈✨\n\n২০২৬ সালে শুধু বাজেট বাড়িয়ে বিজ্ঞাপনে ভালো রেজাল্ট পাওয়া অসম্ভব। মেটা এখন সবচেয়ে বেশি প্রাধান্য দেয় ইউজার এঙ্গেজমেন্ট ও “Dwell Time”-কে!\n\nবিজ্ঞাপনের খরচ কমিয়ে বেশি সেলস আনার ৩টি প্রমাণিত কৌশল:\n\n⏱️ **১. প্রথম ৩ সেকেন্ডের পাওয়ার হুক:** ভিডিও বা ক্রিয়েটিভে তাৎক্ষণিক সমস্যার কথা তুলে ধরুন যাতে স্ক্রলিং বন্ধ হয়।\n💬 **২. মিনিংফুল কমেন্ট ও সেভ ড্রাইভ করা:** দর্শকরা কমেন্টে আলোচনা করলে মেটা বিজ্ঞাপনের অর্গানিক স্কোর বাড়িয়ে দেয়।\n🔄 **৩. ডাইনামিক ক্রিয়েটিভ টেস্টিং (DCT):** একাধিক হুক ও কল-টু-অ্যাকশন টেস্ট করে স্বয়ংক্রিয়ভাবে উইনিং অ্যাড স্কেল করা।\n\nআপনার ক্যাম্পেইনের কস্ট-পার-কনভার্শন কমাতে এবং সেলস দ্বিগুণ করতে আজই যুক্ত হোন আমাদের সাথে।\n📲 **ফ্রি অডিট ও কনসালটেশনের জন্য মেসেজ দিন আমাদের পেইজে অথবা ভিজিট করুন:** https://infoaidtech.net\n\n#MetaAds #FacebookAlgorithm #GrowthHacking #DigitalAgency #PerformanceMarketing #AdOptimization #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-24T11:00:00+06:00",
+      "metadata": {
+        "category": "Digital Marketing",
+        "topic": "Meta Ads Algorithm & Dwell Time Optimization",
+        "day": "Day 4",
+        "cycle": "Cycle C",
+        "slot": "Daily Slot (11:00 AM BST)",
+        "scheduled_time": "11:00 AM BST",
+        "created_at": "2026-11-21T12:00:00.000000+06:00"
+      },
+      "media": {
+        "path": "banners/day2_agency_algorithm.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "0363580aab27244ec8328966315f5ca68b6b19585a9438082060e2de52feb785"
+      }
+    },
+    {
+      "id": "sched_20261125_aidly_flow_pos_billing",
+      "message": "⚡ **কাউন্টারে ভিড়? মাত্র ৩ সেকেন্ডে ওষুধ সার্চ এবং ইনস্ট্যান্ট ক্যাশ মেমো প্রিন্ট!** ⏱️🧾\n\nপিক আওয়ারে ড্রাগের নাম বা জেনেরিক খুঁজতে দেরি হলে কাস্টমার বিরক্তি প্রকাশ করে। আধুনিক ফার্মেসির সাফল্যের প্রথম শর্তই হলো দ্রুততম সার্ভিস!\n\n**Aidly PMS** সুপারফাস্ট বিলিংয়ের সেরা ফিচারসমূহ:\n\n🔍 **ইনস্ট্যান্ট জেনেরিক ফাইন্ডার:** ব্র্যান্ড বা জেনেরিক যেকোনো নামে চোখের পলকে ওষুধ খুঁজুন।\n🖨️ **হাই-স্পিড থার্মাল প্রিন্ট:** ১ ক্লিকেই প্রফেশনাল বারকোডযুক্ত ক্যাশ মেমো প্রিন্ট আউট।\n💳 **মাল্টিপল পেমেন্ট গেটওয়ে:** ক্যাশ, বিকাশ, নগদ ও কার্ড পেমেন্ট এক স্ক্রিন থেকেই ম্যানেজ।\n\nকাস্টমারকে দিন প্রিমিয়াম শপিং অভিজ্ঞতা আর কাউন্টার রাখুন সবসময় ঝামেলামুক্ত।\n\n🎁 **আপনার ফার্মেসির জন্যও ফ্রি ডেমো বুক করতে সরাসরি ইনবক্স করুন আমাদের পেইজে!**\n🌐 ওয়েবসাইট: https://infoaidtech.net\n\n#AidlyPMS #FastPOS #PharmacyBilling #CashMemo #SmartBilling #MedicinePOS #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-25T11:00:00+06:00",
+      "metadata": {
+        "category": "AidlyPMS Video",
+        "topic": "3-Second Instant POS Billing & Cash Memo",
+        "day": "Day 5",
+        "cycle": "Cycle C",
+        "slot": "Daily Slot (11:00 AM BST)",
+        "scheduled_time": "11:00 AM BST",
+        "created_at": "2026-11-21T13:45:00.000000+06:00"
+      },
+      "media": {
+        "path": "aidly_flow_v2_pos_billing.mp4",
+        "kind": "video",
+        "mime": "video/mp4",
+        "sha256": "e81a139577d60673e711f8dc5dc0fe34852be6b725a5ce5d96b22da32e8daccd"
+      }
+    },
+    {
+      "id": "sched_20261126_agency_local_seo",
+      "message": "📍 **গুগল ম্যাপে আপনার এলাকা সার্চ করলে কি আপনার বিজনেস সবার উপরে আসে?** 🗺️🔍\n\nবর্তমান সময়ে কোনো সার্ভিস বা পণ্যের প্রয়োজনে ৮৫% গ্রাহক সরাসরি Google Maps এবং Local Search-এ খুঁজে নেন।\n\nলোকাল এসইও এবং বিটুবি লিড জেনারেশনে আপনার ব্যবসাকে সবার শীর্ষে রাখার নিয়ম:\n\n⭐ **১. অপ্টিমাইজড গুগল বিজনেস প্রোফাইল (GBP):** সঠিক ক্যাটাগরি, কি-ওয়ার্ড সমৃদ্ধ ডেসক্রিপশন এবং হাই-কোয়ালিটি ফটো।\n💬 **২. অর্গানিক রিভিউ ফানেল:** সন্তুষ্ট গ্রাহকদের রিভিউ সংগ্রহে স্বয়ংক্রিয় এসএমএস বা হোয়াটসঅ্যাপ লিঙ্ক পাঠানো।\n🎯 **৩. হাই-ইনটেন্ট লোকাল কি-ওয়ার্ড র্যাঙ্কিং:** এলাকার সুনির্দিষ্ট সার্চ কোয়েরিতে সার্চ রেজাল্টের টপ-৩ প্যাকে অবস্থান নিশ্চিত করা।\n\nলোকাল ট্রাফিককে রিয়েল কাস্টমারে রূপান্তর করতে চান?\n📩 **আপনার বিজনেসের লোকাল এসইও অডিট রিপোর্ট পেতে এখনই মেসেজ দিন অথবা ভিজিট করুন:** https://infoaidtech.net\n\n#LocalSEO #GoogleMaps #B2BLeadGen #BusinessGrowth #LocalSearch #SEOBangladesh #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-26T11:00:00+06:00",
+      "metadata": {
+        "category": "Digital Marketing",
+        "topic": "B2B Lead Generation & Google Maps Local SEO",
+        "day": "Day 6",
+        "cycle": "Cycle C",
+        "slot": "Daily Slot (11:00 AM BST)",
+        "scheduled_time": "11:00 AM BST",
+        "created_at": "2026-11-21T12:00:00.000000+06:00"
+      },
+      "media": {
+        "path": "banners/day3_agency_leadgen_seo.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "711021c37019e68b3c63c69dccc43773fb64f8dfa63cb71104645ff199e0abb6"
+      }
+    },
+    {
+      "id": "sched_20261127_aidly_flow_inventory_shelves",
+      "message": "📦 **সেলফে হাজার হাজার ওষুধ—কোনটার মেয়াদ কবে শেষ হচ্ছে তা কি আপনি জানেন?** 🔍💊\n\nমেয়াদোত্তীর্ণ ওষুধের কারণে প্রতি বছর ফার্মেসি ব্যবসায়ীদের লাখ লাখ টাকা লোকসান হয়। কিন্তু একটু সতর্কতাই পারে এই ক্ষতি ১০০% দূর করতে!\n\n**Aidly PMS** কীভাবে আপনার ইনভেন্টরি সুরক্ষিত রাখে:\n\n🗓️ **অটোমেটিক FEFO ট্র্যাকিং:** যে ব্যাচের মেয়াদ আগে শেষ হবে, সেটি আগে সেল করার সিস্টেম অ্যালার্ট।\n⚠️ **৩০ দিন পূর্বের মেয়াদ সতর্কতা:** মেয়াদোত্তীর্ণ হওয়ার আগেই নোটিফিকেশন পেয়ে ড্রাগ কোম্পানিকে ফেরত পাঠিয়ে দিন।\n📊 **লাইভ স্টক আপডেট:** কোন ড্রাগ শেষ হয়ে আসছে, তা রিয়েল-টাইম রিস্টক অ্যালার্টের মাধ্যমে জানিয়ে দেয়।\n\nফার্মেসির ড্রাগ ইনভেন্টরি রাখুন সম্পূর্ণ ফ্রেশ এবং লোকসানমুক্ত।\n\n🎁 **ফ্রি লাইভ ডেমো দেখার জন্য কমেন্ট করুন “AIDLY” অথবা ইনবক্স করুন আমাদের পেইজে!**\n🌐 ওয়েবসাইট: https://infoaidtech.net\n\n#AidlyPMS #PharmacyInventory #FEFO #ZeroLoss #ExpiryAlert #SmartStock #PharmaBangladesh #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-27T11:00:00+06:00",
+      "metadata": {
+        "category": "AidlyPMS Video",
+        "topic": "FEFO Expiry Alert & Zero Stock Loss",
+        "day": "Day 7",
+        "cycle": "Cycle C",
+        "slot": "Daily Slot (11:00 AM BST)",
+        "scheduled_time": "11:00 AM BST",
+        "created_at": "2026-11-21T13:45:00.000000+06:00"
+      },
+      "media": {
+        "path": "aidly_flow_v3_inventory_shelves.mp4",
+        "kind": "video",
+        "mime": "video/mp4",
+        "sha256": "a2d3be666c27e6e63e29798aae8068450472418c2580f95c7592e2933e3ab737"
+      }
+    },
+    {
+      "id": "sched_20261128_agency_social_commerce",
+      "message": "🛍️ **ফেসবুক পেজে ইনবক্স আসছে কিন্তু সেলস কনভার্ট হচ্ছে না? জেনে নিন সোশ্যাল কমার্স অটোমেশন!** 💬⚡\n\nকাস্টমার ইনবক্সে এসে “দাম কত?” জিজ্ঞেস করে উত্তর পেতে ১০ মিনিট দেরি হলে ৭০% ক্রেতা অন্য পেজে চলে যায়!\n\nইনবক্স ট্রাফিককে দ্রুত সেলসে পরিণত করার ৩টি অটোমেশন সিস্টেম:\n\n⚡ **১. ইনস্ট্যান্ট চ্যাটবট রেসপন্স:** কাস্টমার নক করা মাত্রই ৩ সেকেন্ডের মধ্যে সাইজ, কালার ও স্টকের তথ্য প্রদান।\n💳 **২. ১-ক্লিক ইন-মেসেঞ্জার চেকআউট:** মেসেঞ্জারের ভেতর থেকেই নাম, ঠিকানা ও ফোন নম্বর সংগ্রহ করে দ্রুত অর্ডার কনফার্ম।\n🔄 **৩. অ্যাবান্ডনড কার্ট ফলো-আপ:** যারা পণ্য পছন্দ করে অর্ডার করেননি, তাদের স্বয়ংক্রিয় ডিসকাউন্ট মেসেজ পাঠিয়ে কনভার্ট করা।\n\nআপনার ই-কমার্স বা এফ-কমার্স ব্যবসায়ের সেলস বাড়াতে স্মার্ট অটোমেশন সেটআপ করুন আজই।\n📩 **ফ্রি চ্যাটবট ও সোশ্যাল কমার্স প্ল্যানের জন্য ইনবক্স করুন অথবা ভিজিট করুন:** https://infoaidtech.net\n\n#SocialCommerce #MessengerBot #EcommerceBD #SalesAutomation #Fcommerce #GrowthStrategy #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-28T11:00:00+06:00",
+      "metadata": {
+        "category": "Digital Marketing",
+        "topic": "E-Commerce Social Commerce & Messenger Sales Automation",
+        "day": "Day 8",
+        "cycle": "Cycle C",
+        "slot": "Daily Slot (11:00 AM BST)",
+        "scheduled_time": "11:00 AM BST",
+        "created_at": "2026-11-21T12:00:00.000000+06:00"
+      },
+      "media": {
+        "path": "banners/day4_agency_social_commerce.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "0363580aab27244ec8328966315f5ca68b6b19585a9438082060e2de52feb785"
+      }
+    },
+    {
+      "id": "sched_20261129_aidly_flow_cloud_laptop",
+      "message": "💻 **দোকানে না থেকেও কি আপনার ফার্মেসির বিক্রি ও লাভ-ক্ষতি লাইভ দেখা সম্ভব?** 🌍✨\n\nহ্যাঁ, সম্ভব! **Aidly PMS** ক্লাউড প্ল্যাটফর্মের মাধ্যমে যেকোনো ল্যাপটপ, ট্যাবলেট বা মোবাইল থেকেই আপনি দেখতে পারবেন ফার্মেসির প্রতিটি মুহূর্তের হিসাব!\n\nকেন ক্লাউড ফার্মেসি ম্যানেজমেন্ট সেরা:\n\n📱 **২৪/৭ রিমোট অ্যাক্সেস:** দেশের বাইরে বা বাসায় থাকলেও দোকানের বর্তমান সেলস ও ক্যাশ ব্যালেন্স মনিটর করুন।\n🔒 **ব্যাংক-গ্রেড ক্লাউড সিকিউরিটি:** কম্পিউটার নষ্ট বা ডেটা ক্র্যাশ হলেও আপনার হিসাব থাকবে ক্লাউডে ১০০% নিরাপদ।\n👥 **কর্মচারী অ্যাক্সেস কন্ট্রোল:** কর্মচারীদের জন্য লিমিটেড রোল এবং ওনারের জন্য মাস্টার অ্যাডমিন কন্ট্রোল।\n\nআপনার ফার্মেসি থাকুক আপনার হাতের মুঠোয়—সবসময়, সবখানে!\n\n🎁 **আজই আপনার ফার্মেসির জন্য ফ্রি লাইভ ডেমো টেস্ট করতে ইনবক্স করুন!**\n🌐 ওয়েবসাইট: https://infoaidtech.net\n\n#AidlyPMS #CloudPharmacy #RemoteManagement #SmartPOS #PharmaCloud #BusinessFreedom #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-29T11:00:00+06:00",
+      "metadata": {
+        "category": "AidlyPMS Video",
+        "topic": "Cloud Pharmacy Management from Laptop/Mobile Anywhere",
+        "day": "Day 9",
+        "cycle": "Cycle C",
+        "slot": "Daily Slot (11:00 AM BST)",
+        "scheduled_time": "11:00 AM BST",
+        "created_at": "2026-11-21T13:45:00.000000+06:00"
+      },
+      "media": {
+        "path": "aidly_flow_v4_cloud_laptop.mp4",
+        "kind": "video",
+        "mime": "video/mp4",
+        "sha256": "b19f0d50f5e43de92ee2848af4f92e4b1d0d04990f5a74d571921793fe077272"
+      }
+    },
+    {
+      "id": "sched_20261130_agency_data_retargeting",
+      "message": "🎯 **নতুন কাস্টমার খোঁজার চেয়ে পুরনো কাস্টমারকে ধরে রাখা ৫ গুণ বেশি লাভজনক!** 💰📈\n\nবেশিরভাগ ব্যবসা সবসময় নতুন কাস্টমার অর্জনের পেছনে টাকা খরচ করে, কিন্তু পুরনো কাস্টমার ডেটাবেজ কাজে লাগায় না।\n\nফার্স্ট-পার্টি ডেটা ও রি-টার্গেটিংয়ের মাধ্যমে লাভ বাড়ানোর ৩টি উপায়:\n\n📊 **১. কাস্টমার পারচেজ লাইফটাইম ভ্যালু (LTV):** কোন ক্রেতারা নিয়মিত ক্রয় করছেন তাদের ভিআইপি সেগমেন্টে আলাদা করা।\n📱 **২. অটোমেটেড রিস্টক ও রিপিট নোটিফিকেশন:** নিয়মিত ব্যবহার্য পণ্য শেষ হওয়ার সময় অনুযায়ী পারসোনালাইজড মেসেজ পাঠানো।\n🔄 **৩. ডায়নামিক রি-টার্গেটিং অ্যাড:** যে ভিজিটররা ওয়েবসাইট দেখে গেছেন, তাদের কাছে স্পেশাল অফার পৌঁছানো।\n\nআপনার বিজনেসের কাস্টমার ডেটাবেজ থেকে ম্যাক্সিমাম রেভিনিউ তৈরি করতে আজই পরামর্শ নিন আমাদের টিমের থেকে।\n📩 **ইনবক্স করুন অথবা ভিজিট করুন আমাদের ওয়েবসাইট:** https://infoaidtech.net\n\n#CustomerRetention #Retargeting #DataMarketing #PerformanceMarketing #LTV #BusinessGrowth #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-11-30T11:00:00+06:00",
+      "metadata": {
+        "category": "Digital Marketing",
+        "topic": "First-Party Data, Customer Retention & Dynamic Retargeting",
+        "day": "Day 10",
+        "cycle": "Cycle C",
+        "slot": "Daily Slot (11:00 AM BST)",
+        "scheduled_time": "11:00 AM BST",
+        "created_at": "2026-11-21T12:00:00.000000+06:00"
+      },
+      "media": {
+        "path": "banners/day5_agency_data_retargeting.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "711021c37019e68b3c63c69dccc43773fb64f8dfa63cb71104645ff199e0abb6"
+      }
+    },
+    {
+      "id": "sched_20261201_aidly_flow_counter_service",
+      "message": "😊 **কাউন্টারে কাস্টমারের সন্তুষ্টি এবং নির্ভুল হিসাবই ফার্মেসির আসল সাফল্য!** 🏆🏪\n\nযখন বিলিং হয় ৩ সেকেন্ডে, ড্রাগের দাম ও হিসাব থাকে ১০০% নির্ভুল, তখন কাস্টমার আপনার ফার্মেসির উপর পুরোপুরি আস্থা রাখে।\n\nসারা দেশের ৫০০+ স্মার্ট ফার্মেসির ভরসা **Aidly PMS**:\n\n⚡ **ভিড় সামলানো এখন পানির মতো সহজ:** পিক আওয়ারেও কাউন্টারে কোনো লম্বা লাইন জমবে না।\n📲 **১-ক্লিক বকেয়া SMS তাগাদা:** কাস্টমারের মোবাইলে সম্মানজনক SMS পাঠিয়ে দ্রুত বকেয়া টাকা আদায়।\n📊 **মাস শেষে নিট মুনাফা রিপোর্ট:** মোট বিক্রি, কোম্পানি বাকি আর আসল লাভ দেখুন এক ক্লিকে।\n\nআপনার ফার্মেসি ব্যবসাকে আধুনিক ও লাভজনক রূপ দিতে আর অপেক্ষা নয়!\n\n🎁 **আজই ফ্রি লাইভ ডেমো দেখার জন্য ইনবক্স করুন আমাদের ফেসবুক পেইজে!**\n🌐 ওয়েবসাইট: https://infoaidtech.net\n\n#AidlyPMS #SmartPharmacy #CustomerSatisfaction #PharmaGrowth #PharmacyCare #SoftwareBD #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-12-01T11:00:00+06:00",
+      "metadata": {
+        "category": "AidlyPMS Video",
+        "topic": "Happy Customers & Fast Counter Rush Clearance",
+        "day": "Day 11",
+        "cycle": "Cycle C",
+        "slot": "Daily Slot (11:00 AM BST)",
+        "scheduled_time": "11:00 AM BST",
+        "created_at": "2026-11-21T13:45:00.000000+06:00"
+      },
+      "media": {
+        "path": "aidly_flow_v5_counter_service.mp4",
+        "kind": "video",
+        "mime": "video/mp4",
+        "sha256": "46bff4c000a400698e24b6a59c4583846de38087c0e9687e2e9b2ab477c312f9"
+      }
+    },
+    {
+      "id": "sched_20261202_agency_content_strategy",
+      "message": "🚀 **অর্গানিক কনটেন্ট থেকে সেলস কনভার্ট করার গোপন বিজ্ঞান!** 💡📈\n\nবিজ্ঞাপনী খরচ কমিয়ে সোশ্যাল মিডিয়ায় ব্র্যান্ড ভ্যালু ও বিশ্বাস তৈরি করতে অর্গানিক কনটেন্টের বিকল্প নেই।\n\n২০২৬ সালের হাই-কনভার্টিং কনটেন্ট ফ্রেমওয়ার্ক:\n\n🪝 **১. প্রথম ৩ সেকেন্ডের হুক:** সাধারণ সূচনা এড়িয়ে সমস্যার মূল কেন্দ্রে সরাসরি আঘাত করুন।\n📚 **২. শিক্ষণীয় ও ভ্যালু-ড্রিভেন বডি:** দর্শকদের এমন তথ্য দিন যা তাদের কাজ বা ব্যবসাকে সহজ করে।\n🎯 **৩. স্পষ্ট কল-টু-অ্যাকশন (CTA):** প্রতিটি পোস্টের শেষে পরিষ্কার দিকনির্দেশনা—ইনবক্স, কমেন্ট বা ওয়েবসাইট ভিজিট।\n\nআপনার ব্র্যান্ডের অর্গানিক সোশ্যাল মিডিয়া গ্রোথ নিশ্চিত করতে যুক্ত হোন আমাদের এক্সপার্ট টিমের সাথে।\n📩 **আজই ইনবক্স করুন ফ্রি কনসালটেশনের জন্য অথবা ভিজিট করুন:** https://infoaidtech.net\n\n#ContentStrategy #ViralMarketing #BrandGrowth #OrganicReach #SocialMediaMarketing #InfoAidTech",
+      "approved": false,
+      "timezone": "Asia/Dhaka",
+      "targets": [
+        "infoaidtech-facebook"
+      ],
+      "scheduled_at": "2026-12-02T11:00:00+06:00",
+      "metadata": {
+        "category": "Digital Marketing",
+        "topic": "Organic Content Strategy & Viral Hook Flywheel",
+        "day": "Day 12",
+        "cycle": "Cycle C",
+        "slot": "Daily Slot (11:00 AM BST)",
+        "scheduled_time": "11:00 AM BST",
+        "created_at": "2026-11-21T13:45:00.000000+06:00"
+      },
+      "media": {
+        "path": "banners/day6_agency_content_strategy.png",
+        "kind": "image",
+        "mime": "image/png",
+        "sha256": "0363580aab27244ec8328966315f5ca68b6b19585a9438082060e2de52feb785"
+      }
+    }
+  ]
+}

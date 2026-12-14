@@ -1,5 +1,9 @@
 # Automated Facebook Page Posting Pipeline
 
+Engine integration is prepared in `content-v1.json`, `publishing-history/facebook.json` and the content validation workflow. The current 33 remote queue records were already marked published when converted; migrated content stays unapproved. The existing publisher described below remains active until a separate approved cutover. Do not enable a second publisher for the same Page. Haptic is separate and receives none of this queue's content or history.
+
+Run `npm test` and `npm run content:validate` to check the prepared manifest. The schema snapshot comes from social-publishing-engine's content-v1 contract; the engine still performs full runtime and target validation before any delivery. No page secrets are needed for validation.
+
 A 100% free, serverless, automated social media pipeline that publishes scheduled content to a Meta Facebook Page using **Python** (standard library only) and **GitHub Actions**.
 
 ---

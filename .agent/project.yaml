@@ -1,0 +1,22 @@
+project_id: facebook-automation-tool
+project:
+  id: facebook-automation-tool
+  name: Facebook automation content
+  root: /home/asibul/app/features/automation
+repository:
+  expected_git_email: asibulhasan23@gmail.com
+  git_name: Asibul Hasan (Personal)
+  remote_name: origin
+  url: https://github.com/asibul-hasan/facebook-automation-tool.git
+  github_username: asibul-hasan
+  allowed_owners:
+    - asibul-hasan
+  default_branch: main
+servers: []
+mcp:
+  workspace: agent_workspace_mcp
+environment: development
+approval:
+  plan: FACEBOOK-ENGINE-SETUP-01
+  status: approved
+  scope: Non-live main commit/push, content manifest and history migration, validation Actions; preserve old publisher until separately approved handoff
