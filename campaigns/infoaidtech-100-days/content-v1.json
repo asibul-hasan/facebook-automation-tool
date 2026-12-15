@@ -15,7 +15,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-001.png",
-        "sha256": "85ca21defbc4e3d15ed3bfaa77953402994463cda11d43fe265bd65537514291"
+        "sha256": "a08931a05590afdeebbaf983c4985f2d495bca03195dc33f5df0b7d2366cc092"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -23,7 +23,7 @@
         "title": "বিজ্ঞাপনের আগে লক্ষ্য ঠিক করুন",
         "pillar": "growth",
         "source_post_ids": "day1_slot1_agency_roi_funnel",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "বিজ্ঞাপনের আগে লক্ষ্য ঠিক করুন। ব্যবসার লক্ষ্য, সঠিক পরিমাপ, পরবর্তী পদক্ষেপ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -43,7 +43,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-002.png",
-        "sha256": "863ebac3c8686186d4ee3d97b8d9f4ee83946a4dce0924643f623aeff121bdd1"
+        "sha256": "e1c7781ea74cd26cff038d5034542126fdb49ab8054f2bf5c9c692eebd18c35a"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -51,7 +51,7 @@
         "title": "একই ওষুধ, আলাদা ব্যাচ",
         "pillar": "inventory",
         "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "একই ওষুধ, আলাদা ব্যাচ। পণ্যের পরিচয়, ব্যাচের হিসাব, মেয়াদের তারিখ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -71,7 +71,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-003.png",
-        "sha256": "a2bb7f7ce67c0f2ca317e8fdd2753f15d36c1ea7e6e6360cb342329dbc73c5ca"
+        "sha256": "8fd8151bb50bdad8f0b20798d3d08432f5a483dc2fe941aef9afa6bc567772cb"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -79,7 +79,7 @@
         "title": "পোস্টের বিষয় ইনবক্সেই আছে",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "পোস্টের বিষয় ইনবক্সেই আছে। পাঠকের প্রশ্ন, একটি বিষয়, স্পষ্ট পরের ধাপ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -99,7 +99,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-004.png",
-        "sha256": "e4097498fc75efab58e13bc63d5be053d5e495ddabdd1168605c8a99facbb6b8"
+        "sha256": "ce2aa654dff49a358c95aaea3fc865a112554f9b76e556a88bd2ea3f8e89ad63"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -107,7 +107,7 @@
         "title": "বিলের আগে পণ্য মিলিয়ে নিন",
         "pillar": "operations",
         "source_post_ids": "day3_slot2_aidly_pos_spotlight",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "বিলের আগে পণ্য মিলিয়ে নিন। সঠিক পণ্য, পরিমাণ যাচাই, রসিদ মিলিয়ে দিন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -127,7 +127,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-005.png",
-        "sha256": "f63efd569182a5262c5515172d2ea5574d8dc5cff612b0cfd36dc1d9efdcda49"
+        "sha256": "cb48ef2e0cf89566d12e28626c72caa9f9b46688531a3795e71b6b49fa24887c"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -135,7 +135,7 @@
         "title": "অ্যাড আর পৃষ্ঠার কথা কি এক?",
         "pillar": "growth",
         "source_post_ids": "day3_slot1_agency_ppc_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "অ্যাড আর পৃষ্ঠার কথা কি এক?। বিজ্ঞাপনের প্রতিশ্রুতি, পৃষ্ঠার তথ্য, সহজ যোগাযোগ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -155,7 +155,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-006.png",
-        "sha256": "1ccbf1868fdfb40571fad1bd71180352a246d19585542a2d9a9f6d287b7f1b93"
+        "sha256": "11e47a4264f272813d68b71ca07deab4190df1ce481b0e583ce460218035e1d3"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -163,7 +163,7 @@
         "title": "মেয়াদের তালিকা নিয়মিত দেখুন",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "মেয়াদের তালিকা নিয়মিত দেখুন। মেয়াদ দেখুন, আলাদা তালিকা, দায়িত্ব ঠিক করুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -183,7 +183,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-007.png",
-        "sha256": "3fe56b685a72728f2e72ae9182f257f260e9bbef336242d2f365e22ad84965e4"
+        "sha256": "ea34e748767864861d05a1ab9e89dc08d56b8a639fb291b06a1e4255055561d9"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -191,7 +191,7 @@
         "title": "ছবিতে সব কথা লিখবেন না",
         "pillar": "brand",
         "source_post_ids": "sched_20261202_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ছবিতে সব কথা লিখবেন না। পড়ার মতো শিরোনাম, পরিমিত লেখা, চেনা রঙ ও বিন্যাস",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -211,7 +211,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-008.png",
-        "sha256": "f9d3260cf142e9cc3dde12c19bc1e2cce872129042c53056fe4eaab3d5646171"
+        "sha256": "829cdef60a54ed33b4ea79efcffd3aa97a13bb0248449107ae387cd1bc0fcccf"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -219,7 +219,7 @@
         "title": "শিফট শুরুর ক্যাশ লিখুন",
         "pillar": "operations",
         "source_post_ids": "day3_slot2_aidly_pms_cash_drawer_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "শিফট শুরুর ক্যাশ লিখুন। শুরুর ক্যাশ, পেমেন্টের ধরন, শেষের মিল",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -239,7 +239,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-009.png",
-        "sha256": "13ad5b61927ab8a0682c4b2bab355ec66e13361e3f74e2fe80a7053e6696a10c"
+        "sha256": "2d3b586d8f227b730771e10031bf8a629b284a76a24b46a5a7e8915dd3e70f81"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -247,7 +247,7 @@
         "title": "গ্রাহক কী লিখে খুঁজছেন?",
         "pillar": "growth",
         "source_post_ids": "day1_slot1_agency_seo_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "গ্রাহক কী লিখে খুঁজছেন?। সার্চের প্রশ্ন, প্রাসঙ্গিক উত্তর, নিজস্ব ব্যাখ্যা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -267,7 +267,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-010.png",
-        "sha256": "b31f2e2ecd0ef9037ab6d4f7ab121c39d9ccdad4f5e0cf708f5a2cbfea5cbc8b"
+        "sha256": "06190768ab07c1886e9acdbced976bb82e7c84b5b3411202160565dea3bd1397"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -275,7 +275,7 @@
         "title": "ফেরতের আলোচনায় তথ্য সঙ্গে রাখুন",
         "pillar": "inventory",
         "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ফেরতের আলোচনায় তথ্য সঙ্গে রাখুন। সরবরাহকারীর তথ্য, স্টকের তালিকা, যোগাযোগের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -295,7 +295,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-011.png",
-        "sha256": "b6b6fc084bf84918994842db529e5dd15294355a0481b575e35327b944734ed3"
+        "sha256": "4e7eedbf24bdc6df0539198a8cafc234b1b99a952c9bfb1d67ecb7dd14c5ad03"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -303,7 +303,7 @@
         "title": "দাম বলার আগে প্রশ্নটি বুঝুন",
         "pillar": "brand",
         "source_post_ids": "day4_slot1_agency_social_commerce",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "দাম বলার আগে প্রশ্নটি বুঝুন। প্রশ্নটি বুঝুন, তথ্য দিন, পরের ধাপ জানান",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -323,7 +323,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-012.png",
-        "sha256": "978911ad010552d9d12d55973a84854ca44c41a643a8225a536580d760ef232d"
+        "sha256": "ba00933bd5061dd3ecf9eb8cf0684e80f4612e135c725d651b257caf8d090a91"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -331,7 +331,7 @@
         "title": "বাকির হিসাব খুঁজে পাওয়া যায়?",
         "pillar": "operations",
         "source_post_ids": "day6_slot2_aidly_deepdive_video",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "বাকির হিসাব খুঁজে পাওয়া যায়?। পরিষ্কার লেজার, সম্মানজনক স্মরণ, সমন্বয়ের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -351,7 +351,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-013.png",
-        "sha256": "034ddfcae5af5e95c7efb2c504b25c233db5d1f9d0207179beccd6f74ff59876"
+        "sha256": "0b77964f6c9da01b60cbc55690234bb633e7fcaddb66c550b3426d69f2aadc36"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -359,7 +359,7 @@
         "title": "ক্রিয়েটিভ বদলানোর কারণ লিখুন",
         "pillar": "growth",
         "source_post_ids": "day2_slot1_agency_boosting_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ক্রিয়েটিভ বদলানোর কারণ লিখুন। একটি অনুমান, সীমিত পরিবর্তন, ফল নথিভুক্ত",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -379,7 +379,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-014.png",
-        "sha256": "7d5d9276c9ed5915be71ebd24ce5cb1f1f8d99260228c769f59a246a3f277813"
+        "sha256": "21e3d683dd34ed98624a99741f763e478f2560ac3d49bef91d149b7d34fc1775"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -387,7 +387,7 @@
         "title": "নতুন স্টক নেওয়ার ছোট বিরতি",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "নতুন স্টক নেওয়ার ছোট বিরতি। চালান মিলান, পরিমাণ গুনুন, রেকর্ড যাচাই",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -407,7 +407,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-015.png",
-        "sha256": "3ce097bc5e08fe1c6a84f98f9564a025126d32e1402cf9eb53cc76cc5c5a055e"
+        "sha256": "6b4e30591625f280b17388eedf2bfc4f2070683fcb4fe355115033112839324e"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -415,7 +415,7 @@
         "title": "একটি কাজ বুঝিয়ে পোস্ট করুন",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "একটি কাজ বুঝিয়ে পোস্ট করুন। বাস্তব প্রশ্ন, সহজ ব্যাখ্যা, ছোট উদাহরণ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -435,7 +435,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-016.png",
-        "sha256": "06c898684076f7f15dcb5b2a6f33e1f157bcbf348aa1b0342bcdb5f447880be1"
+        "sha256": "3402076ec3bb703f4ef9ed031495b933f44b438c9c72ea9a3926bb6eef663a28"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -443,7 +443,7 @@
         "title": "দূর থেকে দেখার আগে ঠিক করুন",
         "pillar": "operations",
         "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "দূর থেকে দেখার আগে ঠিক করুন। নিজস্ব লগইন, প্রয়োজনীয় অ্যাক্সেস, বাস্তব পরিবেশে পরীক্ষা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -463,7 +463,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-017.png",
-        "sha256": "74f2bd5ad9703c6b37fbba9a90b75e196219992531fa827cc9ca9fe04bd74d20"
+        "sha256": "c32afd03438c3cd30a3252c08c96cbe07ce481e32e0a58adbfae505db4512fdf"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -471,7 +471,7 @@
         "title": "অনলাইনে ঠিকানাটি মেলে তো?",
         "pillar": "growth",
         "source_post_ids": "sched_20261126_agency_local_seo",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "অনলাইনে ঠিকানাটি মেলে তো?। সঠিক পরিচয়, চলতি তথ্য, কাজের যোগাযোগ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -491,7 +491,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-018.png",
-        "sha256": "32621b68b9ed4e1358ac09553338b6aef21157867fc640408ff6f7e1a06f9888"
+        "sha256": "132fbe356e73b80b40248da8700e7961fb678199903e9c750cf3bc93d20201a4"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -499,7 +499,7 @@
         "title": "সব স্টক একদিনে নয়",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "সব স্টক একদিনে নয়। ছোট অংশ বাছুন, একইভাবে গুনুন, কারণ লিখে রাখুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -519,7 +519,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-019.png",
-        "sha256": "88ec9d909b60d20bf1969764fd34724505281a36a7ba03387becdcbac41ea079"
+        "sha256": "72fa0f38c90490dbc67973b7021ad9cb92b96b3d9579710e945aae59b30484db"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -527,7 +527,7 @@
         "title": "প্রশ্নের উত্তর প্রথমেই দিন",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "প্রশ্নের উত্তর প্রথমেই দিন। সাধারণ প্রশ্ন, সরাসরি উত্তর, হালনাগাদ তথ্য",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -547,7 +547,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-020.png",
-        "sha256": "78107bf32f8a439be6325da891fdfa617c4b562e7e507fd66c79e2114cf8c7be"
+        "sha256": "06e29b639dd17d046aa0ba8adbe98afda9e44823b6b5de3544e815a4e26f79f9"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -555,7 +555,7 @@
         "title": "কার কাজ কোথায় শেষ হয়?",
         "pillar": "operations",
         "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "কার কাজ কোথায় শেষ হয়?। কাজের দায়িত্ব, যতটুকু দরকার, পরিবর্তনের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -575,7 +575,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-021.png",
-        "sha256": "6bcadc4b9de23550ec3a78d7de4d9246f393d893b0f4964d36dcdaa780b7ce64"
+        "sha256": "f540ffd0cbf00943300b87dd90175010dd3e63bb9c4bb83a64a1bcf8d9cb35fc"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -583,7 +583,7 @@
         "title": "রিপোর্টের সংখ্যাটি কী বোঝায়?",
         "pillar": "growth",
         "source_post_ids": "day5_slot1_agency_data_retargeting",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "রিপোর্টের সংখ্যাটি কী বোঝায়?। তথ্যের উৎস, সংজ্ঞা মিলান, সীমা বুঝে সিদ্ধান্ত",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -603,7 +603,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-022.png",
-        "sha256": "c3283ca1c903f50e94772dc6f44dd52734c1c4a840f535568cca9b5827bcc5b2"
+        "sha256": "3c72574fe2e9da8d4e01de61e8b4913cb701bbaf4e5fc97aee27ce2a91e1888a"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -611,7 +611,7 @@
         "title": "ডেমোতে নিজের কাজ নিয়ে যান",
         "pillar": "operations",
         "source_post_ids": "day2_slot2_aidly_walkthrough_video",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ডেমোতে নিজের কাজ নিয়ে যান। নিজের পরিস্থিতি, হাতে করে পরীক্ষা, প্রশ্নের উত্তর",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -631,7 +631,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-023.png",
-        "sha256": "d2659a0e4ab6dfe23947812325ac3caec6e4c68b685473e863dcb0734a7a05c9"
+        "sha256": "87a6c247598d3250f295776d6a581b0972bd08c316f05359e7f133cf01945cc8"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -639,7 +639,7 @@
         "title": "আপনার পেজের ভাষা চেনা যায়?",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "আপনার পেজের ভাষা চেনা যায়?। চেনা ভাষা, একই পরিচয়, প্রাসঙ্গিক নতুন বিষয়",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -659,7 +659,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-024.png",
-        "sha256": "bac78f9feaf6b0947ce6cbc1a3dd0b6c06aca53127abec03315c7ccc6bdebf61"
+        "sha256": "f8ecc138009091016e124452662c2e949a9850d8385b2bbfc8e4c3221deed2a4"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -667,7 +667,7 @@
         "title": "সপ্তাহ শেষে একটি প্রশ্ন রাখুন",
         "pillar": "inventory",
         "source_post_ids": "day5_slot2_aidly_roi_savings",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "সপ্তাহ শেষে একটি প্রশ্ন রাখুন। রেকর্ড দেখুন, কারণ খুঁজুন, পরের কাজ লিখুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -687,7 +687,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-025.png",
-        "sha256": "0ed517a82c776f091824d8d7a1e251a553eb550523dc14acfdcc58e5759845ca"
+        "sha256": "679035a16e6a676bc4fc6ba574670915edbf0316c60bb46856426efcd6ddd53d"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -695,7 +695,7 @@
         "title": "আগ্রহী মানুষটির পরের প্রশ্ন কী?",
         "pillar": "growth",
         "source_post_ids": "day5_slot1_agency_data_retargeting",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "আগ্রহী মানুষটির পরের প্রশ্ন কী?। আগ্রহের প্রেক্ষাপট, অনুমোদিত ব্যবহার, প্রাসঙ্গিক পরের বার্তা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -715,7 +715,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-026.png",
-        "sha256": "e54739dc83fe4db224624350811a8ed273072abc16694922f702407e1e0ebfd4"
+        "sha256": "9e77680e0ae9c3f4f6aa367483cf6e00866033ab3732fe3c773899366a9b0b99"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -723,7 +723,7 @@
         "title": "কোন লিডটি কাজে লাগছে?",
         "pillar": "growth",
         "source_post_ids": "day1_slot1_agency_roi_funnel",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "কোন লিডটি কাজে লাগছে?। ব্যবসার লক্ষ্য, সঠিক পরিমাপ, পরবর্তী পদক্ষেপ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -743,7 +743,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-027.png",
-        "sha256": "4ffe069d2b920826ec55df4191dd2adb162b0367a1098fedae127f2e403a9ed1"
+        "sha256": "792992a02c5d7eff6d7d50c7a0af50d6516aa010d030ccaf8e4fed3bf2c79a77"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -751,7 +751,7 @@
         "title": "স্টক এন্ট্রিতে কী বাদ যাচ্ছে?",
         "pillar": "inventory",
         "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "স্টক এন্ট্রিতে কী বাদ যাচ্ছে?। পণ্যের পরিচয়, ব্যাচের হিসাব, মেয়াদের তারিখ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -771,7 +771,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-028.png",
-        "sha256": "9b83ce5233aa29807270818cca183b89e711e675d224d854ab07eedda67669c4"
+        "sha256": "75dfd6e11c8306f05bf79364a939b19ee97374920515bd30f0d1a6e5f2de45b6"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -779,7 +779,7 @@
         "title": "এক পোস্টে একটি বিষয় রাখুন",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "এক পোস্টে একটি বিষয় রাখুন। পাঠকের প্রশ্ন, একটি বিষয়, স্পষ্ট পরের ধাপ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -799,7 +799,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-029.png",
-        "sha256": "b39c67bfa97286556c8793149d83b21996bf5ac87c832cc132c55863827bb537"
+        "sha256": "9e90b54de508d8db0813ca2c290297b8b49a5db40f1fe4f7936b7b74c294fc38"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -807,7 +807,7 @@
         "title": "বারকোড কাজ করছে কি না দেখুন",
         "pillar": "operations",
         "source_post_ids": "day3_slot2_aidly_pos_spotlight",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "বারকোড কাজ করছে কি না দেখুন। সঠিক পণ্য, পরিমাণ যাচাই, রসিদ মিলিয়ে দিন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -827,7 +827,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-030.png",
-        "sha256": "71116b447f44fc42d6b9f3c35c6aed734a783d05dca1a7a7b1dc6bac984c8f70"
+        "sha256": "73f41d5b7c45bc446ed4bea227894282f9a90aac22064cf4932a67da417562cf"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -835,7 +835,7 @@
         "title": "মোবাইলে ফর্মটি পূরণ করে দেখুন",
         "pillar": "growth",
         "source_post_ids": "day3_slot1_agency_ppc_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "মোবাইলে ফর্মটি পূরণ করে দেখুন। বিজ্ঞাপনের প্রতিশ্রুতি, পৃষ্ঠার তথ্য, সহজ যোগাযোগ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -855,7 +855,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-031.png",
-        "sha256": "868ac2bbffa93cec6ae1d54e867aaaecdd1115b811fb62956b7d1e0e47f59b86"
+        "sha256": "457afdbe322f7980aebad892c7b2a58175de11df2c841af8678b0c101fe071c9"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -863,7 +863,7 @@
         "title": "সতর্কতা দেখার পর কাজ কী?",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "সতর্কতা দেখার পর কাজ কী?। মেয়াদ দেখুন, আলাদা তালিকা, দায়িত্ব ঠিক করুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -883,7 +883,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-032.png",
-        "sha256": "eba74fe8688d0157bd3c0d50a88db728b07382132eab3e44abd1e640b319a638"
+        "sha256": "21ff551878bb27b9ffa564213d8ad19ddad7c7dceed5d5e98193848545bf2555"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -891,7 +891,7 @@
         "title": "চেনা বিন্যাসে নতুন বিষয় বলুন",
         "pillar": "brand",
         "source_post_ids": "sched_20261202_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "চেনা বিন্যাসে নতুন বিষয় বলুন। পড়ার মতো শিরোনাম, পরিমিত লেখা, চেনা রঙ ও বিন্যাস",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -911,7 +911,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-033.png",
-        "sha256": "8aec6d0c2a421ed2ac7e6113fdf34c22a6e9a77e85b913d567b248312654f40d"
+        "sha256": "e71953c1d66456bb9a27c7a45d2616356daa8bfed36c7a822b59d13597d74787"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -919,7 +919,7 @@
         "title": "সব পেমেন্টকে ক্যাশ ভাববেন না",
         "pillar": "operations",
         "source_post_ids": "day3_slot2_aidly_pms_cash_drawer_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "সব পেমেন্টকে ক্যাশ ভাববেন না। শুরুর ক্যাশ, পেমেন্টের ধরন, শেষের মিল",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -939,7 +939,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-034.png",
-        "sha256": "50ff368bd69cd4cba4994ee71f4c297f292ecfcd3b9a5b1cc76ae6d5469bd61b"
+        "sha256": "f03a6be908e8731ce68df0044ef14e6e04075701f01633e12ccb597dbc9b80e7"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -947,7 +947,7 @@
         "title": "একটি প্রশ্নের পরিষ্কার উত্তর দিন",
         "pillar": "growth",
         "source_post_ids": "day1_slot1_agency_seo_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "একটি প্রশ্নের পরিষ্কার উত্তর দিন। সার্চের প্রশ্ন, প্রাসঙ্গিক উত্তর, নিজস্ব ব্যাখ্যা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -967,7 +967,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-035.png",
-        "sha256": "cca84419861461ac6ac9d7b5640617ec07fafd5431fb1bfba9a9e89176e8a75d"
+        "sha256": "24e28a3aabb5083dd4c0c6ba6b260817ad19e6627d49fccbef0d44ab61a4b205"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -975,7 +975,7 @@
         "title": "কে যোগাযোগ করেছেন লিখে রাখুন",
         "pillar": "inventory",
         "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "কে যোগাযোগ করেছেন লিখে রাখুন। সরবরাহকারীর তথ্য, স্টকের তালিকা, যোগাযোগের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -995,7 +995,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-036.png",
-        "sha256": "e1cfd4eb7341b8c3cc9a4c3cd5b68a0a61e155d7298c3aae77fc6558801695c2"
+        "sha256": "f8d1a7845687a1b1551d674a5cc6fe886a2bae76a0e3d59b3fd5b7bc8d0e2f2e"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1003,7 +1003,7 @@
         "title": "ইনবক্সের উত্তর গুছিয়ে রাখুন",
         "pillar": "brand",
         "source_post_ids": "day4_slot1_agency_social_commerce",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ইনবক্সের উত্তর গুছিয়ে রাখুন। প্রশ্নটি বুঝুন, তথ্য দিন, পরের ধাপ জানান",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1023,7 +1023,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-037.png",
-        "sha256": "cbf947f8354a2033b7d47adf19c46cf4d207b5b8fc9b5375217483d7648723f2"
+        "sha256": "441b7d09f482ecb0798d9d6fb7163837ebbb802c18fceac2dab0310e910947d3"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1031,7 +1031,7 @@
         "title": "স্মরণবার্তা পাঠানোর আগে মিলান",
         "pillar": "operations",
         "source_post_ids": "day6_slot2_aidly_deepdive_video",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "স্মরণবার্তা পাঠানোর আগে মিলান। পরিষ্কার লেজার, সম্মানজনক স্মরণ, সমন্বয়ের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1051,7 +1051,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-038.png",
-        "sha256": "6de24d6fe991a67c4f49135f17c0807a68eda3bbb8491e6745eeaee11998d766"
+        "sha256": "e74a5cc448462be0140d30bfe284aa0eb6af1ba12044928ddfb0e48d78aef0f6"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1059,7 +1059,7 @@
         "title": "একসঙ্গে সব বদলাবেন কেন?",
         "pillar": "growth",
         "source_post_ids": "day2_slot1_agency_boosting_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "একসঙ্গে সব বদলাবেন কেন?। একটি অনুমান, সীমিত পরিবর্তন, ফল নথিভুক্ত",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1079,7 +1079,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-039.png",
-        "sha256": "f5a7777c394a92b547811cd261b07c0c4df415c491fec496a7ada19f3365e291"
+        "sha256": "766e5fb4bee61474b3cbf46d476eabdab880c4220570fc90e7fc72b6e0026084"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1087,7 +1087,7 @@
         "title": "এন্ট্রির পর আবার দেখে নিন",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "এন্ট্রির পর আবার দেখে নিন। চালান মিলান, পরিমাণ গুনুন, রেকর্ড যাচাই",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1107,7 +1107,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-040.png",
-        "sha256": "be42f767df2f50e59742c977d9a13f23f6a387b9c05da4eac3ac4f51cce01a0b"
+        "sha256": "4aa91a4a91cc3e81fe51d0f9f70c8581432fa7df226400192eb7ef937a1936e1"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1115,7 +1115,7 @@
         "title": "উদাহরণ হলে উদাহরণই বলুন",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "উদাহরণ হলে উদাহরণই বলুন। বাস্তব প্রশ্ন, সহজ ব্যাখ্যা, ছোট উদাহরণ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1135,7 +1135,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-041.png",
-        "sha256": "0401d585041e4f0a05be3b4d7f34386c569283b3392451e611f4f78230b37ffe"
+        "sha256": "16a8f595a45b13167a84edbb605a13957ec0e2042f8d6043031f6be98b47e8a0"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1143,7 +1143,7 @@
         "title": "একটি লগইন সবার জন্য নয়",
         "pillar": "operations",
         "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "একটি লগইন সবার জন্য নয়। নিজস্ব লগইন, প্রয়োজনীয় অ্যাক্সেস, বাস্তব পরিবেশে পরীক্ষা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1163,7 +1163,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-042.png",
-        "sha256": "7719b390a6d92a5cf2b250569a13935f75c1225cc0c166ff68f2e511f820c215"
+        "sha256": "78b6a424d4cc055cc4b22150a643b6545b1bb0f585c1464b5829e9a89d12a9e5"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1171,7 +1171,7 @@
         "title": "ব্যবসার সময় বদলালে জানান",
         "pillar": "growth",
         "source_post_ids": "sched_20261126_agency_local_seo",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ব্যবসার সময় বদলালে জানান। সঠিক পরিচয়, চলতি তথ্য, কাজের যোগাযোগ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1191,7 +1191,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-043.png",
-        "sha256": "a45d7f90177f18811e12dba209e5b193048d21a7d35789cce2614ef092b75bf0"
+        "sha256": "81609236de1ffe4a238d9344713a3f0f6b87f582868e26edb4a0bcc332852e44"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1199,7 +1199,7 @@
         "title": "গণনার নিয়ম সবার কাছে স্পষ্ট?",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "গণনার নিয়ম সবার কাছে স্পষ্ট?। ছোট অংশ বাছুন, একইভাবে গুনুন, কারণ লিখে রাখুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1219,7 +1219,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-044.png",
-        "sha256": "4d84e7d21e9a44da1c7d6b90612e20b224a6c1b51faa88f77b2aedde6f03aaef"
+        "sha256": "cbb3bccb0167d97bf590f645335c135487782eaee4445cb05e0cb44e02f1df25"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1227,7 +1227,7 @@
         "title": "দামের প্রশ্নে অস্পষ্টতা কমান",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "দামের প্রশ্নে অস্পষ্টতা কমান। সাধারণ প্রশ্ন, সরাসরি উত্তর, হালনাগাদ তথ্য",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1247,7 +1247,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-045.png",
-        "sha256": "59c70fb5d3f50bd30d60d0eabf1f0b47071c8fb80c90a9fbe769595a574c94b2"
+        "sha256": "ca8de50d2549519cacdd3e498c0ac16512c4b59c7b6c349d0f66443f184cdad5"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1255,7 +1255,7 @@
         "title": "ডেমোতে আলাদা ভূমিকা দেখুন",
         "pillar": "operations",
         "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ডেমোতে আলাদা ভূমিকা দেখুন। কাজের দায়িত্ব, যতটুকু দরকার, পরিবর্তনের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1275,7 +1275,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-046.png",
-        "sha256": "88a3aa1894846b07c952f0d823f9930e307df3c13ef2c66f5e34df28f4ac6f77"
+        "sha256": "75ae2dcfa938c594184396d8842fd5de2cc403748a927d4b8acd4b8c9ce97e98"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1283,7 +1283,7 @@
         "title": "বিজ্ঞাপন আর সেলসের তথ্য মিলান",
         "pillar": "growth",
         "source_post_ids": "day5_slot1_agency_data_retargeting",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "বিজ্ঞাপন আর সেলসের তথ্য মিলান। তথ্যের উৎস, সংজ্ঞা মিলান, সীমা বুঝে সিদ্ধান্ত",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1303,7 +1303,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-047.png",
-        "sha256": "b7d0176369258ee7922d89076407c14e6dbf55c025c60b7149c59f72f2800168"
+        "sha256": "bb250fb3864a2e7915e3bdc2ab7782ee0bb596d5337a058876b912cac3cec8da"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1311,7 +1311,7 @@
         "title": "ডেমো শেষে কী বুঝলেন লিখুন",
         "pillar": "operations",
         "source_post_ids": "day2_slot2_aidly_walkthrough_video",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ডেমো শেষে কী বুঝলেন লিখুন। নিজের পরিস্থিতি, হাতে করে পরীক্ষা, প্রশ্নের উত্তর",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1331,7 +1331,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-048.png",
-        "sha256": "3c34887d0225bcd636ee1d9c7bc96d5f8a91cbc9dc4e796361151d9019173218"
+        "sha256": "b08923978e1f970192a8628cdf22d1d6fd20d8e7e3f15ca63bd874778516d88b"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1339,7 +1339,7 @@
         "title": "একটি বিষয়ের আলাদা দিক দেখান",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "একটি বিষয়ের আলাদা দিক দেখান। চেনা ভাষা, একই পরিচয়, প্রাসঙ্গিক নতুন বিষয়",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1359,7 +1359,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-049.png",
-        "sha256": "a1e27974ee74a07d5eefd3d499f19245611c273e10252d164d2b2133160e13de"
+        "sha256": "11dd23557e671c2a133a57e3df2ba9ca706d85b13a8a055bdeb58331a379a28d"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1367,7 +1367,7 @@
         "title": "বিক্রির সংখ্যার পাশে খরচ দেখুন",
         "pillar": "inventory",
         "source_post_ids": "day5_slot2_aidly_roi_savings",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "বিক্রির সংখ্যার পাশে খরচ দেখুন। রেকর্ড দেখুন, কারণ খুঁজুন, পরের কাজ লিখুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1387,7 +1387,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-050.png",
-        "sha256": "af98d781af45b4b05564347bf8873b4f5ac9c14b34155d8c2b3977bc5d1ff29d"
+        "sha256": "14f5f788c26d90e486865dfda5ec9c10fe5007edab051d81acc43a3ca4a6c8c8"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1395,7 +1395,7 @@
         "title": "তথ্য ব্যবহারের উদ্দেশ্য পরিষ্কার করুন",
         "pillar": "growth",
         "source_post_ids": "day5_slot1_agency_data_retargeting",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "তথ্য ব্যবহারের উদ্দেশ্য পরিষ্কার করুন। আগ্রহের প্রেক্ষাপট, অনুমোদিত ব্যবহার, প্রাসঙ্গিক পরের বার্তা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1415,7 +1415,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-051.png",
-        "sha256": "2389264c9c375317059bcbd261cc5f51d0fa913e8d2160b36ae20331605b2e22"
+        "sha256": "504b0b8fbce8cf96069b1bf849c977188d6c40f68ac1834c4b1dd1af8c28c7b1"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1423,7 +1423,7 @@
         "title": "একটি ফানেলে একটি পরের ধাপ",
         "pillar": "growth",
         "source_post_ids": "day1_slot1_agency_roi_funnel",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "একটি ফানেলে একটি পরের ধাপ। ব্যবসার লক্ষ্য, সঠিক পরিমাপ, পরবর্তী পদক্ষেপ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1443,7 +1443,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-052.png",
-        "sha256": "02a53f4b59aa0078115f607871d5628cdcb1f9fcfc6056b2535199167524f4ef"
+        "sha256": "a76ba040251abd603ce96b122e4e19149764e9b5b60621d8ac66290f88f9f028"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1451,7 +1451,7 @@
         "title": "শেলফের সঙ্গে রেকর্ড মেলান",
         "pillar": "inventory",
         "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "শেলফের সঙ্গে রেকর্ড মেলান। পণ্যের পরিচয়, ব্যাচের হিসাব, মেয়াদের তারিখ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1471,7 +1471,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-053.png",
-        "sha256": "7235a650a9344009ec84875748b58b35fa687d59b63eecaff37bc4a7be30361e"
+        "sha256": "c9979c920a429360e4d4a2b3b1d99af7ef6ccc76971c504ffefcd58b18810419"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1479,7 +1479,7 @@
         "title": "কনটেন্ট ক্যালেন্ডারে প্রশ্ন রাখুন",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "কনটেন্ট ক্যালেন্ডারে প্রশ্ন রাখুন। পাঠকের প্রশ্ন, একটি বিষয়, স্পষ্ট পরের ধাপ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1499,7 +1499,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-054.png",
-        "sha256": "233babfbde0beeb8b0c55ae989926acfdd32777d03e6e164dfaa7a7c5262c1cc"
+        "sha256": "66ec94e6418dab658372c5892ad62bd563738f64c982a36e3ca16d740e04f70a"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1507,7 +1507,7 @@
         "title": "বিল সংশোধনের কারণ লিখুন",
         "pillar": "operations",
         "source_post_ids": "day3_slot2_aidly_pos_spotlight",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "বিল সংশোধনের কারণ লিখুন। সঠিক পণ্য, পরিমাণ যাচাই, রসিদ মিলিয়ে দিন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1527,7 +1527,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-055.png",
-        "sha256": "0de2fa4a39276e1ec94624a6c9ff5c9cc39552d02d029fc5ede26489c79ecc2f"
+        "sha256": "2b1046e5ce4af4e3f8b993fe1b79f6d0214ccb315136dd1604e898f4f97b4d9e"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1535,7 +1535,7 @@
         "title": "বোতামের পর কী হয় জানিয়ে দিন",
         "pillar": "growth",
         "source_post_ids": "day3_slot1_agency_ppc_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "বোতামের পর কী হয় জানিয়ে দিন। বিজ্ঞাপনের প্রতিশ্রুতি, পৃষ্ঠার তথ্য, সহজ যোগাযোগ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1555,7 +1555,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-056.png",
-        "sha256": "7a6fab8967ccc67022ca9f2b915aa72df86b07d48fc6b341f9814c6b5f4e8840"
+        "sha256": "1c0814a2bf5275f687e256ae15a7c02748d972f762b9465d87fd69dae8679ff9"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1563,7 +1563,7 @@
         "title": "ফেরতের নিয়ম আগে জেনে রাখুন",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ফেরতের নিয়ম আগে জেনে রাখুন। মেয়াদ দেখুন, আলাদা তালিকা, দায়িত্ব ঠিক করুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1583,7 +1583,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-057.png",
-        "sha256": "c0e11608c1b6309f1b298e4d23454135d0bc4dcc2cf371b977dab9233de059e2"
+        "sha256": "ebed8a3929c6cad3c8e6d99157ea0c16d9370c3be44ef2dd6a972629d3e8f002"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1591,7 +1591,7 @@
         "title": "শিরোনাম আর ক্যাপশন একসঙ্গে দেখুন",
         "pillar": "brand",
         "source_post_ids": "sched_20261202_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "শিরোনাম আর ক্যাপশন একসঙ্গে দেখুন। পড়ার মতো শিরোনাম, পরিমিত লেখা, চেনা রঙ ও বিন্যাস",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1611,7 +1611,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-058.png",
-        "sha256": "85ad86fc138c9e0039dd154cd30631df8644ce7cf842091c9fbc4c7d0eed70ed"
+        "sha256": "cf341a9583d497d69c88b157e779346f3f876afa0a218cc28f897c9b0152d53c"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1619,7 +1619,7 @@
         "title": "খরচের ছোট রেকর্ডও রাখুন",
         "pillar": "operations",
         "source_post_ids": "day3_slot2_aidly_pms_cash_drawer_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "খরচের ছোট রেকর্ডও রাখুন। শুরুর ক্যাশ, পেমেন্টের ধরন, শেষের মিল",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1639,7 +1639,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-059.png",
-        "sha256": "3e2b553d747f0222fa235c5fd684963eceb9a4aefbf92a196b6277c0c919a8ed"
+        "sha256": "66be8bfc406364829a9b8d334908c133f928d4bdff354a642add74fb48cf0f1f"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1647,7 +1647,7 @@
         "title": "পুরনো সেবার পৃষ্ঠা পড়ুন",
         "pillar": "growth",
         "source_post_ids": "day1_slot1_agency_seo_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "পুরনো সেবার পৃষ্ঠা পড়ুন। সার্চের প্রশ্ন, প্রাসঙ্গিক উত্তর, নিজস্ব ব্যাখ্যা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1667,7 +1667,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-060.png",
-        "sha256": "12f108661eee7eb7d89374ed6f2680caa968b1e4f422bc959afe42a188688e39"
+        "sha256": "d05489ddca36705c954988399339c0702886ed2840ccf8ba057a23cb31560a22"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1675,7 +1675,7 @@
         "title": "ফেরতের স্টক আলাদা করে মিলান",
         "pillar": "inventory",
         "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ফেরতের স্টক আলাদা করে মিলান। সরবরাহকারীর তথ্য, স্টকের তালিকা, যোগাযোগের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1695,7 +1695,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-061.png",
-        "sha256": "dcf549e606a96aa7a6b57098075c629ec11d589a1e5c5f621333264b734939a8"
+        "sha256": "497b047c320aad7a4cbe33fb966ef8da767df2ff5e963c8164db53a40e1a1453"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1703,7 +1703,7 @@
         "title": "যোগাযোগের পরের ধাপ বলুন",
         "pillar": "brand",
         "source_post_ids": "day4_slot1_agency_social_commerce",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "যোগাযোগের পরের ধাপ বলুন। প্রশ্নটি বুঝুন, তথ্য দিন, পরের ধাপ জানান",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1723,7 +1723,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-062.png",
-        "sha256": "3a29b594680989544412649f13c2ad53a06ffd0418d23e939b3ab437771b00ac"
+        "sha256": "e5198e43dbcfe41a55a0f93b4744a7ed704b3b6d5d08103a7cb3c17c21a603c8"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1731,7 +1731,7 @@
         "title": "আংশিক পরিশোধ আলাদা করে রাখুন",
         "pillar": "operations",
         "source_post_ids": "day6_slot2_aidly_deepdive_video",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "আংশিক পরিশোধ আলাদা করে রাখুন। পরিষ্কার লেজার, সম্মানজনক স্মরণ, সমন্বয়ের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1751,7 +1751,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-063.png",
-        "sha256": "ea81f4973e0bed266c0a75946b2a8dd6ebf99dc17ec337179bc0c82bf0a27141"
+        "sha256": "299e4653c99e7168aa8e64cffdba7ba5fd64027961f4c98c9dfdad22c100f23b"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1759,7 +1759,7 @@
         "title": "ফল বোঝার সময় আগে ঠিক করুন",
         "pillar": "growth",
         "source_post_ids": "day2_slot1_agency_boosting_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ফল বোঝার সময় আগে ঠিক করুন। একটি অনুমান, সীমিত পরিবর্তন, ফল নথিভুক্ত",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1779,7 +1779,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-064.png",
-        "sha256": "bf0f7a11694ece3fe98b91a9a79729edde24749afb99e2cdc3ae98c34952b912"
+        "sha256": "da65935475fbe23f52d4f8517edc19312f85f88cc7ab0ee52194cd2faf5260b4"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1787,7 +1787,7 @@
         "title": "দাম ও পরিমাণের একক পরিষ্কার রাখুন",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "দাম ও পরিমাণের একক পরিষ্কার রাখুন। চালান মিলান, পরিমাণ গুনুন, রেকর্ড যাচাই",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1807,7 +1807,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-065.png",
-        "sha256": "d0a6b229e3126792356d12db8efd2f8d2420c39e89a0d5e7af41b3909565ef04"
+        "sha256": "f19470f1c32e3f2542a9c1a224a26899599da305e052dc322c80a0610243af8b"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1815,7 +1815,7 @@
         "title": "একটি তালিকা কাজে লাগার মতো করুন",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "একটি তালিকা কাজে লাগার মতো করুন। বাস্তব প্রশ্ন, সহজ ব্যাখ্যা, ছোট উদাহরণ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1835,7 +1835,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-066.png",
-        "sha256": "1e104579fd95b9a8d4a8f59c1a28c5f9b7bc5d5fe639fadd8474e3e0384afd29"
+        "sha256": "93f2fee15173130c4aa297347bda6f4e1550aa9f2e8cde86ce48ded38e2dfd6c"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1843,7 +1843,7 @@
         "title": "ইন্টারনেটের বাস্তব অবস্থায় দেখুন",
         "pillar": "operations",
         "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ইন্টারনেটের বাস্তব অবস্থায় দেখুন। নিজস্ব লগইন, প্রয়োজনীয় অ্যাক্সেস, বাস্তব পরিবেশে পরীক্ষা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1863,7 +1863,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-067.png",
-        "sha256": "521955e6d1bf636db8af01f3c17c4ff803704f58412060a4274621b65e6fffad"
+        "sha256": "db12931da966d1406ff62e90dfefce5c9b0945206ed8b4231de4a5609a877ba5"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1871,7 +1871,7 @@
         "title": "ছবিতে বর্তমান প্রতিষ্ঠান দেখান",
         "pillar": "growth",
         "source_post_ids": "sched_20261126_agency_local_seo",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ছবিতে বর্তমান প্রতিষ্ঠান দেখান। সঠিক পরিচয়, চলতি তথ্য, কাজের যোগাযোগ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1891,7 +1891,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-068.png",
-        "sha256": "360fbd01eef507e0fea5223fa7a8397f555f79bf48ea218a41c5509deec4c968"
+        "sha256": "23e8451c38b610f9c8c863760bd7d6bb7543cc8bca8eba550dfed3f32edb7725"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1899,7 +1899,7 @@
         "title": "অমিল মানেই সংখ্যা বদল নয়",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "অমিল মানেই সংখ্যা বদল নয়। ছোট অংশ বাছুন, একইভাবে গুনুন, কারণ লিখে রাখুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1919,7 +1919,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-069.png",
-        "sha256": "654f90682a52a123effa66d0b953749e7d04a126960d6daf8a22c79a851e913f"
+        "sha256": "b410fd535dfffb415a37bb40a89d644dee84974d7c03d240b76dd6f4a1273e52"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1927,7 +1927,7 @@
         "title": "ডেমোর আগে প্রশ্নের তালিকা পাঠান",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ডেমোর আগে প্রশ্নের তালিকা পাঠান। সাধারণ প্রশ্ন, সরাসরি উত্তর, হালনাগাদ তথ্য",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1947,7 +1947,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-070.png",
-        "sha256": "d7d84a0f02468c8d196b5c5a1e0ad4e698da55d74f5ddeae5434e56a0b195c22"
+        "sha256": "47243f87cd5071364122e6559061bc7255916640d310f98d718d4ca2461b359d"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1955,7 +1955,7 @@
         "title": "সংশোধনের অনুমতি আলাদা করে ভাবুন",
         "pillar": "operations",
         "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "সংশোধনের অনুমতি আলাদা করে ভাবুন। কাজের দায়িত্ব, যতটুকু দরকার, পরিবর্তনের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -1975,7 +1975,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-071.png",
-        "sha256": "e9a6bb6201946b8ae6ad34b1e9aeeaff31b6b52155bdf21688faa32288d1a403"
+        "sha256": "9a9bd1e7f22a89d5dcef11d5fc3dacda67f96a5ad4476973dad315037bd5a436"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -1983,7 +1983,7 @@
         "title": "পরিমাপের ঘাটতিও লিখে রাখুন",
         "pillar": "growth",
         "source_post_ids": "day5_slot1_agency_data_retargeting",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "পরিমাপের ঘাটতিও লিখে রাখুন। তথ্যের উৎস, সংজ্ঞা মিলান, সীমা বুঝে সিদ্ধান্ত",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2003,7 +2003,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-072.png",
-        "sha256": "938b8dfc9508270a9f77e25b730b3ed5b132156edbde9fc2744761b1a016f9e2"
+        "sha256": "0a15b9100b00cebd8cb8587085b20870d533bb8cc82586ade25c6d0c9e0cff34"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2011,7 +2011,7 @@
         "title": "টিমকে শেখানোর সময় রাখুন",
         "pillar": "operations",
         "source_post_ids": "day2_slot2_aidly_walkthrough_video",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "টিমকে শেখানোর সময় রাখুন। নিজের পরিস্থিতি, হাতে করে পরীক্ষা, প্রশ্নের উত্তর",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2031,7 +2031,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-073.png",
-        "sha256": "e77069c8c2582b02c19499dd0425d7a20ac4d100191525fe5fd801242d39ed9d"
+        "sha256": "bbaf521627f43b91ce62ee64dddd04e70a04d506bf98465bbfa2e925c36610f1"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2039,7 +2039,7 @@
         "title": "টিমের জন্য ভালো উদাহরণ রাখুন",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "টিমের জন্য ভালো উদাহরণ রাখুন। চেনা ভাষা, একই পরিচয়, প্রাসঙ্গিক নতুন বিষয়",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2059,7 +2059,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-074.png",
-        "sha256": "d69690e7b349530905d443e1faea9f7b54f11a9287f2f547c87f99043eaafd37"
+        "sha256": "2cab2950acb9f982a3ce3391d68b591371b64e204b9dfb3d4134dbf20c846945"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2067,7 +2067,7 @@
         "title": "সাশ্রয়ের দাবি নিজের হিসাবে যাচাই",
         "pillar": "inventory",
         "source_post_ids": "day5_slot2_aidly_roi_savings",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "সাশ্রয়ের দাবি নিজের হিসাবে যাচাই। রেকর্ড দেখুন, কারণ খুঁজুন, পরের কাজ লিখুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2087,7 +2087,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-075.png",
-        "sha256": "b11726967a0c5708ee71f0ad454bdb133cb7d8aeda88a9e17ac8a65448ca7876"
+        "sha256": "a3790d06da70e79b880774c495ce067b3a2c7c2adc1bb2e7d81e795ac52f4370"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2095,7 +2095,7 @@
         "title": "পরের বার্তায় নতুন তথ্য দিন",
         "pillar": "growth",
         "source_post_ids": "day5_slot1_agency_data_retargeting",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "পরের বার্তায় নতুন তথ্য দিন। আগ্রহের প্রেক্ষাপট, অনুমোদিত ব্যবহার, প্রাসঙ্গিক পরের বার্তা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2115,7 +2115,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-076.png",
-        "sha256": "c08e43266b2022e67cb154f5bfc1683310204a93bf7142975b4d6103cd188143"
+        "sha256": "7f1881597b5630c6eec8991e2518f2e5f257a05083db65e7b121f5824337321b"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2123,7 +2123,7 @@
         "title": "রিপোর্ট দেখে পরের কাজ ঠিক করুন",
         "pillar": "growth",
         "source_post_ids": "day1_slot1_agency_roi_funnel",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "রিপোর্ট দেখে পরের কাজ ঠিক করুন। ব্যবসার লক্ষ্য, সঠিক পরিমাপ, পরবর্তী পদক্ষেপ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2143,7 +2143,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-077.png",
-        "sha256": "c38ed62d15bdc5de3ffbd3d979e8a07a2bb3ec8038c1db66c9721108fa7e14e7"
+        "sha256": "f0c73aa1585c797298e5d63bd5b143f7a0065fa98affab1f7bb2347d01c355b5"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2151,7 +2151,7 @@
         "title": "ব্যাচের তথ্য হস্তান্তর করুন",
         "pillar": "inventory",
         "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ব্যাচের তথ্য হস্তান্তর করুন। পণ্যের পরিচয়, ব্যাচের হিসাব, মেয়াদের তারিখ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2171,7 +2171,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-078.png",
-        "sha256": "12f83629dc2ff0a3621bf3e6ff2d51ce3accdb15adae5c48f0644df5a27af916"
+        "sha256": "a004c4f1ac05687588f8a00139a5a41395f7515fdebf238040ab5c5131b538ec"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2179,7 +2179,7 @@
         "title": "পুরনো প্রশ্নের উত্তর নতুন করে দেখুন",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "পুরনো প্রশ্নের উত্তর নতুন করে দেখুন। পাঠকের প্রশ্ন, একটি বিষয়, স্পষ্ট পরের ধাপ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2199,7 +2199,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-079.png",
-        "sha256": "fc6926d79df1324240fbc130f6f8d38b232c314887ed8cfb1b901d1c25acba66"
+        "sha256": "01df630edb907c9a362da530246ee67a0609bc469fd40841cac0fb46d2c890b8"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2207,7 +2207,7 @@
         "title": "ব্যস্ত সময়ের কাজ আলাদা করে দেখুন",
         "pillar": "operations",
         "source_post_ids": "day3_slot2_aidly_pos_spotlight",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ব্যস্ত সময়ের কাজ আলাদা করে দেখুন। সঠিক পণ্য, পরিমাণ যাচাই, রসিদ মিলিয়ে দিন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2227,7 +2227,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-080.png",
-        "sha256": "73735d9d77be7d1a83a6bf1220d601e304f6be4f3028bc599a10f9974bb1f11f"
+        "sha256": "9b4158efdd8ae57824f192246bb8bc10efca8d093e5b307264f27ebafcdd42f7"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2235,7 +2235,7 @@
         "title": "একটি পৃষ্ঠা যাচাইয়ের ছোট তালিকা",
         "pillar": "growth",
         "source_post_ids": "day3_slot1_agency_ppc_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "একটি পৃষ্ঠা যাচাইয়ের ছোট তালিকা। বিজ্ঞাপনের প্রতিশ্রুতি, পৃষ্ঠার তথ্য, সহজ যোগাযোগ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2255,7 +2255,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-081.png",
-        "sha256": "bf1a089d96ad77ef4c96ccb114e1f7b484bf8f3629f19822db17f59932f2b32a"
+        "sha256": "800d59adcb2ae638aeea651975260867119998fd33c164f027def27c5eb1c096"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2263,7 +2263,7 @@
         "title": "মেয়াদের তালিকার অগ্রগতি দেখুন",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "মেয়াদের তালিকার অগ্রগতি দেখুন। মেয়াদ দেখুন, আলাদা তালিকা, দায়িত্ব ঠিক করুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2283,7 +2283,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-082.png",
-        "sha256": "07489d18bc02b0f9b06a6aafd2b5312857d911064a8c939146748836eea45a71"
+        "sha256": "ce73c4ad37d0c24cb2fa849d5fb8437add0389412f52a45e788530318aaa348e"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2291,7 +2291,7 @@
         "title": "ডিজাইনের ফাইলও গুছিয়ে রাখুন",
         "pillar": "brand",
         "source_post_ids": "sched_20261202_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ডিজাইনের ফাইলও গুছিয়ে রাখুন। পড়ার মতো শিরোনাম, পরিমিত লেখা, চেনা রঙ ও বিন্যাস",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2311,7 +2311,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-083.png",
-        "sha256": "6f69b33db5ad33d0c3d628ab7c0566fc487b7debab186dd3996be24f231f5421"
+        "sha256": "feb6463a0f807b0b6d567b21930ee3235fcd1b3925b994af2d6fa8f4187ef8ed"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2319,7 +2319,7 @@
         "title": "অমিল পেলে আগে তথ্য মিলান",
         "pillar": "operations",
         "source_post_ids": "day3_slot2_aidly_pms_cash_drawer_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "অমিল পেলে আগে তথ্য মিলান। শুরুর ক্যাশ, পেমেন্টের ধরন, শেষের মিল",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2339,7 +2339,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-084.png",
-        "sha256": "343521035b5149311ad927c2054441306f3437b6539b46c2b5d88bea8da43ded"
+        "sha256": "079a0c808acc003a6b0832ff2245688e950a959ab6d5abf1cf83df53e876b019"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2347,7 +2347,7 @@
         "title": "র‍্যাঙ্কের পাশে ব্যবহারও দেখুন",
         "pillar": "growth",
         "source_post_ids": "day1_slot1_agency_seo_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "র‍্যাঙ্কের পাশে ব্যবহারও দেখুন। সার্চের প্রশ্ন, প্রাসঙ্গিক উত্তর, নিজস্ব ব্যাখ্যা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2367,7 +2367,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-085.png",
-        "sha256": "fcf6ead9c2f119235a2b244f789fe402c96068d4054f570ff8fb648183f33c92"
+        "sha256": "1da29524b3d36d32c3c93a4afd32a9bba90c454b2c81ce4d39134d1bf93f1126"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2375,7 +2375,7 @@
         "title": "তালিকার কাজ শেষ হয়েছে কি?",
         "pillar": "inventory",
         "source_post_ids": "day1_slot2_aidly_pms_expiry_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "তালিকার কাজ শেষ হয়েছে কি?। সরবরাহকারীর তথ্য, স্টকের তালিকা, যোগাযোগের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2395,7 +2395,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-086.png",
-        "sha256": "753736fa971b85a3b1b222902383e28f00cb6dc70764f6b9ebc24896a76e635a"
+        "sha256": "93964a8210ec42dfb65770c767b95787ada951d69a03701ec1c5fd6e67518d2e"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2403,7 +2403,7 @@
         "title": "পুরনো কথোপকথন থেকে শিখুন",
         "pillar": "brand",
         "source_post_ids": "day4_slot1_agency_social_commerce",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "পুরনো কথোপকথন থেকে শিখুন। প্রশ্নটি বুঝুন, তথ্য দিন, পরের ধাপ জানান",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2423,7 +2423,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-087.png",
-        "sha256": "d2bd8ef79b274ca4fe8293c31bed1fc576591f49affeb2ef909b7f641a03d83e"
+        "sha256": "44a6012918e6d2346e7a74643c5d3f2f2a74d2c8b3bac4419bceb981970df452"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2431,7 +2431,7 @@
         "title": "লেজারের অমিল আলাপ করে মেটান",
         "pillar": "operations",
         "source_post_ids": "day6_slot2_aidly_deepdive_video",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "লেজারের অমিল আলাপ করে মেটান। পরিষ্কার লেজার, সম্মানজনক স্মরণ, সমন্বয়ের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2451,7 +2451,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-088.png",
-        "sha256": "7a343c414005226b2ea2eef02ded2c506f7370f24b5551632d715b2db67dbda1"
+        "sha256": "04b413f1c42e646df3a5a331f9db4896d6910a3ce565ec5f617d952b86dac215"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2459,7 +2459,7 @@
         "title": "পরীক্ষার শেখাটা সংরক্ষণ করুন",
         "pillar": "growth",
         "source_post_ids": "day2_slot1_agency_boosting_bn",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "পরীক্ষার শেখাটা সংরক্ষণ করুন। একটি অনুমান, সীমিত পরিবর্তন, ফল নথিভুক্ত",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "false"
@@ -2479,7 +2479,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-089.png",
-        "sha256": "65e127ed45e8390cb20e7cd52f1a257718eaa711fdc819ac5879015f0ecf0434"
+        "sha256": "c3eb6a0529de87012c25fd417ea96b428770a47b75f1ccc4a89b8e9afeb9e49c"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2487,7 +2487,7 @@
         "title": "স্টক গ্রহণের দায়িত্ব হস্তান্তর",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "স্টক গ্রহণের দায়িত্ব হস্তান্তর। চালান মিলান, পরিমাণ গুনুন, রেকর্ড যাচাই",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"
@@ -2507,7 +2507,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-090.png",
-        "sha256": "29b91396ac1664ec9821b3aff90c27d01c6ffa0384a5e2cbf59aa26147e33ef3"
+        "sha256": "5b80e13e2b6ad1d3cc04ea5d3f1b5fe1035ee0c6cba5c5d1adc56bdb6034a059"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2515,7 +2515,7 @@
         "title": "পাঠকের প্রশ্নে পরের পোস্ট খুঁজুন",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "পাঠকের প্রশ্নে পরের পোস্ট খুঁজুন। বাস্তব প্রশ্ন, সহজ ব্যাখ্যা, ছোট উদাহরণ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"
@@ -2535,7 +2535,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-091.png",
-        "sha256": "77d383cd66261633bdcbd6eb51b4daf0786be63bc631dc8ac195c89e356ae704"
+        "sha256": "a536a596b92370c354f8bcf51fa2b7ba94a98c0e37ed6bfbc1385257e0d30466"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2543,7 +2543,7 @@
         "title": "অ্যাক্সেসের তালিকা আবার দেখুন",
         "pillar": "operations",
         "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "অ্যাক্সেসের তালিকা আবার দেখুন। নিজস্ব লগইন, প্রয়োজনীয় অ্যাক্সেস, বাস্তব পরিবেশে পরীক্ষা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"
@@ -2563,7 +2563,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-092.png",
-        "sha256": "8168b2ae7faba1d2c57f872232ad04e26d4ded9f39f52333e1d93783a1922b97"
+        "sha256": "8d439c18682b6be65cde7c5d92543d18f0713ce78a92782bf8d41a70caedab2e"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2571,7 +2571,7 @@
         "title": "রিভিউয়ের প্রশ্নটি ভদ্রভাবে করুন",
         "pillar": "growth",
         "source_post_ids": "sched_20261126_agency_local_seo",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "রিভিউয়ের প্রশ্নটি ভদ্রভাবে করুন। সঠিক পরিচয়, চলতি তথ্য, কাজের যোগাযোগ",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"
@@ -2591,7 +2591,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-093.png",
-        "sha256": "3b338715e5d78c01fd2d9a2885f3d48f5facbcd69e5eefb59fe5f15dc0ae9bcc"
+        "sha256": "bc497be71dbee62f3219387eb3f6e9e3152801c7e658bdcb2d4cd410c5a812ff"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2599,7 +2599,7 @@
         "title": "গণনার পরে শেখাটা কাজে লাগান",
         "pillar": "inventory",
         "source_post_ids": "sched_20261127_aidly_flow_inventory_shelves",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "গণনার পরে শেখাটা কাজে লাগান। ছোট অংশ বাছুন, একইভাবে গুনুন, কারণ লিখে রাখুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"
@@ -2619,7 +2619,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-094.png",
-        "sha256": "18382de90a6cfa1dc9295eb94cabb903f5f7f9f0218292dbf7c59c5eef784e42"
+        "sha256": "279115fb8308aa6de09d3090ccf08d0073488049c57328e37e148783b8961f71"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2627,7 +2627,7 @@
         "title": "উত্তরের তারিখও গুরুত্বপূর্ণ",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "উত্তরের তারিখও গুরুত্বপূর্ণ। সাধারণ প্রশ্ন, সরাসরি উত্তর, হালনাগাদ তথ্য",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"
@@ -2647,7 +2647,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-095.png",
-        "sha256": "5232638c8345b4cdf01db4a475935ba80518cfd46c9968fa3ca8bfbd81139be3"
+        "sha256": "2a70bb7602024f40da2d88004f39466ed2486038124b14c502ce85ad225eca1f"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2655,7 +2655,7 @@
         "title": "কর্মী বদলালে তালিকাও বদলান",
         "pillar": "operations",
         "source_post_ids": "sched_20261129_aidly_flow_cloud_laptop",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "কর্মী বদলালে তালিকাও বদলান। কাজের দায়িত্ব, যতটুকু দরকার, পরিবর্তনের রেকর্ড",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"
@@ -2675,7 +2675,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-096.png",
-        "sha256": "bcc96eb0b37ff2248eba621430f5c9ce46e663c5e822033481f68b0857405de0"
+        "sha256": "0ee87a749b81b57b987c575dbb1ba9c75093775faf9f55fe616cc3b57178b892"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2683,7 +2683,7 @@
         "title": "শেখা থেকে একটি পরিবর্তন বাছুন",
         "pillar": "growth",
         "source_post_ids": "day5_slot1_agency_data_retargeting",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "শেখা থেকে একটি পরিবর্তন বাছুন। তথ্যের উৎস, সংজ্ঞা মিলান, সীমা বুঝে সিদ্ধান্ত",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"
@@ -2703,7 +2703,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-097.png",
-        "sha256": "3569c35560686af6ec4958d08a94469d13cc27f992f0fa549726e6757bd80b4a"
+        "sha256": "fc5b20e28e3b8cb1833ed33874f5cc08c8041e963ec3f170cbcebcaa2317f471"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2711,7 +2711,7 @@
         "title": "ডেমোর নোট সিদ্ধান্তে ব্যবহার করুন",
         "pillar": "operations",
         "source_post_ids": "day2_slot2_aidly_walkthrough_video",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ডেমোর নোট সিদ্ধান্তে ব্যবহার করুন। নিজের পরিস্থিতি, হাতে করে পরীক্ষা, প্রশ্নের উত্তর",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"
@@ -2731,7 +2731,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-098.png",
-        "sha256": "2e16e11fbbb826c1a7374cff029755ef7b44a5acdfec502a8ac24df3d274ee83"
+        "sha256": "21face29de05f26c7d98470d115bfdf27863c7bd4ffab29360a6b3b811f52c49"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2739,7 +2739,7 @@
         "title": "ধারাবাহিকতা মানে যাচাইও",
         "pillar": "brand",
         "source_post_ids": "day6_slot1_agency_content_strategy",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "ধারাবাহিকতা মানে যাচাইও। চেনা ভাষা, একই পরিচয়, প্রাসঙ্গিক নতুন বিষয়",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"
@@ -2759,7 +2759,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-099.png",
-        "sha256": "c993ed697c202c8e28125a1e812ab9144a55838b50a0b27f494e82c3a2f45b33"
+        "sha256": "0592472ed19448fd63e5a3f4db8cda1ec342cba9f8c8e7c40c929a7c6a1eedf0"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2767,7 +2767,7 @@
         "title": "পর্যালোচনার শেষে দায়িত্ব দিন",
         "pillar": "inventory",
         "source_post_ids": "day5_slot2_aidly_roi_savings",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "পর্যালোচনার শেষে দায়িত্ব দিন। রেকর্ড দেখুন, কারণ খুঁজুন, পরের কাজ লিখুন",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"
@@ -2787,7 +2787,7 @@
         "kind": "image",
         "mime": "image/png",
         "path": "campaigns/infoaidtech-100-days/assets/day-100.png",
-        "sha256": "b6028517195128cf1e1f3aec4aea79c668a007ff3572c1cf76842234ad86b8d0"
+        "sha256": "8cd24fdc59563572d01eda15d8ad1304178e36c4c6c2536509e1846cb6e209e0"
       },
       "metadata": {
         "campaign": "infoaidtech-100-days",
@@ -2795,7 +2795,7 @@
         "title": "পুরনো তালিকা ব্যবহার করার আগে দেখুন",
         "pillar": "growth",
         "source_post_ids": "day5_slot1_agency_data_retargeting",
-        "design_system": "infoaidtech-editorial-v1",
+        "design_system": "infoaidtech-editorial-v2",
         "image_alt": "পুরনো তালিকা ব্যবহার করার আগে দেখুন। আগ্রহের প্রেক্ষাপট, অনুমোদিত ব্যবহার, প্রাসঙ্গিক পরের বার্তা",
         "owner_approval": "Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.",
         "credential_review_required": "true"

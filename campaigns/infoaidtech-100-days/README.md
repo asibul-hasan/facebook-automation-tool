@@ -6,15 +6,15 @@ Open [the gallery](index.html) to read every caption, filter topics and inspect 
 
 ## Copy and design
 
-The brief comes from this repository's existing Info AidTech marketing and Aidly PMS content. Four pillars cover growth/search, brand/content, stock/inventory and pharmacy operations. The campaign revisits each topic with different practical angles across four phases. It does not repeat old numerical performance guarantees, invented testimonials, algorithm predictions, medical advice or unverified software promises. Product-related posts invite the reader to check their own workflow in a demo.
+The brief comes from this repository's existing Info AidTech marketing and Aidly PMS content. Four pillars cover growth/search, brand/content, stock/inventory and pharmacy operations. The campaign revisits each topic with four distinct practical angles. It does not repeat old numerical performance guarantees, invented testimonials, algorithm predictions, medical advice or unverified software promises. Product-related posts invite the reader to check their own workflow in a demo. The market notes and creative rationale are in [MARKET-RESEARCH.md](MARKET-RESEARCH.md).
 
-The design follows the existing navy/cyan Info AidTech direction. Every image uses the same IA monogram, header, color palette, Bengali typography, spacing, checklist panel and footer. Titles and supporting copy change by topic. HarfBuzz/RAQM shapes Bengali text; Noto Sans handles English and Noto Sans Bengali handles Bengali. The artwork contains no fabricated dashboard results or customer photographs.
+The design follows the existing navy/cyan Info AidTech direction. Gemini Images artwork is generated through BrowserOS with Nano Banana 3. One scene per topic is reused across its four caption angles; the rendered poster is unique for each day because its Bengali title, supporting line, checklist and day number differ. [image-prompts.json](image-prompts.json) records the shared art direction and topic-specific prompts. The artwork contains no readable interface text, brand marks, fabricated dashboard results or customer testimonials. The renderer adds the IA monogram, headline, checklist and footer with Bengali-aware typography; Noto Sans handles English and Noto Sans Bengali handles Bengali.
 
 `editorial.json` holds all 100 individually written captions as 25 topics with four angles each. Images and dates are deterministic exports, not runtime AI rewrites. The engine reads the committed copy and hashed image; it does not execute the generator or change wording during publishing.
 
 ## Rebuild locally
 
-The renderer needs Python 3, Pillow with RAQM/HarfBuzz, and the system Noto Sans/Noto Sans Bengali regular and bold fonts. No browser, credential or publishing API is used by the renderer.
+The renderer needs Python 3, Pillow with RAQM/HarfBuzz, the generated topic scenes in `source-art/`, and the system Noto Sans/Noto Sans Bengali regular and bold fonts. No credential or publishing API is used by the renderer. Gemini generation is a human-operated creative step in BrowserOS; the script only lays out the saved assets and approved copy.
 
 ```bash
 python3 scripts/build-infoaidtech-campaign.py --start 2026-12-16 --time 11:00 --approve
