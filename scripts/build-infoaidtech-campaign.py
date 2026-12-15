@@ -7,7 +7,7 @@ import json
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from PIL import Image, ImageDraw, ImageFont, features
+from PIL import Image, ImageDraw, ImageFont, ImageOps, features
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / 'campaigns/infoaidtech-100-days'
@@ -54,18 +54,39 @@ def render(post,topic,variant,day):
     text(c,f'{day:03d} / 100',836,76,180,22,'cyan',True)
     box(c,64,156,952,2,'#24374d')
     text(c,LABELS[topic['pillar']],64,188,950,21,'cyan',True)
-    text(c,variant['title'],60,253,956,72,'white',True,220)
-    summary=variant['body'].split('।')[0]+'।'
-    text(c,summary,64,492,940,29,'muted',False,103)
-    box(c,64,626,952,292,COLORS['white'],28)
-    text(c,'আজকের চেকলিস্ট',95,648,850,24,'gray',True)
-    for i,point in enumerate(topic['points']):
-        y=706+i*66
-        box(c,95,y+7,38,38,'#cffafe',12)
-        text(c,str(i+1),106,y+9,25,21,'ink',True)
-        text(c,point,156,y,820,33,'ink',True,61)
-    box(c,64,946,952,52,COLORS['cyan'],16)
-    text(c,'বিষয়টি নিয়ে ইনবক্সে কথা বলুন',90,953,880,25,'ink',True,40)
+    source_art=BASE/'source-art'/f"{topic['key']}.jpg"
+    if source_art.exists():
+        photo=Image.open(source_art).convert('RGB')
+        photo=ImageOps.fit(photo,(442,410),method=Image.Resampling.LANCZOS,centering=(0.68,0.5))
+        mask=Image.new('L',photo.size,0);ImageDraw.Draw(mask).rounded_rectangle((0,0,*photo.size),radius=26,fill=255)
+        surface.paste(photo,(574,224),mask)
+        c=ImageDraw.Draw(surface)
+        c.rounded_rectangle((573,223,1017,635),radius=27,outline='#22d3ee',width=2)
+        text(c,variant['title'],64,244,472,53,'white',True,213)
+        summary=variant['body'].split('।')[0]+'।'
+        text(c,summary,64,472,470,24,'muted',False,145)
+        box(c,64,662,952,254,COLORS['white'],28)
+        text(c,'আজকের চেকলিস্ট',95,682,850,24,'gray',True)
+        for i,point in enumerate(topic['points']):
+            y=735+i*55
+            box(c,95,y+4,34,34,'#cffafe',11)
+            text(c,str(i+1),104,y+5,24,19,'ink',True)
+            text(c,point,151,y,820,29,'ink',True,49)
+        box(c,64,938,952,56,COLORS['cyan'],16)
+        text(c,'বিষয়টি নিয়ে ইনবক্সে কথা বলুন',90,946,880,25,'ink',True,42)
+    else:
+        text(c,variant['title'],60,253,956,72,'white',True,220)
+        summary=variant['body'].split('।')[0]+'।'
+        text(c,summary,64,492,940,29,'muted',False,103)
+        box(c,64,626,952,292,COLORS['white'],28)
+        text(c,'আজকের চেকলিস্ট',95,648,850,24,'gray',True)
+        for i,point in enumerate(topic['points']):
+            y=706+i*66
+            box(c,95,y+7,38,38,'#cffafe',12)
+            text(c,str(i+1),106,y+9,25,21,'ink',True)
+            text(c,point,156,y,820,33,'ink',True,61)
+        box(c,64,946,952,52,COLORS['cyan'],16)
+        text(c,'বিষয়টি নিয়ে ইনবক্সে কথা বলুন',90,953,880,25,'ink',True,40)
     text(c,'infoaidtech.net',64,1022,550,20,'muted')
     text(c,'INFO AIDTECH  /  '+topic['key'].upper(),590,1025,430,13,'muted')
     path=ROOT/post['media']['path'];path.parent.mkdir(parents=True,exist_ok=True);surface.save(path,optimize=True)
@@ -80,6 +101,8 @@ def main():
     if not features.check_feature('raqm'):raise RuntimeError('Pillow with HarfBuzz/RAQM is required for Bengali shaping')
     data=json.loads((BASE/'editorial.json').read_text())
     topics=data['topics'];assert len(topics)==25 and all(len(t['variants'])==4 for t in topics)
+    missing_art=[topic['key'] for topic in topics if not (BASE/'source-art'/f"{topic['key']}.jpg").is_file()]
+    if missing_art:raise RuntimeError('Campaign artwork incomplete: '+', '.join(missing_art))
     legacy=json.loads((ROOT/'posts.json').read_text());known={p['id'] for p in legacy}
     assert all(t['source_post_id'] in known for t in topics)
     posts=[];gallery=[];rows=[];titles=set();bodies=set()
@@ -92,7 +115,7 @@ def main():
             body=v['body'].replace('। ', '।\n\n',1)
             hashtags='#InfoAidTech #AidlyPMS' if topic['pillar'] in ('operations','inventory') else '#InfoAidTech #BusinessNotes'
             message=v['title']+'\n\n'+body+'\n\n'+v['cta']+'\n\n'+hashtags
-            post={'id':f'infoaidtech_100d_{day:03d}','approved':args.approve,'scheduled_at':when.isoformat(),'expires_at':(when+timedelta(days=1)).isoformat(),'timezone':'Asia/Dhaka','targets':['infoaidtech-facebook'],'message':message,'media':{'kind':'image','mime':'image/png','path':f'campaigns/{CAMPAIGN}/assets/day-{day:03d}.png','sha256':''},'metadata':{'campaign':CAMPAIGN,'day':str(day),'title':v['title'],'pillar':topic['pillar'],'source_post_ids':topic['source_post_id'],'design_system':'infoaidtech-editorial-v1','image_alt':v['title']+'। '+', '.join(topic['points']),'owner_approval':'Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.','credential_review_required':'true' if when.date()>=date(2027,3,14) else 'false'}}
+            post={'id':f'infoaidtech_100d_{day:03d}','approved':args.approve,'scheduled_at':when.isoformat(),'expires_at':(when+timedelta(days=1)).isoformat(),'timezone':'Asia/Dhaka','targets':['infoaidtech-facebook'],'message':message,'media':{'kind':'image','mime':'image/png','path':f'campaigns/{CAMPAIGN}/assets/day-{day:03d}.png','sha256':''},'metadata':{'campaign':CAMPAIGN,'day':str(day),'title':v['title'],'pillar':topic['pillar'],'source_post_ids':topic['source_post_id'],'design_system':'infoaidtech-editorial-v2','image_alt':v['title']+'। '+', '.join(topic['points']),'owner_approval':'Owner authorized daily automated campaign on 2026-12-15; publishing stays gated by handoff checks.','credential_review_required':'true' if when.date()>=date(2027,3,14) else 'false'}}
             post['media']['sha256']=render(post,topic,v,day);posts.append(post)
             row=[day,when.date().isoformat(),when.strftime('%H:%M'),'Asia/Dhaka',post['id'],topic['pillar'],v['title'],message,'assets/'+f'day-{day:03d}.png',str(args.approve).lower(),post['metadata']['credential_review_required']];rows.append(row)
             gallery.append('<article data-pillar="'+html.escape(topic['pillar'])+'"><img loading="lazy" width="1080" height="1080" src="assets/day-'+f'{day:03d}'+'.png" alt="'+html.escape(post['metadata']['image_alt'])+'"><div><span class="date">DAY '+str(day)+' · '+when.strftime('%d %b %Y')+' · 11:00 AM</span><h2>'+html.escape(v['title'])+'</h2><details><summary>Read caption</summary><p>'+html.escape(message)+'</p></details></div></article>')
